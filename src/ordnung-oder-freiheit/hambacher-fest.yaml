@@ -27,8 +27,8 @@
               "type": "text",
               "text":
                 {
-                  "de": "Trotz der Verbote kamen im Mai 1832 etwa 30 000 Menschen zum Schloss Hambach in der Pfalz, damals ein Teil Bayerns. Sie trugen schwarz-rot-goldene Fahnen.",
-                  "en": "Despite the bans, about 30 000 people came to Hambach Castle in the Palatinate, then part of Bavaria, in May 1832. They carried black-red-gold flags.",
+                  "de": "Trotz der Verbote kamen im Mai 1832 etwa 20 000 bis 30 000 Menschen zum Schloss Hambach in der Pfalz (einem Gebiet im Westen, damals Teil Bayerns). Sie trugen schwarz-rot-goldene Fahnen.",
+                  "en": "Despite the bans, about 20 000 to 30 000 people came to Hambach Castle in the Palatinate (an area in the west, then part of Bavaria), in May 1832. They carried black-red-gold flags.",
                 },
             },
           ],
@@ -95,8 +95,8 @@
               "type": "text",
               "text":
                 {
-                  "de": "**Darstellung (Nacherzählung, eigene Worte):** Ein Redner ruft der Menge zu, das Volk sei der Herr im Land und kein Fürst dürfe es mehr bevormunden; die Menge ruft Hochrufe auf ein freies, einiges Deutschland.",
-                  "en": "**Account (retelling in our own words):** A speaker tells the crowd that the people are masters of the country and no prince may order them around any more; the crowd cheers for a free, united Germany.",
+                  "de": "**Beispiel (erfunden, keine echte Rede):** Ein Redner ruft der Menge zu, das Volk sei der Herr im Land und kein Fürst dürfe es mehr bevormunden; die Menge ruft Hochrufe auf ein freies, einiges Deutschland.",
+                  "en": "**Example (invented, not a real speech):** A speaker tells the crowd that the people are masters of the country and no prince may order them around any more; the crowd cheers for a free, united Germany.",
                 },
             },
             {
@@ -114,8 +114,8 @@
                   [
                     { "de": "Wer?", "en": "Who?" },
                     {
-                      "de": "Hoffmann von Fallersleben, Germanist und Dichter (echt)",
-                      "en": "Hoffmann von Fallersleben, scholar and poet (real)",
+                      "de": "Hoffmann von Fallersleben, Dichter und Sprachforscher",
+                      "en": "Hoffmann von Fallersleben, poet and language scholar",
                     },
                   ],
                   [
@@ -140,10 +140,10 @@
                     },
                   ],
                   [
-                    { "de": "Überrest oder Tradition?", "en": "Remain or tradition?" },
+                    { "de": "Gleichzeitig zum Fest?", "en": "At the same time as the festival?" },
                     {
-                      "de": "Tradition: ein Text, der bewusst für die Nachwelt geschrieben wurde",
-                      "en": "Tradition: a text deliberately written for later readers",
+                      "de": "Nein, neun Jahre später entstanden; es zeigt die Ziele der Bewegung, ist aber kein Zeugnis des Festes",
+                      "en": "No, written nine years later; it shows the movement's aims but is no witness of the festival",
                     },
                   ],
                 ],
@@ -183,16 +183,16 @@
               "type": "text",
               "text":
                 {
-                  "de": "Der Bund antwortete hart: Er verbot Vereine und Versammlungen noch strenger. Wirth und Siebenpfeiffer wurden angeklagt und verhaftet. Die Forderungen aber blieben.",
-                  "en": "The confederation responded harshly: it banned clubs and meetings even more strictly. Wirth and Siebenpfeiffer were charged and arrested. The demands, however, remained.",
+                  "de": "Der Bund antwortete hart: Er verbot Vereine und Versammlungen noch strenger. Wirth und Siebenpfeiffer wurden angeklagt und verfolgt. Die Forderungen aber blieben.",
+                  "en": "The confederation responded harshly: it banned clubs and meetings even more strictly. Wirth and Siebenpfeiffer were charged and persecuted. The demands, however, remained.",
                 },
             },
             {
               "type": "text",
               "text":
                 {
-                  "de": "**Gegenwartsbezug:** Schwarz-Rot-Gold ist heute die Fahne der Bundesrepublik Deutschland, im Grundgesetz festgelegt. Das „Lied der Deutschen“ liefert die Hymne: gesungen wird die dritte Strophe.",
-                  "en": '**Today:** black-red-gold is the flag of the Federal Republic of Germany, set in the Basic Law. The "Song of the Germans" gives the anthem: the third verse is sung.',
+                  "de": "**Und heute?** Schwarz-Rot-Gold ist heute die Fahne der Bundesrepublik Deutschland, im Grundgesetz festgelegt. Das „Lied der Deutschen“ (siehe unten) ist die Hymne: gesungen wird die dritte Strophe.",
+                  "en": '**And today?** black-red-gold is the flag of the Federal Republic of Germany, set in the Basic Law. The "Song of the Germans" gives the anthem: the third verse is sung.',
                 },
             },
             {
@@ -268,8 +268,8 @@
                   {
                     "text":
                       {
-                        "de": "Als spätere Quelle: Sie zeigt, wofür die Bewegung stand, belegt das Fest aber nicht.",
-                        "en": "As a later source: it shows what the movement stood for but does not prove the festival.",
+                        "de": "Als spätere Quelle: Sie zeigt die Ziele, belegt das Fest aber nicht.",
+                        "en": "As a later source: it shows the aims but does not prove the festival.",
                       },
                     "correct": true,
                     "info": { "de": "Beachte das Entstehungsjahr.", "en": "Note the year of origin." },
@@ -277,8 +277,8 @@
                   {
                     "text":
                       {
-                        "de": "Als Augenzeugenbericht, weil das Lied schon in Hambach gesungen wurde.",
-                        "en": "As an eyewitness account because the song was already sung in Hambach.",
+                        "de": "Als Augenzeugenbericht, weil es von einem Teilnehmer des Festes stammt.",
+                        "en": "As an eyewitness account because it comes from a participant of the festival.",
                       },
                     "correct": false,
                     "info":
@@ -290,8 +290,8 @@
                   {
                     "text":
                       {
-                        "de": "Als Gesetzestext, der nach dem Fest die Grundrechte festlegte.",
-                        "en": "As a legal text that set the basic rights after the festival.",
+                        "de": "Als Gesetzestext, der nach dem Fest neue Rechte festlegte.",
+                        "en": "As a legal text that set new rights after the festival.",
                       },
                     "correct": false,
                     "info": { "de": "Ein Lied ist kein Gesetz.", "en": "A song is not a law." },
@@ -346,8 +346,8 @@
                 ],
               "explanation":
                 {
-                  "de": "Zeitungen waren zensiert.",
-                  "en": "Newspapers were censored. Die nationale Forderung. ‖ The national demand. Die Macht sollte vom Volk ausgehen. ‖ Power was to come from the people.",
+                  "de": "Zeitungen waren zensiert. Die nationale Forderung. Die Macht sollte vom Volk ausgehen.",
+                  "en": "Newspapers were censored. The national demand. Power was to come from the people.",
                 },
             },
             {
@@ -370,14 +370,17 @@
               "id": "k1-hf-menge",
               "text":
                 {
-                  "de": "Etwa wie viele Menschen kamen zum Hambacher Fest 1832 (auf Tausend gerundet)?",
-                  "en": "About how many people came to the Hambach Festival in 1832 (rounded to thousands)?",
+                  "de": "Etwa wie viele Menschen kamen zum Hambacher Fest 1832 (Schätzung)?",
+                  "en": "About how many people came to the Hambach Festival in 1832 (estimate)?",
                 },
-              "answer": 30000,
+              "answer": 25000,
               "tolerance": 5000,
               "unit": { "de": "Menschen", "en": "people" },
               "explanation":
-                { "de": "Etwa 30 000, auch wenn die Zahlen schwanken.", "en": "About 30 000, although figures vary." },
+                {
+                  "de": "Etwa 20 000 bis 30 000, die Zahlen schwanken.",
+                  "en": "About 20 000 to 30 000; figures vary.",
+                },
             },
             {
               "type": "single-choice",
@@ -392,8 +395,8 @@
                   {
                     "text":
                       {
-                        "de": "Die Ordnung der Fürsten: Sie behielten die Macht, die Wünsche blieben unerfüllt.",
-                        "en": "The princes' order: they kept power while the wishes stayed unmet.",
+                        "de": "Die Fürsten: Sie behielten die Macht, die Wünsche blieben offen.",
+                        "en": "The princes: they kept power while the wishes stayed open.",
                       },
                     "correct": true,
                     "info":
@@ -405,8 +408,8 @@
                   {
                     "text":
                       {
-                        "de": "Die Freiheit: Der Bund erlaubte nun Zeitungen und Versammlungen.",
-                        "en": "Freedom: the confederation now allowed newspapers and meetings.",
+                        "de": "Die Freiheit: Der Bund erlaubte nun freie Zeitungen und Versammlungen.",
+                        "en": "Freedom: the confederation now allowed free newspapers and meetings.",
                       },
                     "correct": false,
                     "info": { "de": "Er verbot sie schärfer.", "en": "It banned them more strictly." },

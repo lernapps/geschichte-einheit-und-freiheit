@@ -118,8 +118,8 @@
                   {
                     "text":
                       {
-                        "de": "Die frühere Ordnung der Fürsten bewahren und Neues verhindern",
-                        "en": "keep the earlier order of the princes and prevent new things",
+                        "de": "Die alte Ordnung der Fürsten bewahren und Neues verhindern",
+                        "en": "keep the old order of the princes and prevent new things",
                       },
                     "correct": true,
                     "info": { "de": "Das war Metternichs Ziel.", "en": "That was Metternich's aim." },
@@ -127,8 +127,8 @@
                   {
                     "text":
                       {
-                        "de": "Eine neue Verfassung mit Rechten für Bürger einführen",
-                        "en": "introduce a new constitution with rights for citizens",
+                        "de": "Eine neue Verfassung mit Rechten für Bürger und Parlament einführen",
+                        "en": "introduce a new constitution with rights for citizens and parliament",
                       },
                     "correct": false,
                     "info": { "de": "Das wollten die Liberalen.", "en": "That is what liberals wanted." },
@@ -136,8 +136,8 @@
                   {
                     "text":
                       {
-                        "de": "Die Länder Deutschlands zu einem Staat zusammenführen",
-                        "en": "unite the countries of Germany into one state",
+                        "de": "Die Länder Deutschlands zu einem Staat zusammenführen und stärken",
+                        "en": "unite the countries of Germany into one state and strengthen it",
                       },
                     "correct": false,
                     "info": { "de": "Das wollten die Nationalen.", "en": "That is what nationalists wanted." },
@@ -145,8 +145,8 @@
                   {
                     "text":
                       {
-                        "de": "Die Macht des Königs durch Wahlen begrenzen",
-                        "en": "limit the king's power by elections",
+                        "de": "Die Macht des Königs durch Wahlen begrenzen und teilen",
+                        "en": "limit and share the king's power by elections",
                       },
                     "correct": false,
                     "info":

@@ -43,16 +43,16 @@
               "type": "text",
               "text":
                 {
-                  "de": "Napoleons Herrschaft traf viele Deutsche hart. Im Krieg gegen ihn („Befreiungskriege“, 1813 bis 1815) kämpften Menschen aus vielen Ländern gemeinsam, zum Beispiel in der Völkerschlacht bei Leipzig 1813. Dichter und Lehrer sagten: Wir sind ein Volk.",
-                  "en": 'Napoleon''s rule hit many Germans hard. In the war against him (the "wars of liberation", 1813 to 1815) people from many countries fought together, for example in the Battle of the Nations near Leipzig in 1813. Poets and teachers said: we are one people.',
+                  "de": "Napoleons Herrschaft traf viele Deutsche hart. Im Krieg gegen ihn („Befreiungskriege“, 1813 bis 1815) kämpften Menschen aus vielen Ländern gemeinsam, zum Beispiel in der Völkerschlacht (der größten Schlacht dieser Kriege) bei Leipzig 1813. Dichter und Lehrer sagten: Wir sind ein Volk.",
+                  "en": 'Napoleon''s rule hit many Germans hard. In the war against him (the "wars of liberation", 1813 to 1815) people from many countries fought together, for example in the Battle of the Nations (the biggest battle of these wars) near Leipzig in 1813. Poets and teachers said: we are one people.',
                 },
             },
             {
               "type": "text",
               "text":
                 {
-                  "de": "Nach dem Krieg wollten viele nicht zurück zu den vielen kleinen Ländern. Studenten gründeten **Burschenschaften** (Vereine, die für Einheit und Freiheit eintraten). Turner um Friedrich Ludwig Jahn übten gemeinsam und träumten von einem geeinten Land. Die Farben **Schwarz, Rot und Gold** kamen von der Uniform eines Freikorps und wurden zum Zeichen der Bewegung.",
-                  "en": "After the war many did not want to go back to many small countries. Students founded **fraternities** (clubs that stood for unity and freedom). Gymnasts around Friedrich Ludwig Jahn trained together and dreamed of a united country. The colours **black, red and gold** came from the uniform of a volunteer corps and became the sign of the movement.",
+                  "de": "Nach dem Krieg wollten viele nicht zurück zu den vielen kleinen Ländern. Studenten gründeten **Burschenschaften** (hier: Studentenverbindungen, englisch student associations) (Vereine, die für Einheit und Freiheit eintraten). Turner um Friedrich Ludwig Jahn übten gemeinsam und träumten von einem geeinten Land. Die Farben **Schwarz, Rot und Gold** kamen von der Uniform eines Freikorps (einer Freiwilligentruppe) und wurden zum Zeichen der Bewegung.",
+                  "en": "After the war many did not want to go back to many small countries. Students founded **student associations** (called Burschenschaften, clubs that stood for unity and freedom). Gymnasts around Friedrich Ludwig Jahn trained together and dreamed of a united country. The colours **black, red and gold** came from the uniform of a volunteer unit and became the sign of the movement.",
                 },
             },
             {
@@ -107,8 +107,8 @@
                   {
                     "text":
                       {
-                        "de": "Menschen, die sich durch Sprache, Geschichte und Kultur verbunden fühlen",
-                        "en": "people who feel connected by language, history and culture",
+                        "de": "Menschen mit gemeinsamer Sprache, Geschichte und Kultur",
+                        "en": "people with a shared language, history and culture",
                       },
                     "correct": true,
                     "info":
@@ -176,18 +176,18 @@
                     "en": "People from many countries fight him together",
                   },
                   {
-                    "de": "Der Wiener Kongress schafft nur einen losen Bund",
-                    "en": "The Congress of Vienna creates only a loose confederation",
+                    "de": "Studenten gründen Burschenschaften für Einheit",
+                    "en": "Students found student associations for unity",
                   },
                   {
-                    "de": "Studenten gründen Burschenschaften für Einheit",
-                    "en": "Students found fraternities for unity",
+                    "de": "Studenten feiern das Wartburgfest und fordern Freiheit",
+                    "en": "Students hold the Wartburg Festival and demand freedom",
                   },
                 ],
               "explanation":
                 {
-                  "de": "Aus dem gemeinsamen Kampf (1813) wuchs der Wunsch nach einem gemeinsamen Staat; der Bund von 1815 enttäuschte ihn.",
-                  "en": "The shared fight (1813) gave rise to the wish for a shared state; the confederation of 1815 disappointed it.",
+                  "de": "Napoleons Herrschaft, der gemeinsame Kampf (1813), die Gründung der Burschenschaften (1815) und das Wartburgfest (1817).",
+                  "en": "Napoleon's rule, the shared fight (1813), the founding of the student associations (1815) and the Wartburg Festival (1817).",
                 },
             },
             {
@@ -235,8 +235,8 @@
                 ],
               "explanation":
                 {
-                  "de": "Studenten gründeten sie 1815 in Jena.",
-                  "en": "Students founded them in Jena in 1815. Sie wurden das Zeichen der Bewegung. ‖ They became the sign of the movement.",
+                  "de": "Studenten gründeten sie 1815 in Jena. Sie wurden das Zeichen der Bewegung.",
+                  "en": "Students founded them in Jena in 1815. They became the sign of the movement.",
                 },
             },
             {

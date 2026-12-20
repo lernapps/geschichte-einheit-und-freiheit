@@ -44,8 +44,8 @@
               "type": "text",
               "text":
                 {
-                  "de": "Etwa 800 Abgeordnete, vor allem Beamte, Professoren, Juristen und Kaufleute, berieten ab Mai 1848. Den Vorsitz hatte Heinrich von Gagern. Frauen und viele Arme durften nicht wählen.",
-                  "en": "About 800 delegates, mostly officials, professors, lawyers and merchants, debated from May 1848. Heinrich von Gagern chaired. Women and many poor men were not allowed to vote.",
+                  "de": "Rund 600 Sitze gab es, mit Nachrückern saßen über 800 Abgeordnete in der Paulskirche, vor allem Beamte, Professoren, Juristen und Kaufleute. Sie berieten ab Mai 1848, zuerst unter dem Vorsitz von Heinrich von Gagern. Frauen und viele Arme durften nicht wählen.",
+                  "en": "There were about 600 seats; with replacements over 800 delegates sat in St Paul's Church, mostly officials, professors, lawyers and merchants. They debated from May 1848, first under the chairmanship of Heinrich von Gagern. Women and many poor men were not allowed to vote.",
                 },
             },
             {
@@ -60,7 +60,7 @@
               "type": "text",
               "text":
                 {
-                  "de": "Streit gab es um die Grenzen. Zu Österreich gehörten viele Gebiete, in denen kaum Deutsche lebten. Wer sollte zum Reich gehören?",
+                  "de": "Streit gab es um die Grenzen. Die Abgeordneten sprachen von der „kleindeutschen“ und der „großdeutschen“ Lösung. Zu Österreich gehörten viele Gebiete, in denen kaum Deutsche lebten, zum Beispiel Ungarn. Wer sollte zum Reich gehören?",
                   "en": "There was a dispute over borders. Austria included many areas where hardly any Germans lived. Who was to belong to the empire?",
                 },
             },
@@ -93,8 +93,8 @@
                         "orte": ["frankfurt", "wien"],
                         "satz":
                           {
-                            "de": "Großdeutsche Lösung: Ein Reich mit den deutschen Teilen Österreichs.",
-                            "en": "Greater German solution: an empire with the German parts of Austria.",
+                            "de": "Großdeutsche Lösung: Ein Reich mit den Gebieten Österreichs, die zum Bund gehörten.",
+                            "en": "Greater German solution: an empire with the Austrian lands that belonged to the confederation.",
                           },
                       },
                     ],
@@ -115,8 +115,8 @@
                 },
               "nojs":
                 {
-                  "de": "Zwei Karten: kleindeutsch ohne Österreich, großdeutsch mit den deutschen Teilen Österreichs.",
-                  "en": "Two maps: small German without Austria, greater German with the German parts of Austria.",
+                  "de": "Zwei Karten: kleindeutsch ohne Österreich, großdeutsch mit den Gebieten Österreichs im Bund.",
+                  "en": "Two maps: small German without Austria, greater German with the Austrian lands in the confederation.",
                 },
             },
             {
@@ -127,8 +127,8 @@
                   [
                     { "de": "Großdeutsch", "en": "Greater German" },
                     {
-                      "de": "Ein Reich mit den deutschen Teilen Österreichs; der Kaiser könnte aus Österreich kommen.",
-                      "en": "An empire with the German parts of Austria; the emperor could come from Austria.",
+                      "de": "Ein Reich mit den Gebieten Österreichs, die zum Bund gehörten; der Kaiser könnte aus Österreich kommen.",
+                      "en": "An empire with the Austrian lands that belonged to the confederation; the emperor could come from Austria.",
                     },
                   ],
                   [
@@ -146,8 +146,8 @@
               "type": "text",
               "text":
                 {
-                  "de": "Am Ende setzte sich die kleindeutsche Lösung durch. Österreich wollte seine Vielvölkerstaat-Gebiete nicht aufgeben.",
-                  "en": "In the end the small German solution won out. Austria did not want to give up the lands of its multi-ethnic state.",
+                  "de": "Im März 1849 stimmte die Mehrheit für die kleindeutsche Lösung. Österreich wollte seine Gebiete, in denen viele Völker lebten, nicht aufgeben.",
+                  "en": "In March 1849 a majority voted for the small German solution. Austria did not want to give up its lands where many peoples lived.",
                 },
             },
             {
@@ -207,8 +207,8 @@
                     "correct": false,
                     "info":
                       {
-                        "de": "Das wäre „Großösterreich“ und war nicht vorgesehen.",
-                        "en": 'That would be "Greater Austria" and was not planned.',
+                        "de": "Ein solcher Gesamtstaat war nicht vorgesehen, Ungarn gehörte nicht zum Bund.",
+                        "en": "Such a total state was not planned; Hungary did not belong to the confederation.",
                       },
                   },
                   {
@@ -278,8 +278,8 @@
                 ],
               "explanation":
                 {
-                  "de": "Alle sollten gleich behandelt werden.",
-                  "en": "All were to be treated equally. Die Zensur sollte enden. ‖ Censorship was to end. Jeder darf glauben, was er will. ‖ Everyone may believe what they want.",
+                  "de": "Alle sollten gleich behandelt werden. Die Zensur sollte enden. Jeder darf glauben, was er will.",
+                  "en": "All were to be treated equally. Censorship was to end. Everyone may believe what they want.",
                 },
             },
             {

@@ -51,12 +51,16 @@
                   "author": { "de": "Otto von Bismarck", "en": "Otto von Bismarck" },
                   "work":
                     {
-                      "de": "Rede im Haushaltsausschuss des preußischen Abgeordnetenhauses (Wortlaut sinngemäß überliefert)",
-                      "en": "Speech to the budget committee of the Prussian House of Representatives (wording handed down in sense)",
+                      "de": "Rede in der Budgetkommission des preußischen Abgeordnetenhauses, 30. September 1862 (Wortlaut nach Horst Kohl, Die politischen Reden)",
+                      "en": "Speech to the budget committee of the Prussian House of Representatives, 30 September 1862 (wording after Horst Kohl, Die politischen Reden)",
                     },
                   "year": 1862,
                 },
-              "source": { "de": "Wikisource, „Otto von Bismarck“", "en": 'Wikisource, "Otto von Bismarck"' },
+              "source":
+                {
+                  "de": "gemeinfrei; Horst Kohl (Hg.), Die politischen Reden des Fürsten Bismarck",
+                  "en": "public domain; Horst Kohl (ed.), Die politischen Reden des Fürsten Bismarck",
+                },
               "licence": "gemeinfrei",
             },
             {
@@ -208,8 +212,8 @@
                   {
                     "text":
                       {
-                        "de": "Fürsten und Kriege schufen das Reich, ein Parlament entschied nicht.",
-                        "en": "Princes and wars created the empire; a parliament did not decide.",
+                        "de": "Fürsten und Kriege schufen das Reich, kein Parlament.",
+                        "en": "Princes and wars created the empire, not a parliament.",
                       },
                     "correct": true,
                     "info":
@@ -221,8 +225,8 @@
                   {
                     "text":
                       {
-                        "de": "Ein gewähltes Parlament rief den Kaiser aus.",
-                        "en": "An elected parliament proclaimed the emperor.",
+                        "de": "Ein gewähltes Parlament rief den Kaiser in Frankfurt aus.",
+                        "en": "An elected parliament proclaimed the emperor in Frankfurt.",
                       },
                     "correct": false,
                     "info": { "de": "Die Fürsten riefen ihn aus.", "en": "The princes proclaimed him." },
@@ -230,8 +234,8 @@
                   {
                     "text":
                       {
-                        "de": "Die Bürger erkämpften das Reich in einer Revolution.",
-                        "en": "The citizens won the empire in a revolution.",
+                        "de": "Die Bürger erkämpften das Reich in einer zweiten Revolution.",
+                        "en": "The citizens won the empire in a second revolution.",
                       },
                     "correct": false,
                     "info": { "de": "Das war 1848, und es scheiterte.", "en": "That was 1848, and it failed." },
@@ -239,8 +243,8 @@
                   {
                     "text":
                       {
-                        "de": "Österreich und Preußen gründeten es gemeinsam.",
-                        "en": "Austria and Prussia founded it together.",
+                        "de": "Österreich und Preußen gründeten es als gleichberechtigte Partner.",
+                        "en": "Austria and Prussia founded it as equal partners.",
                       },
                     "correct": false,
                     "info":
@@ -330,17 +334,12 @@
               "licence": "CC0-1.0",
               "labels":
                 [
-                  {
-                    "marker": "K",
-                    "x": 50,
-                    "y": 50,
-                    "text": { "de": "Kaiser Wilhelm I. (echt)", "en": "Emperor William I (real)" },
-                  },
+                  { "marker": "K", "x": 52, "y": 48, "text": { "de": "Kaiser Wilhelm I.", "en": "Emperor William I" } },
                   {
                     "marker": "B",
-                    "x": 44,
-                    "y": 50,
-                    "text": { "de": "Bismarck in weißer Uniform (echt)", "en": "Bismarck in a white uniform (real)" },
+                    "x": 41,
+                    "y": 48,
+                    "text": { "de": "Bismarck in weißer Uniform", "en": "Bismarck in a white uniform" },
                   },
                   {
                     "marker": "S",
@@ -354,8 +353,8 @@
               "type": "text",
               "text":
                 {
-                  "de": "Der Maler **Anton von Werner** malte die Szene in **drei Fassungen** (1877, 1882 und 1885). In der dritten steht Bismarck in der Mitte, in weißer Uniform, deutlich hervorgehoben. Auf allen Bildern sieht man Fürsten und Offiziere, aber keine gewählten Abgeordneten. Das Bild zeigt also, wie die Reichsgründung gesehen werden sollte.",
-                  "en": "The painter **Anton von Werner** painted the scene in **three versions** (1877, 1882 and 1885). In the third, Bismarck stands in the middle, in a white uniform, clearly highlighted. All the pictures show princes and officers but no elected delegates. So the picture shows how the founding was meant to be seen.",
+                  "de": "Der Berliner Maler **Anton von Werner** malte die Szene in **drei Fassungen** (je nach Zählung: 1877, 1882 und 1885). In der dritten steht Bismarck in weißer Uniform deutlich im Mittelpunkt. Auf den bekannten Fassungen sieht man vor allem Fürsten und Offiziere, nicht das Volk. Das Bild zeigt also, wie die Reichsgründung gesehen werden sollte.",
+                  "en": "The painter **Anton von Werner** painted the scene in **three versions** (depending on how you count: 1877, 1882 and 1885). In the third, Bismarck stands out in a white uniform. The known versions show mainly princes and officers, not the people. So the picture shows how the founding was meant to be seen.",
                 },
             },
             {
@@ -372,10 +371,7 @@
                   ],
                   [
                     { "de": "Wer?", "en": "Who?" },
-                    {
-                      "de": "Anton von Werner, Hofmaler in Berlin (echt)",
-                      "en": "Anton von Werner, court painter in Berlin (real)",
-                    },
+                    { "de": "Anton von Werner, Maler in Berlin", "en": "Anton von Werner, painter in Berlin" },
                   ],
                   [
                     { "de": "Wann?", "en": "When?" },
@@ -399,10 +395,10 @@
                     },
                   ],
                   [
-                    { "de": "Überrest oder Tradition?", "en": "Remain or tradition?" },
+                    { "de": "Gleichzeitig zum Ereignis?", "en": "At the same time as the event?" },
                     {
-                      "de": "Tradition: nachträglich gemalt, bewusst inszeniert",
-                      "en": "Tradition: painted afterwards, deliberately staged",
+                      "de": "Nein, Jahre später gemalt und bewusst inszeniert",
+                      "en": "No, painted years later and deliberately staged",
                     },
                   ],
                 ],

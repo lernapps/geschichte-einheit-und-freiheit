@@ -103,8 +103,7 @@
                       { "von": "kaiser", "nach": "kanzler", "verb": "ernennt" },
                       { "von": "kaiser", "nach": "kanzler", "verb": "entlaesst" },
                       { "von": "volk", "nach": "reichstag", "verb": "waehlt" },
-                      { "von": "bundesrat", "nach": "kaiser", "verb": "beraet" },
-                      { "von": "reichstag", "nach": "bundesrat", "verb": "beschliesst" },
+                      { "von": "bundesrat", "nach": "reichstag", "verb": "beschliesst" },
                     ],
                   "verben":
                     [
@@ -154,16 +153,16 @@
                 },
               "nojs":
                 {
-                  "de": "Schaubild der Reichsverfassung 1871: Der Kaiser ernennt und entlässt den Reichskanzler. Die Wähler wählen den Reichstag. Der Bundesrat berät den Kaiser. Der Reichstag beschließt Gesetze mit dem Bundesrat.",
-                  "en": "Diagram of the imperial constitution of 1871: the emperor appoints and dismisses the chancellor. The voters elect the Reichstag. The Federal Council advises the emperor. The Reichstag decides laws together with the Federal Council.",
+                  "de": "Schaubild der Reichsverfassung 1871: Der Kaiser ernennt und entlässt den Reichskanzler. Die Wähler wählen den Reichstag. Der Bundesrat beschließt Gesetze mit dem Reichstag.",
+                  "en": "Diagram of the imperial constitution of 1871: the emperor appoints and dismisses the chancellor. The voters elect the Reichstag. The Federal Council decides laws together with the Reichstag.",
                 },
             },
             {
               "type": "text",
               "text":
                 {
-                  "de": "**Kaiser:** König von Preußen, oberster Befehlshaber des Heeres, ernennt und entlässt den Kanzler. **Reichskanzler:** leitet die Regierung, aber nur dem Kaiser verantwortlich, nicht dem Reichstag. **Reichstag:** wird von allen Männern ab 25 Jahren gewählt und beschließt Gesetze und den Haushalt mit; er kann den Kanzler aber nicht absetzen.",
-                  "en": "**Emperor:** king of Prussia, supreme commander of the army, appoints and dismisses the chancellor. **Chancellor:** leads the government but is answerable only to the emperor, not the Reichstag. **Reichstag:** elected by all men from 25, decides laws and the budget together with the Federal Council but cannot remove the chancellor.",
+                  "de": "**Kaiser:** König von Preußen, oberster Befehlshaber des Heeres, ernennt und entlässt den Kanzler. **Reichskanzler:** leitet die Regierung, aber nur dem Kaiser verantwortlich, nicht dem Reichstag. **Bundesrat:** Vertreter der Einzelstaaten, also der Fürsten; er beschließt Gesetze mit dem Reichstag. **Reichstag:** wird von allen Männern ab 25 Jahren gewählt und beschließt Gesetze und den Haushalt mit; er kann den Kanzler aber nicht absetzen.",
+                  "en": "**Emperor:** king of Prussia, supreme commander of the army, appoints and dismisses the chancellor. **Chancellor:** leads the government but is answerable only to the emperor, not the Reichstag. **Federal Council (Bundesrat):** representatives of the member states, that is of the princes; it decides laws together with the Reichstag. **Reichstag:** elected by all men from 25, decides laws and the budget together with the Federal Council but cannot remove the chancellor.",
                 },
             },
             {
@@ -328,20 +327,23 @@
                   {
                     "text":
                       {
-                        "de": "Der Kaiser führte das Heer, der Reichstag hatte kaum Einfluss.",
-                        "en": "The emperor commanded the army; the Reichstag had little influence.",
+                        "de": "Das Heer stand unter dem Oberbefehl des Kaisers, nicht unter Kontrolle des Reichstags.",
+                        "en": "The army was under the emperor's command, not the Reichstag's control.",
                       },
                     "correct": true,
                     "info":
-                      { "de": "Das Militär stand außerhalb der Kontrolle.", "en": "The military was outside control." },
+                      {
+                        "de": "Das Militär blieb außerhalb der Kontrolle des Parlaments.",
+                        "en": "The military stayed outside parliament's control.",
+                      },
                   },
                   {
                     "text": { "de": "Der Reichstag wählte den Kaiser.", "en": "The Reichstag elected the emperor." },
                     "correct": false,
                     "info":
                       {
-                        "de": "Der Kaiser war König von Preußen durch Erbfolge.",
-                        "en": "The emperor was king of Prussia by inheritance.",
+                        "de": "Der Kaiser war König von Preußen und erbte das Amt.",
+                        "en": "The emperor was king of Prussia and inherited the office.",
                       },
                   },
                   {
@@ -356,8 +358,8 @@
                 ],
               "explanation":
                 {
-                  "de": "Alle Männer ab 25 statt nur Steuerzahler.",
-                  "en": "All men from 25 instead of only taxpayers. Das Militär stand außerhalb der Kontrolle. ‖ The military was outside control.",
+                  "de": "Alle Männer ab 25 statt nur Steuerzahler. Das Militär blieb außerhalb der Kontrolle des Parlaments.",
+                  "en": "All men from 25 instead of only taxpayers. The military stayed outside parliament's control.",
                 },
             },
             {

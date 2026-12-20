@@ -151,8 +151,8 @@
                   {
                     "text":
                       {
-                        "de": "Eine Verfassung begrenzt ihre Macht, ein Nationalstaat würde ihre Länder auflösen.",
-                        "en": "A constitution limits their power; a nation state would dissolve their countries.",
+                        "de": "Eine Verfassung begrenzt sie, ein Nationalstaat löste ihre Länder auf.",
+                        "en": "A constitution limits them; a nation state would dissolve their countries.",
                       },
                     "correct": true,
                     "info":
@@ -177,8 +177,8 @@
                   {
                     "text":
                       {
-                        "de": "Beide Gruppen forderten, dass alle Fürsten sofort abdanken sollten.",
-                        "en": "Both groups demanded that all princes abdicate at once.",
+                        "de": "Beide Gruppen forderten, dass die Fürsten sofort abdanken sollten.",
+                        "en": "Both groups demanded that the princes abdicate at once.",
                       },
                     "correct": false,
                     "info":
@@ -242,8 +242,8 @@
                 ],
               "explanation":
                 {
-                  "de": "Eine Kernforderung gegen die Zensur.",
-                  "en": "A core demand against censorship. Es sollte die Macht des Fürsten begrenzen. ‖ It was to limit the prince's power.",
+                  "de": "Eine Kernforderung gegen die Zensur. Es sollte die Macht des Fürsten begrenzen.",
+                  "en": "A core demand against censorship. It was to limit the prince's power.",
                 },
             },
             {

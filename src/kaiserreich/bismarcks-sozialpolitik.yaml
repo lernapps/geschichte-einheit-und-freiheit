@@ -27,8 +27,8 @@
               "type": "text",
               "text":
                 {
-                  "de": "Die Arbeiterpartei wuchs. Bismarck sah in ihr eine Gefahr und nutzte zwei Mittel zugleich: Verbot und Hilfe.",
-                  "en": "The workers' party grew. Bismarck saw a danger in it and used two means at once: ban and help.",
+                  "de": "Die Arbeiterpartei (die Sozialdemokraten, kurz SPD) wuchs. Bismarck sah in ihr eine Gefahr und nutzte zwei Mittel zugleich: Verbot und Hilfe.",
+                  "en": "The workers' party (the Social Democrats, SPD for short) grew. Bismarck saw a danger in it and used two means at once: ban and help.",
                 },
             },
           ],
@@ -36,7 +36,7 @@
       {
         "type": "section",
         "id": "erklaerung",
-        "title": { "de": "Peitsche und Zuckerbrot", "en": "Stick and carrot" },
+        "title": { "de": "Verbot und Hilfe zugleich", "en": "Ban and help at once" },
         "blocks":
           [
             {
@@ -93,8 +93,8 @@
                     "y": 82,
                     "text":
                       {
-                        "de": "Einheit: Reich, gemeinsames Geld, gemeinsames Recht",
-                        "en": "Unity: empire, shared money, shared law",
+                        "de": "Einheit: ein Reich mit einer gemeinsamen Verfassung",
+                        "en": "Unity: one empire with a shared constitution",
                       },
                   },
                   {
@@ -103,8 +103,8 @@
                     "y": 64,
                     "text":
                       {
-                        "de": "Freiheit: Reichstagswahl für Männer, aber Zensur und Sozialistengesetz",
-                        "en": "Freedom: Reichstag vote for men, but censorship and the Anti-Socialist Law",
+                        "de": "Freiheit: Reichstagswahl für Männer, aber Verbote und das Sozialistengesetz",
+                        "en": "Freedom: Reichstag vote for men, but bans and the Anti-Socialist Law",
                       },
                   },
                 ],
@@ -113,8 +113,8 @@
               "type": "text",
               "text":
                 {
-                  "de": "**Gegenwartsbezug:** Auf deinem Lohnzettel würde heute Kranken-, Pflege-, Renten- und Arbeitslosenversicherung stehen. Die Idee dazu stammt aus dieser Zeit. Wählen dürfen heute alle ab 18, Frauen wie Männer, in geheimer Wahl.",
-                  "en": "**Today:** on a pay slip today you would see health, care, pension and unemployment insurance. The idea comes from this time. Today everyone from 18 may vote, women as well as men, in a secret ballot.",
+                  "de": "**Und heute?** Wer arbeitet, zahlt heute Beiträge für Kranken-, Pflege-, Renten- und Arbeitslosenversicherung; sie stehen auf dem Lohnzettel. Die Idee dazu stammt aus dieser Zeit. Wählen dürfen heute alle ab 18, Frauen wie Männer, in geheimer Wahl.",
+                  "en": "**And today?** People who work pay contributions for health, care, pension and unemployment insurance today; they appear on the pay slip. The idea comes from this time. Today everyone from 18 may vote, women as well as men, in a secret ballot.",
                 },
             },
             {
@@ -230,7 +230,7 @@
                   },
                   {
                     "left": { "de": "1889", "en": "1889" },
-                    "right": { "de": "Alters- und Invalidenversicherung", "en": "old-age and disability insurance" },
+                    "right": { "de": "Invaliditäts- und Altersversicherung", "en": "disability and old-age insurance" },
                   },
                 ],
               "distractors": [{ "de": "Wahlrecht für Frauen", "en": "Votes for women" }],
@@ -264,8 +264,8 @@
                   {
                     "text":
                       {
-                        "de": "Einheit und Reichstag ja, aber wenig Freiheit wegen Zensur und Verboten",
-                        "en": "unity and a Reichstag yes, but little freedom because of censorship and bans",
+                        "de": "Einheit und Reichstag ja, aber wenig Freiheit durch Verbote",
+                        "en": "unity and a Reichstag yes, but little freedom through bans",
                       },
                     "correct": true,
                     "info": { "de": "Die Waage hängt zur Einheit.", "en": "The scales tip towards unity." },
@@ -273,8 +273,8 @@
                   {
                     "text":
                       {
-                        "de": "Volle Freiheit, weil der Reichstag das Heer kontrollierte",
-                        "en": "full freedom because the Reichstag controlled the army",
+                        "de": "Volle Freiheit, weil der Reichstag das Heer und den Kanzler kontrollierte",
+                        "en": "full freedom because the Reichstag controlled the army and the chancellor",
                       },
                     "correct": false,
                     "info": { "de": "Der Kaiser führte das Heer.", "en": "The emperor commanded the army." },
@@ -282,27 +282,27 @@
                   {
                     "text":
                       {
-                        "de": "Mehr Freiheit als 1849, weil die Grundrechte galten",
-                        "en": "more freedom than in 1849 because the basic rights applied",
+                        "de": "Mehr Freiheit als 1849, weil die Grundrechte der Paulskirche galten",
+                        "en": "more freedom than in 1849 because the basic rights of St Paul's applied",
                       },
                     "correct": false,
                     "info":
                       {
-                        "de": "Die Grundrechte der Paulskirche galten nie.",
-                        "en": "The basic rights of St Paul's never applied.",
+                        "de": "Sie wurden nicht durchgesetzt und 1851 wieder aufgehoben.",
+                        "en": "They were not enforced and repealed again in 1851.",
                       },
                   },
                   {
                     "text":
                       {
-                        "de": "Keine Einheit, weil die Einzelstaaten selbstständig blieben",
-                        "en": "no unity because the member states stayed independent",
+                        "de": "Keine Einheit, weil die Einzelstaaten fast ganz selbstständig blieben",
+                        "en": "no unity because the member states stayed almost fully independent",
                       },
                     "correct": false,
                     "info":
                       {
-                        "de": "Das Reich war ein einheitlicher Bundesstaat.",
-                        "en": "The empire was a unified federal state.",
+                        "de": "Das Reich war ein Staat mit einer Verfassung und einem Kaiser.",
+                        "en": "The empire was one state with a constitution and an emperor.",
                       },
                   },
                 ],

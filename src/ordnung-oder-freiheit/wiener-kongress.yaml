@@ -51,8 +51,8 @@
               "type": "text",
               "text":
                 {
-                  "de": "Für Deutschland entstand der **Deutsche Bund**: ein lockerer Zusammenschluss von 39 Staaten. Er hatte keinen Kaiser, keine gemeinsame Regierung und kein gemeinsames Parlament. Nur Gesandte der Fürsten trafen sich in Frankfurt.",
-                  "en": "For Germany the **German Confederation** was formed: a loose union of 39 states. It had no emperor, no shared government and no shared parliament. Only envoys of the princes met in Frankfurt.",
+                  "de": "Für Deutschland entstand der **Deutsche Bund**: ein lockerer Zusammenschluss von bis zu 39 Staaten. Er hatte keinen Kaiser, keine gemeinsame Regierung und kein gemeinsames Parlament. Nur Gesandte (Vertreter der Fürsten) trafen sich in Frankfurt.",
+                  "en": "For Germany the **German Confederation** was formed: a loose union of up to 39 states. It had no emperor, no shared government and no shared parliament. Only envoys (representatives of the princes) met in Frankfurt.",
                 },
             },
             {
@@ -73,8 +73,8 @@
                         "orte": ["wien", "berlin", "frankfurt", "muenchen"],
                         "satz":
                           {
-                            "de": "1815: Der Deutsche Bund besteht aus 39 Staaten, darunter Österreich, Preußen und Bayern. In Frankfurt tagt die Bundesversammlung.",
-                            "en": "1815: the German Confederation has 39 states, among them Austria, Prussia and Bavaria. Its assembly meets in Frankfurt.",
+                            "de": "1815: Der Deutsche Bund besteht aus knapp 40 Staaten, darunter Österreich, Preußen und Bayern. In Frankfurt tagt die Bundesversammlung.",
+                            "en": "1815: the German Confederation has almost 40 states, among them Austria, Prussia and Bavaria. Its assembly meets in Frankfurt.",
                           },
                       },
                     ],
@@ -103,8 +103,8 @@
               "type": "text",
               "text":
                 {
-                  "de": "Die Karte zeigt das Gebiet des Bundes, vereinfacht. Österreich und Preußen sind die größten Staaten. Die Namen und die Farben stehen in der Legende unter der Karte.",
-                  "en": "The map shows the area of the confederation, simplified. Austria and Prussia are the largest states. Names and colours are in the key under the map.",
+                  "de": "Die Karte zeigt das Gebiet des Bundes, vereinfacht. Österreich und Preußen sind die größten Staaten. Preußen liegt in zwei getrennten Teilen: im Westen (Rheinland) und im Osten. Die Namen und die Farben stehen in der Legende unter der Karte.",
+                  "en": "The map shows the area of the confederation, simplified. Austria and Prussia are the largest states. Prussia lies in two separate parts: in the west (Rhineland) and in the east. Names and colours are in the key under the map.",
                 },
             },
             {
@@ -116,8 +116,8 @@
                     "type": "text",
                     "text":
                       {
-                        "de": "Der Deutsche Bund war **kein Nationalstaat**. Er sicherte die Macht der Fürsten. Wer sich einen gemeinsamen Staat wünschte, wurde enttäuscht.",
-                        "en": "The German Confederation was **not a nation state**. It secured the power of the princes. People who wished for a shared state were disappointed.",
+                        "de": "Der Deutsche Bund war **kein Nationalstaat** (ein Staat, in dem eine Nation zusammenlebt). Er sicherte die Macht der Fürsten. Wer sich einen gemeinsamen Staat wünschte, wurde enttäuscht.",
+                        "en": "The German Confederation was **not a nation state** (a state in which a nation lives together). It secured the power of the princes. People who wished for a shared state were disappointed.",
                       },
                   },
                 ],
@@ -217,17 +217,14 @@
               "id": "k1-wk-staaten",
               "text":
                 {
-                  "de": "Aus wie vielen Staaten bestand der Deutsche Bund bei der Gründung?",
-                  "en": "How many states did the German Confederation have when it was founded?",
+                  "de": "Aus etwa wie vielen Staaten bestand der Deutsche Bund in seinen ersten Jahren?",
+                  "en": "About how many states did the German Confederation have in its first years?",
                 },
               "answer": 39,
-              "tolerance": 0,
+              "tolerance": 1,
               "unit": { "de": "Staaten", "en": "states" },
               "explanation":
-                {
-                  "de": "Es waren 39 Staaten, darunter Könige, Fürsten und Freie Städte.",
-                  "en": "There were 39 states, among them kings, princes and free cities.",
-                },
+                { "de": "Es waren knapp 40, genau 39 ab 1817.", "en": "There were almost 40, exactly 39 from 1817." },
             },
             {
               "type": "matching",

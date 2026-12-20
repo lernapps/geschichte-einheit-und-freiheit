@@ -43,8 +43,8 @@
               "type": "text",
               "text":
                 {
-                  "de": "Im April 1849 bot die Nationalversammlung dem preußischen König Friedrich Wilhelm IV. die Kaiserkrone an. Er lehnte ab: Er wollte keine Krone aus der Hand von Abgeordneten, sondern nur von Fürsten. Die Fürsten ließen ihre Truppen marschieren. Aufstände für die Verfassung, etwa in Baden und Sachsen, schlugen preußische Soldaten nieder. Die Nationalversammlung wurde aufgelöst.",
-                  "en": "In April 1849 the National Assembly offered the Prussian king Frederick William IV the imperial crown. He refused: he did not want a crown from delegates, only from princes. The princes sent their troops. Uprisings for the constitution, for example in Baden and Saxony, were put down by Prussian soldiers. The National Assembly was dissolved.",
+                  "de": "Im April 1849 bot die Nationalversammlung dem preußischen König Friedrich Wilhelm IV. die Kaiserkrone an. Er lehnte ab: Er wollte keine Krone aus der Hand von Abgeordneten, sondern nur mit Zustimmung der Fürsten. Die Fürsten ließen ihre Truppen marschieren. Aufstände für die Verfassung, etwa in Baden und Sachsen, schlugen preußische Soldaten nieder. Die Nationalversammlung wurde aufgelöst.",
+                  "en": "In April 1849 the National Assembly offered the Prussian king Frederick William IV the imperial crown. He refused: he did not want a crown from delegates, only with the princes' consent. The princes sent their troops. Uprisings for the constitution, for example in Baden and Saxony, were put down by Prussian soldiers. The National Assembly was dissolved.",
                 },
             },
             {
@@ -99,8 +99,8 @@
                 },
               "caption":
                 {
-                  "de": "Die Waage „Einheit – Freiheit“ 1849: Beides stand auf dem Papier, nichts wurde Wirklichkeit.",
-                  "en": 'The scales "unity – freedom" in 1849: both existed on paper, nothing became real.',
+                  "de": "Die Waage „Einheit – Freiheit“ 1849: Beides stand auf dem Papier und wurde nicht durchgesetzt.",
+                  "en": 'The scales "unity – freedom" in 1849: both existed on paper and were not enforced.',
                 },
               "legend": true,
               "source": { "de": "eigene Zeichnung", "en": "own drawing" },
@@ -123,8 +123,8 @@
                     "y": 58,
                     "text":
                       {
-                        "de": "Freiheit: Grundrechte, aber nicht in Kraft",
-                        "en": "Freedom: basic rights but not in force",
+                        "de": "Freiheit: Grundrechte beschlossen, aber nicht durchgesetzt",
+                        "en": "Freedom: basic rights decided but not enforced",
                       },
                   },
                 ],
@@ -205,8 +205,8 @@
                 ],
               "explanation":
                 {
-                  "de": "Ohne Soldaten konnte es nichts erzwingen.",
-                  "en": "Without soldiers it could enforce nothing. Damit konnten sie zurückschlagen. ‖ With that they could strike back. Die Revolution verlor Schwung. ‖ The revolution lost momentum.",
+                  "de": "Ohne Soldaten konnte es nichts erzwingen. Damit konnten sie zurückschlagen. Die Revolution verlor Schwung.",
+                  "en": "Without soldiers it could enforce nothing. With that they could strike back. The revolution lost momentum.",
                 },
             },
             {
@@ -222,31 +222,34 @@
                   {
                     "text":
                       {
-                        "de": "Er wollte keine Krone aus der Hand eines Parlaments, sondern von den Fürsten.",
-                        "en": "He did not want a crown from a parliament but from the princes.",
+                        "de": "Er wollte keine Krone von einem Parlament, nur mit Zustimmung der Fürsten.",
+                        "en": "He did not want a crown from a parliament, only with the princes' consent.",
                       },
                     "correct": true,
                     "info":
                       {
-                        "de": "Er hielt seine Herrschaft für ein Recht von Gott und Fürsten.",
-                        "en": "He saw his rule as a right from God and princes.",
+                        "de": "Er sah seine Herrschaft als von Gott gegeben (Gottesgnadentum) und wollte die Fürsten nicht gegen sich haben.",
+                        "en": "He saw his rule as given by God (divine right) and did not want the princes against him.",
                       },
                   },
                   {
                     "text":
                       {
-                        "de": "Er fürchtete einen Krieg mit Frankreich, wenn er die Krone nahm.",
-                        "en": "He feared a war with France if he took the crown.",
+                        "de": "Er fürchtete einen Krieg mit Frankreich, wenn er die Kaiserkrone annahm.",
+                        "en": "He feared a war with France if he accepted the imperial crown.",
                       },
                     "correct": false,
                     "info":
-                      { "de": "Der Grund war seine Haltung zur Macht.", "en": "The reason was his view of power." },
+                      {
+                        "de": "Gegner fürchtete er eher im Inneren: Österreich und die anderen Fürsten.",
+                        "en": "He feared opponents rather inside Germany: Austria and the other princes.",
+                      },
                   },
                   {
                     "text":
                       {
-                        "de": "Er war schon Kaiser von Österreich und wollte nicht teilen.",
-                        "en": "He was already emperor of Austria and did not want to share.",
+                        "de": "Er war schon Kaiser von Österreich und wollte sein Reich nicht teilen.",
+                        "en": "He was already emperor of Austria and did not want to share his realm.",
                       },
                     "correct": false,
                     "info": { "de": "Er war König von Preußen.", "en": "He was king of Prussia." },
@@ -254,8 +257,8 @@
                   {
                     "text":
                       {
-                        "de": "Das Parlament verlangte, dass er auf Preußen verzichtete.",
-                        "en": "The parliament demanded that he give up Prussia.",
+                        "de": "Das Parlament verlangte, dass er auf den Thron in Preußen verzichtete.",
+                        "en": "The parliament demanded that he give up the throne in Prussia.",
                       },
                     "correct": false,
                     "info": { "de": "Davon stand nichts im Angebot.", "en": "Nothing of this was in the offer." },
@@ -263,8 +266,8 @@
                 ],
               "explanation":
                 {
-                  "de": "Er hielt seine Herrschaft für ein Recht von Gott und Fürsten.",
-                  "en": "He saw his rule as a right from God and princes.",
+                  "de": "Er sah seine Herrschaft als von Gott gegeben (Gottesgnadentum) und wollte die Fürsten nicht gegen sich haben.",
+                  "en": "He saw his rule as given by God (divine right) and did not want the princes against him.",
                 },
             },
             {
@@ -313,8 +316,8 @@
                   {
                     "text":
                       {
-                        "de": "Beides blieb auf dem Papier: kein Reich, Grundrechte nicht in Kraft.",
-                        "en": "Both stayed on paper: no empire, basic rights not in force.",
+                        "de": "Beides blieb auf dem Papier, nichts wurde durchgesetzt.",
+                        "en": "Both stayed on paper, nothing was enforced.",
                       },
                     "correct": true,
                     "info":
@@ -326,8 +329,8 @@
                   {
                     "text":
                       {
-                        "de": "Die Einheit gelang, nur die Freiheit blieb aus.",
-                        "en": "Unity succeeded, only freedom was missing.",
+                        "de": "Die Einheit gelang, nur die Freiheit blieb aus und fehlte.",
+                        "en": "Unity succeeded, only freedom was missing and lacking.",
                       },
                     "correct": false,
                     "info": { "de": "Es entstand kein gemeinsamer Staat.", "en": "No shared state arose." },
@@ -335,12 +338,15 @@
                   {
                     "text":
                       {
-                        "de": "Die Freiheit gelang, nur die Einheit blieb aus.",
-                        "en": "Freedom succeeded, only unity was missing.",
+                        "de": "Die Freiheit gelang, nur die Einheit blieb aus und fehlte.",
+                        "en": "Freedom succeeded, only unity was missing and lacking.",
                       },
                     "correct": false,
                     "info":
-                      { "de": "Die Grundrechte traten nicht in Kraft.", "en": "The basic rights did not take effect." },
+                      {
+                        "de": "Die Grundrechte wurden nicht durchgesetzt.",
+                        "en": "The basic rights were not enforced.",
+                      },
                   },
                   {
                     "text":
@@ -348,8 +354,8 @@
                     "correct": false,
                     "info":
                       {
-                        "de": "In Preußen setzte der König eine Verfassung von oben durch.",
-                        "en": "In Prussia the king imposed a constitution from above.",
+                        "de": "Auch in Preußen setzte sich die Revolution nicht durch.",
+                        "en": "In Prussia too the revolution did not prevail.",
                       },
                   },
                 ],

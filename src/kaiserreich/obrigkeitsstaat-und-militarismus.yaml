@@ -51,8 +51,8 @@
               "type": "text",
               "text":
                 {
-                  "de": "Im Oktober 1906 zog der arbeitslose Schuhmacher **Wilhelm Voigt** eine Hauptmannsuniform an, nahm Soldaten auf der Straße unter sein Kommando und besetzte das Rathaus von Köpenick bei Berlin. Er ließ den Bürgermeister verhaften und nahm die Stadtkasse mit. Niemand fragte nach einem Befehl, die Uniform genügte. Voigt wurde gefasst und verurteilt, später aber vom Kaiser begnadigt. Viele lachten, zugleich zeigte der Fall, wie blind viele der Uniform gehorchten.",
-                  "en": "In October 1906 the unemployed shoemaker **Wilhelm Voigt** put on a captain's uniform, took soldiers in the street under his command and occupied the town hall of Köpenick near Berlin. He had the mayor arrested and took the town treasury. Nobody asked for an order; the uniform was enough. Voigt was caught and convicted but later pardoned by the emperor. Many laughed, yet the case showed how blindly many obeyed a uniform.",
+                  "de": "Im Oktober 1906 zog der arbeitslose Schuhmacher **Wilhelm Voigt** eine Hauptmannsuniform an, nahm Soldaten auf der Straße unter sein Kommando und besetzte das Rathaus von Köpenick bei Berlin. Er ließ den Bürgermeister verhaften und nahm die Stadtkasse mit. Niemand fragte nach einem Befehl, die Uniform genügte. Voigt wurde gefasst und verurteilt, später aber vom Kaiser begnadigt (vorzeitig aus der Haft entlassen). Viele lachten, zugleich zeigte der Fall, wie blind viele der Uniform gehorchten.",
+                  "en": "In October 1906 the unemployed shoemaker **Wilhelm Voigt** put on a captain's uniform, took soldiers in the street under his command and occupied the town hall of Köpenick near Berlin. He had the mayor arrested and took the town treasury. Nobody asked for an order; the uniform was enough. Voigt was caught and convicted but later pardoned by the emperor (released early from prison). Many laughed, yet the case showed how blindly many obeyed a uniform.",
                 },
             },
             {
@@ -70,15 +70,15 @@
                   [
                     { "de": "Gesellschaft", "en": "Society" },
                     {
-                      "de": "Wer Reserveoffizier war, hatte hohes Ansehen.",
-                      "en": "A reserve officer had high standing.",
+                      "de": "Wer Reserveoffizier war (ein ausgebildeter Offizier außerhalb des Dienstes), hatte hohes Ansehen.",
+                      "en": "A reserve officer (a trained officer outside active service) had high standing.",
                     },
                   ],
                   [
                     { "de": "Feiern", "en": "Celebrations" },
                     {
-                      "de": "Sedantag: Feier des Sieges über Frankreich",
-                      "en": "Sedan Day: celebration of the victory over France",
+                      "de": "Sedantag: Feier des Siegs über Frankreich bei Sedan 1870",
+                      "en": "Sedan Day: celebration of the victory over France at Sedan in 1870",
                     },
                   ],
                   [
@@ -245,8 +245,8 @@
                 ],
               "explanation":
                 {
-                  "de": "Der Offiziersrang war ein Statussymbol.",
-                  "en": "Officer rank was a status symbol. Der Sieg über Frankreich wurde gefeiert. ‖ The victory over France was celebrated. Macht sollte sichtbar werden. ‖ Power was to be made visible.",
+                  "de": "Der Offiziersrang war ein Statussymbol. Der Sieg über Frankreich wurde gefeiert. Macht sollte sichtbar werden.",
+                  "en": "Officer rank was a status symbol. The victory over France was celebrated. Power was to be made visible.",
                 },
             },
             {
@@ -260,8 +260,8 @@
               "answer": false,
               "explanation":
                 {
-                  "de": "Viele lachten und fanden ihn sympathisch; der Kaiser begnadigte ihn.",
-                  "en": "Many laughed and liked him; the emperor pardoned him.",
+                  "de": "Viele lachten über den Streich, und der Kaiser begnadigte ihn später.",
+                  "en": "Many laughed at the prank, and the emperor later pardoned him.",
                 },
             },
           ],
