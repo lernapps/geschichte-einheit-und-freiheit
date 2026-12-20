@@ -101,3 +101,11 @@ Blöcke der Plattform, keine eigene Übungskomponente.
 5. Für Kapitel 4: Karte nutzt dieselbe Grundkarte; Quellen von Frauen und jüdischen Familien als Quelle mit
    Kärtchen, Menschen sprechen nur mit Worten aus Quellen, erfundene Figuren mit Marke „erfunden“.
 6. `npx vp check --fix`, `npx vp build`, `npx --no -- lernapps check`, Commit auf `work`, Vorschau-PR.
+
+## Rules learned from mistakes
+
+- Das Etikett des Zeitstrahl-Abschnitts (`abschnitt.name`) kurz halten (ein bis zwei Wörter, „Reich“, „1848/49“): Lange
+  Namen laufen bei 360 px über die Seite hinaus (Regel `usable-at-360px`).
+- In `matching` müssen die rechten Einträge verschieden sein (der Build lehnt doppelte ab).
+- Fahnen im Kaiserreich sind Schwarz-Weiß-Rot, nicht Schwarz-Rot-Gold (Gold gehört zur Nationalbewegung und zu 1848/49).
+- Falsche Optionen gleich lang und als typische Fehlvorstellungen schreiben; Wahr/Falsch ohne Signalwörter wie „ganz“, „völlig“.
