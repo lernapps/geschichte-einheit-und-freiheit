@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: explore
+phase: plan
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -36,6 +36,10 @@ Lernende (Sek I) erklären, wie aus dem Wunsch nach Einheit und Freiheit nach 18
 - Nicht dabei: Napoleon (#515), Soziale Frage (#516), Kapitel 4 (Frauen, Juden).
 - Quellen/Bilder: Wikimedia Commons ist von hier oft gesperrt; eigene SVG als Zeichnung/Nachzeichnung gekennzeichnet. Historische Karten selbst gezeichnet (grob) auf Natural-Earth-Küsten.
 - Ungeprüft: alle Fakten sind aus dem Fachwissen und der Lernlandkarte, Belege stehen im PR.
+- Seiten je Kapitel: siehe „Content method“. Pro Kompetenz eine Seite, je Kapitel eine Startseite mit Wiederholung (recap), Zeitstrahl und Leitfrage.
+- Wege: Ordnen (Ereignisse), Zuordnen (Begriffe, Maßnahmen), Quelle lesen mit Kärtchen (Lied der Deutschen, Kaiserproklamation), Urteil mit Waage. Fehlvorstellungen: Einheit = Freiheit, groß-/kleindeutsch, Kaiserreich als Demokratie, Hambach = Revolution.
+- Umfang: drin Kapitel 1–3 (zwölf Bausteine), Deutsch und Englisch; draußen Napoleon (#515), Soziale Frage (#516), Kapitel 4 (Frauen, Juden). Kein `scope` (keine offenen Aufgaben).
+- Quellen geöffnet: nur Lernlandkarte (geschichte.json) und Vorgaben im Branch vorgaben; Wikimedia/Fachliteratur nicht geöffnet (Zugriff), Fakten ungeprüft.
 
 ## Explore
 
@@ -60,20 +64,21 @@ Lernende (Sek I) erklären, wie aus dem Wunsch nach Einheit und Freiheit nach 18
       skills and adds the archetype's tasks to this plan.
 - [x] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
       archetype" under the topic "Look and feel" of "Answers".
-- [ ] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
+- [x] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
       already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
       with "(guess)".
-- [ ] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
+- [x] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
       competencies by chapter with their ids, the sources you opened.
-- [ ] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
+- [x] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
       skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
-- [ ] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
+- [x] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
       off), and which misconception the feedback catches.
-- [ ] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
+- [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Ich gebe plan done frei, mach weiter
 
 ### Answers
 
@@ -103,17 +108,17 @@ Lernende (Sek I) erklären, wie aus dem Wunsch nach Einheit und Freiheit nach 18
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
 - [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
@@ -131,6 +136,10 @@ page, which a link. -->
 - Muster: Einstieg mit Frage/Material, Erklärung, Merke, Übung steigend (erkennen, anwenden, begründen); Pflichtübung je Seite aus single-choice, multiple-choice, true-false, ordering (ohne Zahl in Optionen), matching, number.
 - Bilder: eigene SVG (Waage, Fahne, Kaiserproklamation als Nachzeichnung) mit Herkunft; beschriftet über `labelled-figure`.
 - Komponenten nur zur Anzeige (G-01, G-02, G-03). Kapitel 4 ergänzt ein späterer Agent als Kapitel `gleiche-rechte` in `src/app.yaml`.
+- Muster je Kompetenz: Begriffe → Zuordnen/Einfachauswahl mit Fehlvorstellungen; Abläufe → Ordnen ohne Zahlen; Quellen → Kärtchen plus Einordnungsfrage; Urteil → Einfachauswahl mit vier glaubhaften Urteilen. Falsche Antwort: die Rückmeldung nennt die Fehlvorstellung, nie die Lösung.
+- Engagement je Seite: Einstieg mit Ziel und kurzer Szene (Paris 1848, Köpenick 1906), dann Erklärung mit Karte, Tabelle oder Bild, dann Übung; Belohnung: Urteil mit der Waage am Kapitelende; Geschichte: die Waage „Einheit – Freiheit“ trägt durch alle drei Kapitel.
+- Figuren/Komponenten: Karte zeigt Stände (Bund 1815, Paulskirche groß-/klein, Reich 1871), man schaltet um und liest den Satz darunter; Schaubild zeigt, wer wen ernennt, wählt oder berät, die Sätze darunter tragen die Pfeile; Zeitstrahl zeigt den Kapitelabschnitt. Sie zeigen nur, geübt wird mit Blöcken.
+- Wiederholungen statt Nachbau: napoleon, ende-des-reiches-1806, was-ist-eine-revolution, konstitutionelle-monarchie, antworten-auf-die-soziale-frage, sozialismus-und-kommunismus.
 
 ## Code
 
@@ -150,12 +159,17 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Musterseite: Kapitel 1, Seite Hambacher Fest aus vorbau/src einspielen (Karte, Waage, Quelle, Urteil) und im Build prüfen
+<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Kapitel 1 (Start, Wiener Kongress, Nationalbewegung, Liberalismus und Nationalismus, Restauration) aus vorbau/src einspielen
+- [ ] Kapitel 2 (Start, Revolution 1848, Paulskirche, Scheitern) einspielen
+- [ ] Kapitel 3 (Start, Reichsgründung, Verfassung, Obrigkeitsstaat, Sozialpolitik) einspielen
+- [ ] Zwei Prüfer (Lernende, Fach) und Funde einarbeiten; Vorschau-PR work nach main
+<!-- tasks: pages (4 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
