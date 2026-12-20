@@ -182,8 +182,8 @@
           "options": [
             {
               "text": {
-                "de": "Ein Monarch, dessen Macht eine Verfassung begrenzt",
-                "en": "a monarch whose power a constitution limits"
+                "de": "Ein König regiert, aber eine Verfassung begrenzt seine Macht.",
+                "en": "A king rules, but a constitution limits his power."
               },
               "correct": true,
               "info": {
@@ -193,19 +193,19 @@
             },
             {
               "text": {
-                "de": "Ein Monarch ohne jede Grenze",
-                "en": "a monarch without any limit"
+                "de": "Der König regiert allein, das Parlament darf nur beraten.",
+                "en": "The king rules alone; parliament may only advise."
               },
               "correct": false,
               "info": {
-                "de": "Das wäre Absolutismus.",
-                "en": "That would be absolutism."
+                "de": "Das beschreibt den Absolutismus.",
+                "en": "That describes absolutism."
               }
             },
             {
               "text": {
-                "de": "Ein gewählter Präsident",
-                "en": "an elected president"
+                "de": "Ein gewählter Präsident führt den Staat mit dem Parlament.",
+                "en": "An elected president leads the state with parliament."
               },
               "correct": false,
               "info": {
@@ -215,13 +215,13 @@
             },
             {
               "text": {
-                "de": "Ein Land ohne Parlament",
-                "en": "a country without a parliament"
+                "de": "Der Adel wählt den König und kontrolliert ihn.",
+                "en": "The nobles elect the king and control him."
               },
               "correct": false,
               "info": {
-                "de": "Ein Parlament gehört dazu.",
-                "en": "A parliament is part of it."
+                "de": "Das wäre eine Wahlmonarchie.",
+                "en": "That would be an elective monarchy."
               }
             }
           ],

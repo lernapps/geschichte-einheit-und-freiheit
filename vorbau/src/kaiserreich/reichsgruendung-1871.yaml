@@ -280,19 +280,19 @@
           "options": [
             {
               "text": {
-                "de": "Fürsten und Krieg schufen das Reich, nicht das Volk.",
-                "en": "Princes and war created the empire, not the people."
+                "de": "Fürsten und Kriege schufen das Reich, ein Parlament entschied nicht.",
+                "en": "Princes and wars created the empire; a parliament did not decide."
               },
               "correct": true,
               "info": {
-                "de": "Anders als 1848 entschied nicht ein gewähltes Parlament.",
+                "de": "Anders als 1848 entschied kein gewähltes Parlament.",
                 "en": "Unlike 1848, no elected parliament decided."
               }
             },
             {
               "text": {
-                "de": "Das Volk wählte den Kaiser.",
-                "en": "The people elected the emperor."
+                "de": "Ein gewähltes Parlament rief den Kaiser aus.",
+                "en": "An elected parliament proclaimed the emperor."
               },
               "correct": false,
               "info": {
@@ -302,29 +302,29 @@
             },
             {
               "text": {
-                "de": "Das Reich entstand durch ein Gesetz des Papstes.",
-                "en": "The empire arose through a law of the pope."
+                "de": "Die Bürger erkämpften das Reich in einer Revolution.",
+                "en": "The citizens won the empire in a revolution."
               },
               "correct": false,
               "info": {
-                "de": "Mit dem Papst hatte das nichts zu tun.",
-                "en": "The pope had nothing to do with it."
+                "de": "Das war 1848, und es scheiterte.",
+                "en": "That was 1848, and it failed."
               }
             },
             {
               "text": {
-                "de": "Österreich führte das Reich.",
-                "en": "Austria led the empire."
+                "de": "Österreich und Preußen gründeten es gemeinsam.",
+                "en": "Austria and Prussia founded it together."
               },
               "correct": false,
               "info": {
-                "de": "Österreich blieb draußen.",
-                "en": "Austria stayed outside."
+                "de": "Österreich wurde 1866 besiegt und blieb draußen.",
+                "en": "Austria was beaten in 1866 and stayed outside."
               }
             }
           ],
           "explanation": {
-            "de": "Anders als 1848 entschied nicht ein gewähltes Parlament.",
+            "de": "Anders als 1848 entschied kein gewähltes Parlament.",
             "en": "Unlike 1848, no elected parliament decided."
           }
         },
@@ -376,13 +376,13 @@
           "type": "true-false",
           "id": "k3-rg-oesterreich",
           "text": {
-            "de": "Österreich gehörte 1871 zum Deutschen Kaiserreich.",
-            "en": "Austria belonged to the German Empire in 1871."
+            "de": "Nach 1866 gehörte Österreich zum Norddeutschen Bund.",
+            "en": "After 1866 Austria belonged to the North German Confederation."
           },
           "answer": false,
           "explanation": {
-            "de": "Seit 1866 war es ausgeschlossen.",
-            "en": "Since 1866 it had been excluded."
+            "de": "Österreich schied aus Deutschland aus.",
+            "en": "Austria left Germany."
           }
         },
         {
@@ -547,14 +547,14 @@
           "type": "single-choice",
           "id": "k3-rg-bild",
           "text": {
-            "de": "Was verrät das Gemälde über die Reichsgründung?",
-            "en": "What does the painting reveal about the founding of the empire?"
+            "de": "Was verrät das Gemälde von Anton von Werner über die Reichsgründung?",
+            "en": "What does Anton von Werner's painting reveal about the founding of the empire?"
           },
           "options": [
             {
               "text": {
-                "de": "Es zeigt die Sicht der Fürsten und des Militärs, das Volk fehlt.",
-                "en": "It shows the view of princes and the military; the people are missing."
+                "de": "Es zeigt die Sicht der Fürsten und Offiziere, das Volk fehlt.",
+                "en": "It shows the view of princes and officers; the people are missing."
               },
               "correct": true,
               "info": {
@@ -564,39 +564,43 @@
             },
             {
               "text": {
-                "de": "Es zeigt genau, was geschah, wie ein Foto.",
-                "en": "It shows exactly what happened, like a photograph."
+                "de": "Es zeigt den Tag genau so, wie ein Foto ihn festgehalten hätte.",
+                "en": "It shows the day exactly as a photograph would have caught it."
               },
               "correct": false,
               "info": {
-                "de": "Es entstand Jahre später und wurde angepasst.",
-                "en": "It was made years later and altered."
+                "de": "Es wurde Jahre später gemalt und angepasst.",
+                "en": "It was painted years later and altered."
               }
             },
             {
               "text": {
-                "de": "Es zeigt das Volk jubelnd im Saal.",
-                "en": "It shows the people cheering in the hall."
+                "de": "Es zeigt, dass der Reichstag den Kaiser gewählt hat.",
+                "en": "It shows that the Reichstag elected the emperor."
+              },
+              "correct": false,
+              "info": {
+                "de": "Es gab keine Wahl, und keine Abgeordneten sind zu sehen.",
+                "en": "There was no election and no delegates are shown."
+              }
+            },
+            {
+              "text": {
+                "de": "Es zeigt, wie das Volk in Versailles den Kaiser feierte.",
+                "en": "It shows how the people celebrated the emperor in Versailles."
               },
               "correct": false,
               "info": {
                 "de": "Das Volk ist nicht dabei.",
                 "en": "The people are not there."
               }
-            },
-            {
-              "text": {
-                "de": "Es zeigt die Wahl des Kaisers.",
-                "en": "It shows the election of the emperor."
-              },
-              "correct": false,
-              "info": {
-                "de": "Es gab keine Wahl.",
-                "en": "There was no election."
-              }
             }
           ],
           "explanation": {
+            "de": "Es ist inszeniert und zeigt nur Fürsten und Offiziere.",
+            "en": "It is staged and shows only princes and officers."
+          },
+          "hint": {
             "de": "Frage: Wer ist auf dem Bild, wer fehlt?",
             "en": "Ask: who is in the picture, who is missing?"
           }

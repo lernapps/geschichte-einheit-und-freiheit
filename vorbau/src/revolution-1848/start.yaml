@@ -164,30 +164,19 @@
           "options": [
             {
               "text": {
-                "de": "Das Ereignis, das den Aufstand auslöst",
-                "en": "the event that sets off the uprising"
+                "de": "Das Ereignis, das den Aufstand unmittelbar auslöst",
+                "en": "the event that directly sets off the uprising"
               },
               "correct": true,
               "info": {
-                "de": "Der Anlass ist der Funke, die Ursachen liegen tiefer.",
-                "en": "The trigger is the spark; the causes lie deeper."
+                "de": "Der Anlass ist der Funke.",
+                "en": "The trigger is the spark."
               }
             },
             {
               "text": {
-                "de": "Das, was nach dem Aufstand bleibt",
-                "en": "what remains after the uprising"
-              },
-              "correct": false,
-              "info": {
-                "de": "Das sind die Folgen.",
-                "en": "Those are the consequences."
-              }
-            },
-            {
-              "text": {
-                "de": "Die lange Unzufriedenheit der Menschen",
-                "en": "people's long discontent"
+                "de": "Die tieferen Gründe, die lange vorher entstanden sind",
+                "en": "the deeper reasons that arose long before"
               },
               "correct": false,
               "info": {
@@ -197,19 +186,30 @@
             },
             {
               "text": {
-                "de": "Der Name des Anführers",
-                "en": "the name of the leader"
+                "de": "Die Veränderungen, die nach dem Aufstand bleiben",
+                "en": "the changes that remain after the uprising"
               },
               "correct": false,
               "info": {
-                "de": "Ein Name erklärt nichts.",
-                "en": "A name explains nothing."
+                "de": "Das sind die Folgen.",
+                "en": "Those are the consequences."
+              }
+            },
+            {
+              "text": {
+                "de": "Die Menschen, die den Aufstand anführen und planen",
+                "en": "the people who lead and plan the uprising"
+              },
+              "correct": false,
+              "info": {
+                "de": "Anführer sind keine Kategorie von Ursache, Anlass, Folge.",
+                "en": "Leaders are not a category of cause, trigger, consequence."
               }
             }
           ],
           "explanation": {
-            "de": "Der Anlass ist der Funke, die Ursachen liegen tiefer.",
-            "en": "The trigger is the spark; the causes lie deeper."
+            "de": "Der Anlass ist der Funke.",
+            "en": "The trigger is the spark."
           }
         }
       ]

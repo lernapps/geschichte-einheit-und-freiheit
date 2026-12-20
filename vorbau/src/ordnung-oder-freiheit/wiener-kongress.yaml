@@ -177,50 +177,54 @@
           "options": [
             {
               "text": {
-                "de": "Ruhe und die alte Ordnung wiederherstellen",
-                "en": "restore calm and the old order"
+                "de": "Die alte Ordnung der Fürsten sichern und neue Kriege verhindern",
+                "en": "secure the princes' old order and prevent new wars"
               },
               "correct": true,
               "info": {
-                "de": "Genau: Nach den Kriegen sollte Europa stabil werden.",
-                "en": "Right: after the wars, Europe was to become stable."
+                "de": "Nach den Kriegen sollte Europa stabil werden.",
+                "en": "After the wars Europe was to become stable."
               }
             },
             {
               "text": {
-                "de": "Neue Republiken gründen",
-                "en": "found new republics"
+                "de": "Die Ideen der Französischen Revolution in Europa verbreiten",
+                "en": "spread the ideas of the French Revolution across Europe"
               },
               "correct": false,
               "info": {
-                "de": "Die Fürsten wollten ihre Herrschaft sichern, keine Republiken.",
-                "en": "The princes wanted to secure their rule, not republics."
+                "de": "Die Fürsten wollten diese Ideen gerade zurückdrängen.",
+                "en": "The princes wanted to push these ideas back."
               }
             },
             {
               "text": {
-                "de": "Ein deutsches Parlament wählen lassen",
-                "en": "have a German parliament elected"
+                "de": "Europa nach Sprachen und Völkern neu in Staaten aufteilen",
+                "en": "divide Europe into states by language and peoples"
               },
               "correct": false,
               "info": {
-                "de": "Ein Parlament gab es im Bund nicht.",
-                "en": "The confederation had no parliament."
+                "de": "Nationen spielten für sie keine Rolle.",
+                "en": "Nations played no role for them."
               }
             },
             {
               "text": {
-                "de": "Napoleon zum Kaiser von Europa machen",
-                "en": "make Napoleon emperor of Europe"
+                "de": "Ein Bündnis der Völker mit gewählten Vertretern gründen",
+                "en": "found an alliance of peoples with elected representatives"
               },
               "correct": false,
               "info": {
-                "de": "Napoleon war besiegt.",
-                "en": "Napoleon had been defeated."
+                "de": "Es tagten Fürsten und Minister, keine Gewählten.",
+                "en": "Princes and ministers met, not elected delegates."
               }
             }
           ],
           "explanation": {
+            "de": "Nach den Kriegen sollte Europa stabil werden.",
+            "en": "After the wars Europe was to become stable."
+          },
+          "hint": {
             "de": "Die drei Ideen der Fürsten helfen.",
             "en": "The three ideas of the princes help."
           }
@@ -229,13 +233,13 @@
           "type": "true-false",
           "id": "k1-wk-bund",
           "text": {
-            "de": "Der Deutsche Bund hatte ein gemeinsames Parlament und einen gemeinsamen Kaiser.",
-            "en": "The German Confederation had a shared parliament and a shared emperor."
+            "de": "Der Deutsche Bund war ein Staat mit einer eigenen Regierung, die für alle Deutschen sprach.",
+            "en": "The German Confederation was a state with a government of its own that spoke for all Germans."
           },
           "answer": false,
           "explanation": {
-            "de": "Es gab nur die Bundesversammlung der Gesandten.",
-            "en": "There was only the assembly of envoys."
+            "de": "Er war ein loser Bund; es gab nur die Gesandten der Fürsten in Frankfurt.",
+            "en": "It was a loose union; there were only the envoys of the princes in Frankfurt."
           }
         },
         {
@@ -297,8 +301,8 @@
           ],
           "distractors": [
             {
-              "de": "Das Volk wählt die Herrscher.",
-              "en": "The people elect the rulers."
+              "de": "Jedes Volk bekommt einen eigenen Staat.",
+              "en": "Every people gets a state of its own."
             }
           ],
           "explanation": {

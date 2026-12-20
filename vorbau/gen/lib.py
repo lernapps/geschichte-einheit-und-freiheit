@@ -26,7 +26,9 @@ def lfig(image,alt,cap,labels,source='eigene Zeichnung ‖ own drawing',licence=
 def quote(t,author,work,year,source,licence='gemeinfrei'):
     return {'type':'quote','text':b(t),'origin':{'author':b(author),'work':b(work),'year':year},'source':b(source),'licence':licence}
 def opts(lst): return [{'text':b(t),'correct':c,'info':b(i)} for t,c,i in lst]
+OVR={}
 def _q(t,i,q,expl,hint,material,**k):
+    if i in OVR: return OVR[i]
     d={'type':t,'id':i,'text':b(q),**k,'explanation':b(expl)}
     if hint: d['hint']=b(hint)
     if material: d['material']=material

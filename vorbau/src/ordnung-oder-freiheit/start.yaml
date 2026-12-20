@@ -174,52 +174,52 @@
           "options": [
             {
               "text": {
-                "de": "Das Heilige Römische Reich endete, es blieben viele einzelne Länder.",
-                "en": "The Holy Roman Empire ended and many separate countries remained."
+                "de": "Es gab keinen Kaiser des Reiches mehr, die Länder blieben einzeln bestehen.",
+                "en": "There was no emperor of the empire any more; the countries remained separate."
               },
               "correct": true,
               "info": {
-                "de": "Kaiser Franz II. legte die Krone nieder.",
-                "en": "Emperor Francis II gave up the crown."
+                "de": "Franz II. legte die Krone nieder, einen gemeinsamen Staat gab es nicht mehr.",
+                "en": "Francis II gave up the crown; there was no shared state any more."
               }
             },
             {
               "text": {
-                "de": "Alle deutschen Länder wurden ein Staat unter Napoleon.",
-                "en": "All German lands became one state under Napoleon."
+                "de": "Napoleon vereinte alle deutschen Länder zu einem Staat unter seiner Krone.",
+                "en": "Napoleon united all German lands into one state under his crown."
               },
               "correct": false,
               "info": {
-                "de": "Napoleon baute den Rheinbund, aber keinen gemeinsamen Staat.",
-                "en": "Napoleon built the Confederation of the Rhine, but not one shared state."
+                "de": "Er baute den Rheinbund, aber keinen einheitlichen Staat.",
+                "en": "He built the Confederation of the Rhine, but not a single state."
               }
             },
             {
               "text": {
-                "de": "Deutschland wurde eine Republik.",
-                "en": "Germany became a republic."
+                "de": "Österreich wurde zum Kaiserreich aller deutschen Länder erklärt.",
+                "en": "Austria was declared the empire of all German lands."
               },
               "correct": false,
               "info": {
-                "de": "Es gab weiter Könige und Fürsten.",
-                "en": "There were still kings and princes."
+                "de": "Österreich wurde ein eigenes Kaisertum, nicht das aller Deutschen.",
+                "en": "Austria became an empire of its own, not of all Germans."
               }
             },
             {
               "text": {
-                "de": "Österreich wurde der Vorsitz eines neuen Kaiserreichs.",
-                "en": "Austria became head of a new empire."
+                "de": "Preußen übernahm die Führung eines neuen deutschen Reiches.",
+                "en": "Prussia took over the lead of a new German empire."
               },
               "correct": false,
               "info": {
-                "de": "Ein deutsches Kaiserreich entstand erst 1871.",
-                "en": "A German empire only came in 1871."
+                "de": "Ein Reich unter Preußen kam erst 1871.",
+                "en": "An empire under Prussia only came in 1871."
               }
             }
           ],
           "explanation": {
-            "de": "Nach 1806 gab es kein gemeinsames Reich mehr.",
-            "en": "After 1806 there was no shared empire."
+            "de": "Franz II. legte die Krone nieder, einen gemeinsamen Staat gab es nicht mehr.",
+            "en": "Francis II gave up the crown; there was no shared state any more."
           }
         }
       ]

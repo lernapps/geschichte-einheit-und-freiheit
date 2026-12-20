@@ -218,8 +218,8 @@
           "options": [
             {
               "text": {
-                "de": "Er wollte Arbeiter an den Staat binden und der SPD Anhänger nehmen.",
-                "en": "He wanted to bind workers to the state and take supporters from the SPD."
+                "de": "Er wollte Arbeiter an den Staat binden und der SPD Wähler abnehmen.",
+                "en": "He wanted to bind workers to the state and take voters from the SPD."
               },
               "correct": true,
               "info": {
@@ -229,19 +229,19 @@
             },
             {
               "text": {
-                "de": "Er war selbst Sozialdemokrat.",
-                "en": "He was a Social Democrat himself."
+                "de": "Der Reichstag zwang ihn dazu, weil die SPD die Mehrheit hatte.",
+                "en": "The Reichstag forced him because the SPD had a majority."
               },
               "correct": false,
               "info": {
-                "de": "Er bekämpfte sie.",
-                "en": "He fought them."
+                "de": "Die SPD war weit von einer Mehrheit entfernt.",
+                "en": "The SPD was far from a majority."
               }
             },
             {
               "text": {
-                "de": "Der Reichstag erzwang es.",
-                "en": "The Reichstag forced it."
+                "de": "Die Fabrikanten hatten die Versicherung selbst verlangt.",
+                "en": "The factory owners had demanded the insurance themselves."
               },
               "correct": false,
               "info": {
@@ -251,13 +251,13 @@
             },
             {
               "text": {
-                "de": "Die Arbeiter bezahlten alles allein.",
-                "en": "Workers paid everything alone."
+                "de": "Er wollte damit das Sozialistengesetz überflüssig machen.",
+                "en": "He wanted to make the Anti-Socialist Law unnecessary."
               },
               "correct": false,
               "info": {
-                "de": "Auch Arbeitgeber zahlten mit.",
-                "en": "Employers paid too."
+                "de": "Beides lief zugleich.",
+                "en": "Both ran side by side."
               }
             }
           ],
@@ -320,13 +320,13 @@
           "type": "true-false",
           "id": "k3-sp-ende",
           "text": {
-            "de": "Das Sozialistengesetz machte die SPD völlig bedeutungslos.",
-            "en": "The Anti-Socialist Law made the SPD completely meaningless."
+            "de": "Nach dem Sozialistengesetz von 1878 sank die Zahl der SPD-Wähler bis 1890 deutlich.",
+            "en": "After the Anti-Socialist Law of 1878 the number of SPD voters fell clearly until 1890."
           },
           "answer": false,
           "explanation": {
-            "de": "Die Partei wuchs trotz Verbots weiter.",
-            "en": "The party kept growing despite the ban."
+            "de": "Die Zahl der Wähler stieg trotz Verbots.",
+            "en": "The number of voters rose despite the ban."
           }
         },
         {
@@ -339,8 +339,8 @@
           "options": [
             {
               "text": {
-                "de": "Es gab Einheit und einen Reichstag, aber wenig Freiheit: Zensur, Gehorsam, Verbote.",
-                "en": "There was unity and a Reichstag but little freedom: censorship, obedience, bans."
+                "de": "Einheit und Reichstag ja, aber wenig Freiheit wegen Zensur und Verboten",
+                "en": "unity and a Reichstag yes, but little freedom because of censorship and bans"
               },
               "correct": true,
               "info": {
@@ -350,35 +350,35 @@
             },
             {
               "text": {
-                "de": "Volle Freiheit wie in einer Demokratie",
-                "en": "full freedom as in a democracy"
+                "de": "Volle Freiheit, weil der Reichstag das Heer kontrollierte",
+                "en": "full freedom because the Reichstag controlled the army"
               },
               "correct": false,
               "info": {
-                "de": "Der Kanzler hing vom Kaiser ab.",
-                "en": "The chancellor depended on the emperor."
+                "de": "Der Kaiser führte das Heer.",
+                "en": "The emperor commanded the army."
               }
             },
             {
               "text": {
-                "de": "Weder Einheit noch Freiheit",
-                "en": "neither unity nor freedom"
+                "de": "Mehr Freiheit als 1849, weil die Grundrechte galten",
+                "en": "more freedom than in 1849 because the basic rights applied"
               },
               "correct": false,
               "info": {
-                "de": "Das Reich war eine Einheit.",
-                "en": "The empire was a unity."
+                "de": "Die Grundrechte der Paulskirche galten nie.",
+                "en": "The basic rights of St Paul's never applied."
               }
             },
             {
               "text": {
-                "de": "Mehr Freiheit als 1849",
-                "en": "more freedom than in 1849"
+                "de": "Keine Einheit, weil die Einzelstaaten selbstständig blieben",
+                "en": "no unity because the member states stayed independent"
               },
               "correct": false,
               "info": {
-                "de": "Die Grundrechte der Paulskirche galten nicht.",
-                "en": "The basic rights of St Paul's did not apply."
+                "de": "Das Reich war ein einheitlicher Bundesstaat.",
+                "en": "The empire was a unified federal state."
               }
             }
           ],

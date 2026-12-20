@@ -393,21 +393,10 @@
           "options": [
             {
               "text": {
-                "de": "Nur dem Kaiser",
-                "en": "only the emperor"
+                "de": "Nur dem Kaiser, der ihn ernannte und entließ",
+                "en": "only the emperor, who appointed and dismissed him"
               },
               "correct": true,
-              "info": {
-                "de": "Der Kaiser ernannte und entließ ihn.",
-                "en": "The emperor appointed and dismissed him."
-              }
-            },
-            {
-              "text": {
-                "de": "Dem Reichstag",
-                "en": "the Reichstag"
-              },
-              "correct": false,
               "info": {
                 "de": "Der Reichstag konnte ihn nicht absetzen.",
                 "en": "The Reichstag could not remove him."
@@ -415,30 +404,41 @@
             },
             {
               "text": {
-                "de": "Dem Volk durch eine Wahl",
-                "en": "the people by election"
+                "de": "Dem Reichstag, der ihn mit Mehrheit wählte",
+                "en": "the Reichstag, which elected him by majority"
               },
               "correct": false,
               "info": {
-                "de": "Er wurde nicht gewählt.",
-                "en": "He was not elected."
+                "de": "Der Kanzler wurde nicht gewählt.",
+                "en": "The chancellor was not elected."
               }
             },
             {
               "text": {
-                "de": "Dem Papst",
-                "en": "the pope"
+                "de": "Dem Bundesrat, in dem die Fürsten saßen",
+                "en": "the Federal Council, where the princes sat"
               },
               "correct": false,
               "info": {
-                "de": "Mit dem Papst hatte das nichts zu tun.",
-                "en": "The pope had nothing to do with it."
+                "de": "Der Bundesrat war nicht sein Dienstherr.",
+                "en": "The Federal Council was not his superior."
+              }
+            },
+            {
+              "text": {
+                "de": "Den Wählern in einer Direktwahl",
+                "en": "the voters in a direct election"
+              },
+              "correct": false,
+              "info": {
+                "de": "Es gab keine Kanzlerwahl.",
+                "en": "There was no election of the chancellor."
               }
             }
           ],
           "explanation": {
-            "de": "Der Kaiser ernannte und entließ ihn.",
-            "en": "The emperor appointed and dismissed him."
+            "de": "Der Reichstag konnte ihn nicht absetzen.",
+            "en": "The Reichstag could not remove him."
           }
         },
         {
@@ -489,13 +489,13 @@
           "type": "true-false",
           "id": "k3-vf-wahl",
           "text": {
-            "de": "Frauen durften den Reichstag wählen.",
-            "en": "Women could vote for the Reichstag."
+            "de": "Der Reichstag konnte den Reichskanzler durch ein Misstrauensvotum absetzen.",
+            "en": "The Reichstag could remove the chancellor by a vote of no confidence."
           },
           "answer": false,
           "explanation": {
-            "de": "Nur Männer ab 25 Jahren.",
-            "en": "Only men from 25."
+            "de": "Das konnte nur der Kaiser.",
+            "en": "Only the emperor could do that."
           }
         },
         {
@@ -519,41 +519,41 @@
             },
             {
               "text": {
-                "de": "Der Kaiser führte das Heer allein.",
-                "en": "The emperor commanded the army alone."
+                "de": "Der Kaiser führte das Heer, der Reichstag hatte kaum Einfluss.",
+                "en": "The emperor commanded the army; the Reichstag had little influence."
               },
               "correct": true,
               "info": {
-                "de": "Der Reichstag hatte darauf kaum Einfluss.",
-                "en": "The Reichstag had little influence on this."
+                "de": "Das Militär stand außerhalb der Kontrolle.",
+                "en": "The military was outside control."
               }
             },
             {
               "text": {
-                "de": "Es gab keinen Monarchen.",
-                "en": "There was no monarch."
+                "de": "Der Reichstag wählte den Kaiser.",
+                "en": "The Reichstag elected the emperor."
               },
               "correct": false,
               "info": {
-                "de": "Beide waren Monarchien.",
-                "en": "Both were monarchies."
+                "de": "Der Kaiser war König von Preußen durch Erbfolge.",
+                "en": "The emperor was king of Prussia by inheritance."
               }
             },
             {
               "text": {
-                "de": "Das Parlament stürzte den Kanzler.",
-                "en": "Parliament overthrew the chancellor."
+                "de": "Die Regierung hing von der Mehrheit im Parlament ab.",
+                "en": "The government depended on a majority in parliament."
               },
               "correct": false,
               "info": {
-                "de": "Das konnte der Reichstag nicht.",
-                "en": "The Reichstag could not do this."
+                "de": "Sie hing vom Kaiser ab.",
+                "en": "It depended on the emperor."
               }
             }
           ],
           "explanation": {
             "de": "Alle Männer ab 25 statt nur Steuerzahler.",
-            "en": "All men from 25 instead of only taxpayers. Der Reichstag hatte darauf kaum Einfluss. ‖ The Reichstag had little influence on this."
+            "en": "All men from 25 instead of only taxpayers. Das Militär stand außerhalb der Kontrolle. ‖ The military was outside control."
           }
         },
         {

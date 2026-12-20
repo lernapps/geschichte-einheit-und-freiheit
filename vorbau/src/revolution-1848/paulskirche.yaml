@@ -237,41 +237,41 @@
           "options": [
             {
               "text": {
-                "de": "Ein Reich ohne Österreich, mit Preußen an der Spitze",
-                "en": "an empire without Austria, led by Prussia"
+                "de": "Ein Reich ohne Österreich, mit dem preußischen König als Kaiser",
+                "en": "an empire without Austria, with the Prussian king as emperor"
               },
               "correct": true,
               "info": {
-                "de": "So die spätere Lösung.",
-                "en": "That was the later solution."
+                "de": "So kam es später.",
+                "en": "That is how it later came about."
               }
             },
             {
               "text": {
-                "de": "Ein Reich nur aus kleinen Fürstentümern",
-                "en": "an empire only of small principalities"
+                "de": "Ein Reich nur aus den kleineren Staaten, ohne Preußen und Bayern",
+                "en": "an empire of only the smaller states, without Prussia and Bavaria"
               },
               "correct": false,
               "info": {
-                "de": "Es geht um Österreich, nicht um die Größe der Staaten.",
-                "en": "It is about Austria, not the size of the states."
+                "de": "Es geht um Österreich, nicht um die Größe.",
+                "en": "It is about Austria, not size."
               }
             },
             {
               "text": {
-                "de": "Ein Reich mit allen Gebieten Österreichs",
-                "en": "an empire with all Austrian lands"
+                "de": "Ein Reich mit allen Gebieten der Habsburger, auch Ungarn",
+                "en": "an empire with all Habsburg lands, including Hungary"
               },
               "correct": false,
               "info": {
-                "de": "Das wäre großdeutsch, und nur mit den deutschen Teilen.",
-                "en": "That would be greater German, and only with the German parts."
+                "de": "Das wäre „Großösterreich“ und war nicht vorgesehen.",
+                "en": "That would be \"Greater Austria\" and was not planned."
               }
             },
             {
               "text": {
-                "de": "Ein Reich ohne Preußen",
-                "en": "an empire without Prussia"
+                "de": "Ein Reich ohne Preußen, geführt von Österreich",
+                "en": "an empire without Prussia, led by Austria"
               },
               "correct": false,
               "info": {
@@ -281,8 +281,8 @@
             }
           ],
           "explanation": {
-            "de": "So die spätere Lösung.",
-            "en": "That was the later solution."
+            "de": "So kam es später.",
+            "en": "That is how it later came about."
           }
         },
         {
@@ -368,13 +368,13 @@
             },
             {
               "text": {
-                "de": "Das Recht des Fürsten auf Zensur",
-                "en": "the prince's right to censor"
+                "de": "Wahlrecht für Frauen",
+                "en": "the vote for women"
               },
               "correct": false,
               "info": {
-                "de": "Das wäre das Gegenteil.",
-                "en": "That would be the opposite."
+                "de": "Das stand nicht darin.",
+                "en": "That was not in it."
               }
             }
           ],
@@ -387,13 +387,13 @@
           "type": "true-false",
           "id": "k2-pk-wahl",
           "text": {
-            "de": "In der Paulskirche wurden Frauen und Männer gleich gewählt.",
-            "en": "Women and men were elected equally to St Paul's Church."
+            "de": "In der Paulskirche saßen vor allem gebildete Bürger, kaum Arbeiter und Handwerker.",
+            "en": "St Paul's Church was filled mostly with educated citizens, hardly any workers or craftsmen."
           },
-          "answer": false,
+          "answer": true,
           "explanation": {
-            "de": "Nur Männer durften wählen.",
-            "en": "Only men could vote."
+            "de": "Beamte, Professoren, Juristen und Kaufleute überwogen.",
+            "en": "Officials, professors, lawyers and merchants predominated."
           }
         },
         {

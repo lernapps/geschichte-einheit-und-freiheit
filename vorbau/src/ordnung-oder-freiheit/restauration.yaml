@@ -138,58 +138,58 @@
           "type": "single-choice",
           "id": "k1-re-wort",
           "text": {
-            "de": "Was heißt „Restauration“?",
-            "en": "What does \"Restoration\" mean?"
+            "de": "Was heißt „Restauration“ in der Politik nach 1815?",
+            "en": "What does \"Restoration\" mean in politics after 1815?"
           },
           "options": [
             {
               "text": {
-                "de": "Die alte Ordnung wiederherstellen und bewahren",
-                "en": "restore and keep the old order"
+                "de": "Die frühere Ordnung der Fürsten bewahren und Neues verhindern",
+                "en": "keep the earlier order of the princes and prevent new things"
               },
               "correct": true,
               "info": {
-                "de": "Genau, das war Metternichs Ziel.",
-                "en": "Right, that was Metternich's aim."
+                "de": "Das war Metternichs Ziel.",
+                "en": "That was Metternich's aim."
               }
             },
             {
               "text": {
-                "de": "Eine neue Verfassung schreiben",
-                "en": "write a new constitution"
+                "de": "Eine neue Verfassung mit Rechten für Bürger einführen",
+                "en": "introduce a new constitution with rights for citizens"
               },
               "correct": false,
               "info": {
                 "de": "Das wollten die Liberalen.",
-                "en": "That is what the liberals wanted."
+                "en": "That is what liberals wanted."
               }
             },
             {
               "text": {
-                "de": "Neue Länder gründen",
-                "en": "found new countries"
+                "de": "Die Länder Deutschlands zu einem Staat zusammenführen",
+                "en": "unite the countries of Germany into one state"
               },
               "correct": false,
               "info": {
-                "de": "Es ging um Bewahren, nicht um Gründen.",
-                "en": "It was about keeping, not founding."
+                "de": "Das wollten die Nationalen.",
+                "en": "That is what nationalists wanted."
               }
             },
             {
               "text": {
-                "de": "Das Volk wählen lassen",
-                "en": "let the people vote"
+                "de": "Die Macht des Königs durch Wahlen begrenzen",
+                "en": "limit the king's power by elections"
               },
               "correct": false,
               "info": {
-                "de": "Wahlen gab es kaum.",
-                "en": "There were hardly any elections."
+                "de": "Das wäre eine konstitutionelle Monarchie.",
+                "en": "That would be a constitutional monarchy."
               }
             }
           ],
           "explanation": {
-            "de": "Genau, das war Metternichs Ziel.",
-            "en": "Right, that was Metternich's aim."
+            "de": "Das war Metternichs Ziel.",
+            "en": "That was Metternich's aim."
           }
         },
         {
@@ -240,13 +240,13 @@
           "type": "true-false",
           "id": "k1-re-ende",
           "text": {
-            "de": "Nach den Karlsbader Beschlüssen verschwand die Nationalbewegung ganz.",
-            "en": "After the Carlsbad Decrees the national movement disappeared completely."
+            "de": "Die Karlsbader Beschlüsse galten nur in Österreich.",
+            "en": "The Carlsbad Decrees applied only in Austria."
           },
           "answer": false,
           "explanation": {
-            "de": "Sie wurde unterdrückt, lebte aber im Verborgenen weiter.",
-            "en": "It was suppressed but lived on in secret."
+            "de": "Der Deutsche Bund setzte sie in allen Mitgliedsstaaten durch.",
+            "en": "The German Confederation enforced them in all member states."
           }
         },
         {

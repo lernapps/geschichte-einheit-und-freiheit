@@ -105,58 +105,58 @@
           "type": "single-choice",
           "id": "k1-nb-nation",
           "text": {
-            "de": "Was bedeutet „Nation“ hier?",
-            "en": "What does \"nation\" mean here?"
+            "de": "Was meinten die Nationalen mit „Nation“?",
+            "en": "What did the nationalists mean by \"nation\"?"
           },
           "options": [
             {
               "text": {
-                "de": "Eine Gruppe, die sich durch Sprache, Geschichte und Kultur zusammengehörig fühlt",
-                "en": "a group that feels it belongs together through language, history and culture"
+                "de": "Menschen, die sich durch Sprache, Geschichte und Kultur verbunden fühlen",
+                "en": "people who feel connected by language, history and culture"
               },
               "correct": true,
               "info": {
-                "de": "So verstanden die Nationalen das Wort.",
-                "en": "This is how the nationalists understood the word."
+                "de": "Das Gefühl der Zusammengehörigkeit zählte, nicht der Herrscher.",
+                "en": "The feeling of belonging together counted, not the ruler."
               }
             },
             {
               "text": {
-                "de": "Ein Land mit einem König an der Spitze",
-                "en": "a country with a king at its head"
+                "de": "Menschen, die im Gebiet desselben Fürsten leben und ihm dienen",
+                "en": "people living in the area of the same prince and serving him"
               },
               "correct": false,
               "info": {
-                "de": "Das beschreibt eine Monarchie, nicht die Nation.",
-                "en": "That describes a monarchy, not a nation."
+                "de": "Das beschreibt ein Fürstentum, nicht die Nation.",
+                "en": "That describes a principality, not a nation."
               }
             },
             {
               "text": {
-                "de": "Eine Armee, die Nachbarländer erobert",
-                "en": "an army that conquers neighbouring countries"
+                "de": "Menschen, die dieselbe Religion haben und gemeinsam beten",
+                "en": "people who share a religion and pray together"
               },
               "correct": false,
               "info": {
-                "de": "Nation heißt nicht Armee.",
-                "en": "Nation does not mean army."
+                "de": "In Deutschland gab es Katholiken und Protestanten in einer Nation.",
+                "en": "In Germany there were Catholics and Protestants in one nation."
               }
             },
             {
               "text": {
-                "de": "Eine Stadt mit eigener Regierung",
-                "en": "a city with its own government"
+                "de": "Menschen, die hinter festen Grenzen und Zollstellen wohnen",
+                "en": "people living behind fixed borders and customs posts"
               },
               "correct": false,
               "info": {
-                "de": "Das wäre eine Stadtrepublik.",
-                "en": "That would be a city republic."
+                "de": "Grenzen allein machten keine Nation.",
+                "en": "Borders alone did not make a nation."
               }
             }
           ],
           "explanation": {
-            "de": "Sprache und Geschichte verbinden.",
-            "en": "Language and history connect."
+            "de": "Das Gefühl der Zusammengehörigkeit zählte, nicht der Herrscher.",
+            "en": "The feeling of belonging together counted, not the ruler."
           }
         },
         {
@@ -199,8 +199,8 @@
           "options": [
             {
               "text": {
-                "de": "Burschenschaften",
-                "en": "fraternities"
+                "de": "Burschenschaften an den Universitäten",
+                "en": "fraternities at the universities"
               },
               "correct": true,
               "info": {
@@ -210,8 +210,8 @@
             },
             {
               "text": {
-                "de": "Die Farben Schwarz, Rot, Gold",
-                "en": "the colours black, red, gold"
+                "de": "Die Farben Schwarz, Rot und Gold",
+                "en": "the colours black, red and gold"
               },
               "correct": true,
               "info": {
@@ -221,43 +221,43 @@
             },
             {
               "text": {
-                "de": "Die Turnbewegung",
-                "en": "the gymnastics movement"
+                "de": "Ein gewähltes gesamtdeutsches Parlament",
+                "en": "an elected all-German parliament"
               },
-              "correct": true,
+              "correct": false,
               "info": {
-                "de": "Sie sollte den Zusammenhalt stärken.",
-                "en": "It was meant to strengthen togetherness."
+                "de": "Ein solches Parlament gab es erst 1848.",
+                "en": "Such a parliament only existed in 1848."
               }
             },
             {
               "text": {
-                "de": "Ein deutscher Kaiser",
-                "en": "a German emperor"
+                "de": "Die Förderung durch den Deutschen Bund",
+                "en": "support by the German Confederation"
               },
               "correct": false,
               "info": {
-                "de": "Den gab es erst 1871.",
-                "en": "There was none until 1871."
+                "de": "Der Bund verbot die Burschenschaften.",
+                "en": "The confederation banned the fraternities."
               }
             }
           ],
           "explanation": {
-            "de": "Mehr als eine Antwort stimmt.",
-            "en": "More than one answer is right."
+            "de": "Studenten gründeten sie 1815 in Jena.",
+            "en": "Students founded them in Jena in 1815. Sie wurden das Zeichen der Bewegung. ‖ They became the sign of the movement."
           }
         },
         {
           "type": "true-false",
           "id": "k1-nb-unten",
           "text": {
-            "de": "Die Idee einer deutschen Nation ging vor allem von den Fürsten aus.",
-            "en": "The idea of a German nation came mainly from the princes."
+            "de": "Der Deutsche Bund förderte die Nationalbewegung nach 1815, weil sie die Macht der Fürsten stärkte.",
+            "en": "After 1815 the German Confederation supported the national movement because it strengthened the princes' power."
           },
           "answer": false,
           "explanation": {
-            "de": "Sie ging von Bürgern, Studenten und Dichtern aus.",
-            "en": "It came from citizens, students and poets."
+            "de": "Die Fürsten sahen in ihr eine Gefahr für ihre Länder.",
+            "en": "The princes saw a danger to their countries in it."
           }
         }
       ]

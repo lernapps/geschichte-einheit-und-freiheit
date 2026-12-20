@@ -187,58 +187,58 @@
           "type": "single-choice",
           "id": "k1-ln-fuersten",
           "text": {
-            "de": "Warum waren die Fürsten gegen beide Bewegungen?",
-            "en": "Why were the princes against both movements?"
+            "de": "Warum waren die meisten Fürsten gegen beide Bewegungen?",
+            "en": "Why were most princes against both movements?"
           },
           "options": [
             {
               "text": {
-                "de": "Sie fürchteten um ihre Macht und ihre eigenen Länder.",
-                "en": "They feared for their power and their own countries."
+                "de": "Eine Verfassung begrenzt ihre Macht, ein Nationalstaat würde ihre Länder auflösen.",
+                "en": "A constitution limits their power; a nation state would dissolve their countries."
               },
               "correct": true,
               "info": {
-                "de": "Eine Verfassung begrenzt sie, ein Nationalstaat würde ihre Länder auflösen.",
-                "en": "A constitution limits them, a nation state would dissolve their countries."
+                "de": "Beide Forderungen bedrohten ihre Herrschaft.",
+                "en": "Both demands threatened their rule."
               }
             },
             {
               "text": {
-                "de": "Sie mochten die Farben nicht.",
-                "en": "They did not like the colours."
+                "de": "Beide Ideen galten als fremd, weil sie aus dem Frankreich Napoleons kamen.",
+                "en": "Both ideas counted as foreign because they came from Napoleon's France."
               },
               "correct": false,
               "info": {
-                "de": "Es ging um Macht, nicht um Farben.",
-                "en": "It was about power, not colours."
+                "de": "Das war ein Vorwand, der Kern war die Macht.",
+                "en": "That was a pretext; the core was power."
               }
             },
             {
               "text": {
-                "de": "Sie wollten selbst eine Republik.",
-                "en": "They wanted a republic themselves."
+                "de": "Beide Gruppen forderten, dass alle Fürsten sofort abdanken sollten.",
+                "en": "Both groups demanded that all princes abdicate at once."
               },
               "correct": false,
               "info": {
-                "de": "Fürsten herrschten als Monarchen.",
-                "en": "Princes ruled as monarchs."
+                "de": "Die meisten wollten Monarchen behalten, aber mit Grenzen.",
+                "en": "Most wanted to keep monarchs, but with limits."
               }
             },
             {
               "text": {
-                "de": "Beides gab es nur in Frankreich.",
-                "en": "Both existed only in France."
+                "de": "Beide Gruppen verlangten höhere Steuern für Adel und Kirche.",
+                "en": "Both groups demanded higher taxes on nobles and the Church."
               },
               "correct": false,
               "info": {
-                "de": "Auch in Deutschland gab es beide Bewegungen.",
-                "en": "Both movements existed in Germany too."
+                "de": "Darum ging es in diesen Forderungen nicht.",
+                "en": "These demands were not about that."
               }
             }
           ],
           "explanation": {
-            "de": "Eine Verfassung begrenzt sie, ein Nationalstaat würde ihre Länder auflösen.",
-            "en": "A constitution limits them, a nation state would dissolve their countries."
+            "de": "Beide Forderungen bedrohten ihre Herrschaft.",
+            "en": "Both demands threatened their rule."
           }
         },
         {
@@ -251,65 +251,110 @@
           "options": [
             {
               "text": {
-                "de": "Grundrechte",
-                "en": "basic rights"
+                "de": "Pressefreiheit",
+                "en": "freedom of the press"
               },
               "correct": true,
               "info": {
-                "de": "Zum Beispiel Meinungsfreiheit.",
-                "en": "For example freedom of speech."
+                "de": "Eine Kernforderung gegen die Zensur.",
+                "en": "A core demand against censorship."
               }
             },
             {
               "text": {
-                "de": "Ein Parlament",
-                "en": "a parliament"
+                "de": "Ein Parlament mit Mitsprache",
+                "en": "a parliament with a say"
               },
               "correct": true,
               "info": {
-                "de": "Es sollte mitbestimmen.",
-                "en": "It was to have a say."
+                "de": "Es sollte die Macht des Fürsten begrenzen.",
+                "en": "It was to limit the prince's power."
               }
             },
             {
               "text": {
-                "de": "Mehr Macht für den Fürsten",
-                "en": "more power for the prince"
+                "de": "Einen gemeinsamen Staat aller Deutschen",
+                "en": "one shared state for all Germans"
               },
               "correct": false,
               "info": {
-                "de": "Das wollten Liberale gerade nicht.",
-                "en": "Liberals did not want that."
+                "de": "Das ist die nationale Forderung.",
+                "en": "That is the national demand."
               }
             },
             {
               "text": {
-                "de": "Eine Verfassung",
-                "en": "a constitution"
+                "de": "Höhere Löhne durch Gewerkschaften",
+                "en": "higher wages through trade unions"
               },
-              "correct": true,
+              "correct": false,
               "info": {
-                "de": "Sie sollte die Macht begrenzen.",
-                "en": "It was to limit power."
+                "de": "Das gehört zur Sozialen Frage, nicht zum Liberalismus der Zeit.",
+                "en": "That belongs to the social question, not to the liberalism of the time."
               }
             }
           ],
           "explanation": {
-            "de": "Zum Beispiel Meinungsfreiheit.",
-            "en": "For example freedom of speech. Es sollte mitbestimmen. ‖ It was to have a say. Sie sollte die Macht begrenzen. ‖ It was to limit power."
+            "de": "Eine Kernforderung gegen die Zensur.",
+            "en": "A core demand against censorship. Es sollte die Macht des Fürsten begrenzen. ‖ It was to limit the prince's power."
           }
         },
         {
-          "type": "true-false",
+          "type": "single-choice",
           "id": "k1-ln-einheit",
           "text": {
-            "de": "„Einheit“ meinten die Nationalen, „Freiheit“ die Liberalen.",
-            "en": "\"Unity\" was the demand of the nationalists, \"freedom\" that of the liberals."
+            "de": "Ein Mann fordert: Alle Deutschen sollen in einem Staat leben, der König soll aber allein regieren. Was fordert er?",
+            "en": "A man demands: all Germans should live in one state, but the king should rule alone. What is he demanding?"
           },
-          "answer": true,
+          "options": [
+            {
+              "text": {
+                "de": "Einheit ohne Freiheit: ein Nationaler, aber kein Liberaler",
+                "en": "unity without freedom: a nationalist but not a liberal"
+              },
+              "correct": true,
+              "info": {
+                "de": "Er will den gemeinsamen Staat, aber keine Grenzen für den König.",
+                "en": "He wants the shared state but no limits for the king."
+              }
+            },
+            {
+              "text": {
+                "de": "Freiheit ohne Einheit: ein Liberaler, aber kein Nationaler",
+                "en": "freedom without unity: a liberal but not a nationalist"
+              },
+              "correct": false,
+              "info": {
+                "de": "Er will gerade keine Begrenzung der Macht.",
+                "en": "He wants no limit on power."
+              }
+            },
+            {
+              "text": {
+                "de": "Einheit und Freiheit: ein Nationaler und ein Liberaler",
+                "en": "unity and freedom: a nationalist and a liberal"
+              },
+              "correct": false,
+              "info": {
+                "de": "Freiheit fehlt in seiner Forderung.",
+                "en": "Freedom is missing from his demand."
+              }
+            },
+            {
+              "text": {
+                "de": "Weder Einheit noch Freiheit: er stützt die Restauration",
+                "en": "neither unity nor freedom: he supports the Restoration"
+              },
+              "correct": false,
+              "info": {
+                "de": "Er will ja einen gemeinsamen Staat.",
+                "en": "He does want a shared state."
+              }
+            }
+          ],
           "explanation": {
-            "de": "Beide verbanden sich oft in einer Bewegung.",
-            "en": "Both often joined in one movement."
+            "de": "Er will den gemeinsamen Staat, aber keine Grenzen für den König.",
+            "en": "He wants the shared state but no limits for the king."
           }
         }
       ]

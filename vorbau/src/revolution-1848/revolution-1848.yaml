@@ -208,13 +208,13 @@
             },
             {
               "text": {
-                "de": "Ein deutscher Kaiser",
-                "en": "a German emperor"
+                "de": "Wahlrecht für Männer und Frauen",
+                "en": "the vote for men and women"
               },
               "correct": false,
               "info": {
-                "de": "Das kam erst später als Streitfrage.",
-                "en": "That only came up later as a point of dispute."
+                "de": "Frauen blieben 1848 ausgeschlossen.",
+                "en": "Women remained excluded in 1848."
               }
             }
           ],
@@ -227,31 +227,71 @@
           "type": "true-false",
           "id": "k2-rv-fuersten",
           "text": {
-            "de": "Im März 1848 gaben viele Fürsten zunächst nach.",
-            "en": "In March 1848 many princes gave way at first."
+            "de": "Im März 1848 setzte der König von Preußen das Militär durch und verhinderte jede Veränderung.",
+            "en": "In March 1848 the king of Prussia used the military and prevented any change."
           },
-          "answer": true,
+          "answer": false,
           "explanation": {
-            "de": "Sie fürchteten weitere Aufstände.",
-            "en": "They feared further uprisings."
+            "de": "Nach den Barrikadenkämpfen machte er Zugeständnisse und ernannte liberale Minister.",
+            "en": "After the barricade fighting he made concessions and appointed liberal ministers."
           }
         },
         {
-          "type": "number",
+          "type": "single-choice",
           "id": "k2-rv-jahr",
           "text": {
-            "de": "In welchem Monat des Jahres 1848 (als Zahl) kam es zu den Barrikadenkämpfen in Berlin?",
-            "en": "In which month of 1848 (as a number) did the barricade fighting in Berlin happen?"
+            "de": "Warum breitete sich der Aufstand von Paris so schnell in Deutschland aus?",
+            "en": "Why did the uprising spread from Paris to Germany so quickly?"
           },
-          "answer": 3,
-          "tolerance": 0,
-          "unit": {
-            "de": "Monat",
-            "en": "month"
-          },
+          "options": [
+            {
+              "text": {
+                "de": "Die Nachricht traf auf lange aufgestaute Unzufriedenheit.",
+                "en": "The news met long-built-up discontent."
+              },
+              "correct": true,
+              "info": {
+                "de": "Ursachen und Anlass wirkten zusammen.",
+                "en": "Causes and trigger worked together."
+              }
+            },
+            {
+              "text": {
+                "de": "Napoleon rief die Deutschen zum Aufstand gegen ihre Fürsten auf.",
+                "en": "Napoleon called on Germans to rise against their princes."
+              },
+              "correct": false,
+              "info": {
+                "de": "Napoleon war längst gestorben.",
+                "en": "Napoleon had long been dead."
+              }
+            },
+            {
+              "text": {
+                "de": "Der Deutsche Bund hatte selbst Wahlen für ein Parlament angekündigt.",
+                "en": "The German Confederation itself had announced elections for a parliament."
+              },
+              "correct": false,
+              "info": {
+                "de": "Der Bund bremste solche Pläne.",
+                "en": "The confederation blocked such plans."
+              }
+            },
+            {
+              "text": {
+                "de": "Die Fürsten hatten kurz zuvor die Zensur abgeschafft.",
+                "en": "The princes had just abolished censorship."
+              },
+              "correct": false,
+              "info": {
+                "de": "Die Zensur galt bis zur Revolution.",
+                "en": "Censorship applied until the revolution."
+              }
+            }
+          ],
           "explanation": {
-            "de": "Am 18. März 1848.",
-            "en": "On 18 March 1848."
+            "de": "Ursachen und Anlass wirkten zusammen.",
+            "en": "Causes and trigger worked together."
           }
         }
       ]

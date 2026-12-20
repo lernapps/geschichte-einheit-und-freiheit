@@ -192,8 +192,8 @@
           "options": [
             {
               "text": {
-                "de": "Das Parlament hatte kein Heer.",
-                "en": "The parliament had no army."
+                "de": "Das Parlament hatte kein eigenes Heer.",
+                "en": "The parliament had no army of its own."
               },
               "correct": true,
               "info": {
@@ -214,8 +214,8 @@
             },
             {
               "text": {
-                "de": "Der Streit um Österreich kostete Zeit.",
-                "en": "The dispute over Austria cost time."
+                "de": "Der Streit um Österreich kostete viel Zeit.",
+                "en": "The dispute over Austria cost much time."
               },
               "correct": true,
               "info": {
@@ -225,13 +225,13 @@
             },
             {
               "text": {
-                "de": "Alle Bürger waren sich völlig einig.",
-                "en": "All citizens fully agreed."
+                "de": "Frankreich besiegte die Revolution militärisch.",
+                "en": "France defeated the revolution militarily."
               },
               "correct": false,
               "info": {
-                "de": "Gerade das stimmte nicht.",
-                "en": "Precisely this was untrue."
+                "de": "Preußische und andere deutsche Truppen schlugen sie nieder.",
+                "en": "Prussian and other German troops put it down."
               }
             }
           ],
@@ -250,19 +250,30 @@
           "options": [
             {
               "text": {
-                "de": "Er wollte keine Krone von einem Parlament, sondern nur von Fürsten.",
-                "en": "He did not want a crown from a parliament, only from princes."
+                "de": "Er wollte keine Krone aus der Hand eines Parlaments, sondern von den Fürsten.",
+                "en": "He did not want a crown from a parliament but from the princes."
               },
               "correct": true,
               "info": {
-                "de": "Er hielt die Herrschaft für ein Recht von Gott und Fürsten.",
-                "en": "He saw rule as a right given by God and princes."
+                "de": "Er hielt seine Herrschaft für ein Recht von Gott und Fürsten.",
+                "en": "He saw his rule as a right from God and princes."
               }
             },
             {
               "text": {
-                "de": "Er war schon Kaiser.",
-                "en": "He was already emperor."
+                "de": "Er fürchtete einen Krieg mit Frankreich, wenn er die Krone nahm.",
+                "en": "He feared a war with France if he took the crown."
+              },
+              "correct": false,
+              "info": {
+                "de": "Der Grund war seine Haltung zur Macht.",
+                "en": "The reason was his view of power."
+              }
+            },
+            {
+              "text": {
+                "de": "Er war schon Kaiser von Österreich und wollte nicht teilen.",
+                "en": "He was already emperor of Austria and did not want to share."
               },
               "correct": false,
               "info": {
@@ -272,30 +283,19 @@
             },
             {
               "text": {
-                "de": "Das Volk hatte ihn abgewählt.",
-                "en": "The people had voted him out."
+                "de": "Das Parlament verlangte, dass er auf Preußen verzichtete.",
+                "en": "The parliament demanded that he give up Prussia."
               },
               "correct": false,
               "info": {
-                "de": "Er blieb König.",
-                "en": "He remained king."
-              }
-            },
-            {
-              "text": {
-                "de": "Die Krone war zu teuer.",
-                "en": "The crown was too expensive."
-              },
-              "correct": false,
-              "info": {
-                "de": "Es ging um Macht, nicht um Geld.",
-                "en": "It was about power, not money."
+                "de": "Davon stand nichts im Angebot.",
+                "en": "Nothing of this was in the offer."
               }
             }
           ],
           "explanation": {
-            "de": "Er hielt die Herrschaft für ein Recht von Gott und Fürsten.",
-            "en": "He saw rule as a right given by God and princes."
+            "de": "Er hielt seine Herrschaft für ein Recht von Gott und Fürsten.",
+            "en": "He saw his rule as a right from God and princes."
           }
         },
         {
@@ -371,8 +371,8 @@
           "options": [
             {
               "text": {
-                "de": "Weder Einheit noch Freiheit wurden erreicht, es gab Pläne auf dem Papier.",
-                "en": "Neither unity nor freedom was achieved; there were plans on paper."
+                "de": "Beides blieb auf dem Papier: kein Reich, Grundrechte nicht in Kraft.",
+                "en": "Both stayed on paper: no empire, basic rights not in force."
               },
               "correct": true,
               "info": {
@@ -382,19 +382,19 @@
             },
             {
               "text": {
-                "de": "Einheit wurde erreicht, Freiheit nicht.",
-                "en": "Unity was achieved, freedom was not."
+                "de": "Die Einheit gelang, nur die Freiheit blieb aus.",
+                "en": "Unity succeeded, only freedom was missing."
               },
               "correct": false,
               "info": {
-                "de": "Es gab noch keinen gemeinsamen Staat.",
-                "en": "There was still no shared state."
+                "de": "Es entstand kein gemeinsamer Staat.",
+                "en": "No shared state arose."
               }
             },
             {
               "text": {
-                "de": "Freiheit wurde erreicht, Einheit nicht.",
-                "en": "Freedom was achieved, unity was not."
+                "de": "Die Freiheit gelang, nur die Einheit blieb aus.",
+                "en": "Freedom succeeded, only unity was missing."
               },
               "correct": false,
               "info": {
@@ -404,13 +404,13 @@
             },
             {
               "text": {
-                "de": "Beides wurde voll erreicht.",
-                "en": "Both were fully achieved."
+                "de": "Beides gelang, aber nur in Preußen.",
+                "en": "Both succeeded, but only in Prussia."
               },
               "correct": false,
               "info": {
-                "de": "Die Revolution scheiterte.",
-                "en": "The revolution failed."
+                "de": "In Preußen setzte der König eine Verfassung von oben durch.",
+                "en": "In Prussia the king imposed a constitution from above."
               }
             }
           ],

@@ -1,4 +1,5 @@
 from lib import *
+import ovr
 D='src/kaiserreich/'
 LF='**Leitfrage: Wie wurde das Kaiserreich gegründet, und wie viel Freiheit gab es darin? ‖ Key question: How was the empire founded, and how much freedom was there in it?**'
 write(D+'start.yaml','Das brauchst du hier ‖ What you need here','Wiederholung zur konstitutionellen Monarchie und zur Sozialen Frage, dazu Zeitstrahl und Leitfrage. ‖ A recap of constitutional monarchy and the social question, plus a timeline and the key question.',[

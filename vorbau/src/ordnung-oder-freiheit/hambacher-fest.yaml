@@ -325,58 +325,58 @@
           "type": "single-choice",
           "id": "k1-hf-quelle",
           "text": {
-            "de": "Das Lied entstand 1841. Wie nutzt du es für das Hambacher Fest von 1832?",
-            "en": "The song was written in 1841. How do you use it for the Hambach Festival of 1832?"
+            "de": "Das „Lied der Deutschen“ entstand 1841. Wie nutzt du es für das Hambacher Fest von 1832?",
+            "en": "The \"Song of the Germans\" dates from 1841. How do you use it for the Hambach Festival of 1832?"
           },
           "options": [
             {
               "text": {
-                "de": "Als spätere Quelle, die zeigt, wofür die Bewegung stand",
-                "en": "as a later source showing what the movement stood for"
+                "de": "Als spätere Quelle: Sie zeigt, wofür die Bewegung stand, belegt das Fest aber nicht.",
+                "en": "As a later source: it shows what the movement stood for but does not prove the festival."
               },
               "correct": true,
               "info": {
-                "de": "Es ist kein Zeugnis vom Fest selbst.",
-                "en": "It is not a witness of the festival itself."
+                "de": "Beachte das Entstehungsjahr.",
+                "en": "Note the year of origin."
               }
             },
             {
               "text": {
-                "de": "Als Rede, die auf dem Fest gehalten wurde",
-                "en": "as a speech held at the festival"
+                "de": "Als Augenzeugenbericht, weil das Lied schon in Hambach gesungen wurde.",
+                "en": "As an eyewitness account because the song was already sung in Hambach."
               },
               "correct": false,
               "info": {
-                "de": "Es ist ein Lied von 1841.",
-                "en": "It is a song from 1841."
+                "de": "Es wurde erst neun Jahre später geschrieben.",
+                "en": "It was written nine years later."
               }
             },
             {
               "text": {
-                "de": "Gar nicht, weil es zu spät entstand",
-                "en": "not at all because it came too late"
+                "de": "Als Gesetzestext, der nach dem Fest die Grundrechte festlegte.",
+                "en": "As a legal text that set the basic rights after the festival."
               },
               "correct": false,
               "info": {
-                "de": "Es zeigt dieselben Ziele.",
-                "en": "It shows the same aims."
+                "de": "Ein Lied ist kein Gesetz.",
+                "en": "A song is not a law."
               }
             },
             {
               "text": {
-                "de": "Als Gesetz des Deutschen Bundes",
-                "en": "as a law of the German Confederation"
+                "de": "Als Rede, die Wirth in Hambach selbst gehalten hat.",
+                "en": "As a speech that Wirth himself gave in Hambach."
               },
               "correct": false,
               "info": {
-                "de": "Der Bund verbot solche Forderungen.",
-                "en": "The confederation banned such demands."
+                "de": "Es stammt von Hoffmann von Fallersleben.",
+                "en": "It is by Hoffmann von Fallersleben."
               }
             }
           ],
           "explanation": {
-            "de": "Achte auf das Jahr.",
-            "en": "Look at the year."
+            "de": "Beachte das Entstehungsjahr.",
+            "en": "Note the year of origin."
           }
         },
         {
@@ -394,8 +394,8 @@
               },
               "correct": true,
               "info": {
-                "de": "Gerade Zeitungen wurden zensiert.",
-                "en": "Newspapers in particular were censored."
+                "de": "Zeitungen waren zensiert.",
+                "en": "Newspapers were censored."
               }
             },
             {
@@ -405,8 +405,8 @@
               },
               "correct": true,
               "info": {
-                "de": "Das war die nationale Forderung.",
-                "en": "This was the national demand."
+                "de": "Die nationale Forderung.",
+                "en": "The national demand."
               }
             },
             {
@@ -422,32 +422,32 @@
             },
             {
               "text": {
-                "de": "Mehr Rechte für Fürsten",
-                "en": "more rights for princes"
+                "de": "Eine deutsche Krone für den preußischen König",
+                "en": "a German crown for the Prussian king"
               },
               "correct": false,
               "info": {
-                "de": "Das forderte niemand in Hambach.",
-                "en": "Nobody in Hambach demanded that."
+                "de": "Das war nicht ihr Ziel; sie wollten das Volk beteiligen.",
+                "en": "That was not their aim; they wanted the people involved."
               }
             }
           ],
           "explanation": {
-            "de": "Gerade Zeitungen wurden zensiert.",
-            "en": "Newspapers in particular were censored. Das war die nationale Forderung. ‖ This was the national demand. Die Macht sollte vom Volk ausgehen. ‖ Power was to come from the people."
+            "de": "Zeitungen waren zensiert.",
+            "en": "Newspapers were censored. Die nationale Forderung. ‖ The national demand. Die Macht sollte vom Volk ausgehen. ‖ Power was to come from the people."
           }
         },
         {
           "type": "true-false",
           "id": "k1-hf-folge",
           "text": {
-            "de": "Der Deutsche Bund reagierte auf das Hambacher Fest mit schärferen Verboten.",
-            "en": "The German Confederation responded to the Hambach Festival with stricter bans."
+            "de": "Nach dem Hambacher Fest lockerte der Deutsche Bund die Zensur, um die Lage zu beruhigen.",
+            "en": "After the Hambach Festival the German Confederation relaxed censorship to calm the situation."
           },
-          "answer": true,
+          "answer": false,
           "explanation": {
-            "de": "Vereine und Versammlungen wurden noch strenger verboten.",
-            "en": "Clubs and meetings were banned even more strictly."
+            "de": "Er verschärfte Verbote von Vereinen und Versammlungen.",
+            "en": "It tightened bans on clubs and meetings."
           }
         },
         {
@@ -478,50 +478,54 @@
           "options": [
             {
               "text": {
-                "de": "Die Ordnung der Fürsten: Sie hielten die Macht, die Wünsche blieben unerfüllt.",
+                "de": "Die Ordnung der Fürsten: Sie behielten die Macht, die Wünsche blieben unerfüllt.",
                 "en": "The princes' order: they kept power while the wishes stayed unmet."
               },
               "correct": true,
               "info": {
-                "de": "Die Waage zeigt nur Wünsche, keine Erfolge.",
-                "en": "The scales show only wishes, no successes."
+                "de": "Die Waage zeigt Wünsche, keine Erfolge.",
+                "en": "The scales show wishes, no successes."
               }
             },
             {
               "text": {
-                "de": "Die Freiheit: Der Bund gab Grundrechte.",
-                "en": "Freedom: the confederation granted basic rights."
+                "de": "Die Freiheit: Der Bund erlaubte nun Zeitungen und Versammlungen.",
+                "en": "Freedom: the confederation now allowed newspapers and meetings."
               },
               "correct": false,
               "info": {
-                "de": "Er verbot Rechte eher.",
-                "en": "It rather banned rights."
+                "de": "Er verbot sie schärfer.",
+                "en": "It banned them more strictly."
               }
             },
             {
               "text": {
-                "de": "Die Einheit: Deutschland war ein Staat.",
-                "en": "Unity: Germany was one state."
+                "de": "Die Einheit: Der Bund wurde zu einem gemeinsamen Staat.",
+                "en": "Unity: the confederation became one shared state."
               },
               "correct": false,
               "info": {
-                "de": "Es gab 39 Staaten.",
-                "en": "There were 39 states."
+                "de": "Es blieben 39 Staaten.",
+                "en": "There remained 39 states."
               }
             },
             {
               "text": {
-                "de": "Niemand, es gab keine Konflikte.",
-                "en": "Nobody, there were no conflicts."
+                "de": "Das Volk: Die Fürsten gaben nach der Demonstration nach.",
+                "en": "The people: the princes gave way after the demonstration."
               },
               "correct": false,
               "info": {
-                "de": "Es gab starken Protest.",
-                "en": "There was strong protest."
+                "de": "Sie antworteten mit Verfolgung.",
+                "en": "They answered with persecution."
               }
             }
           ],
           "explanation": {
+            "de": "Die Waage zeigt Wünsche, keine Erfolge.",
+            "en": "The scales show wishes, no successes."
+          },
+          "hint": {
             "de": "Denke an die Waage.",
             "en": "Think of the scales."
           }
