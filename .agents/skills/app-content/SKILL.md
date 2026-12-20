@@ -79,8 +79,10 @@ Blöcke der Plattform, keine eigene Übungskomponente.
 - **Waage „Einheit – Freiheit“:** `labelled-figure` mit `images/waage-1.svg`, `waage-2.svg`, `waage-3.svg` (eigene
   Zeichnung, CC0-1.0), Text nur in den Labels. Kapitel 1 und 2 beide Schalen leer (gestrichelt), Kapitel 3 Einheit
   schwer, Freiheit leicht. Kapitel 4 bekommt eine dritte Frage „Freiheit für wen?“.
-- **Fahne** `images/fahne-schwarz-rot-gold.svg`; **Kaiserproklamation** `images/kaiserproklamation-nachzeichnung.svg`
-  (eigene schematische Nachzeichnung des Gemäldes von Anton von Werner, als Darstellung gekennzeichnet).
+- **Fahne** `images/fahne-schwarz-rot-gold.svg` (eigene Zeichnung). **Historische Personen und Ereignisse nur im Original** (Nachtrag 4):
+  Hambacher Fest, Paulskirche, Werner-Fassungen der Kaiserproklamation, Bismarck, Hauptmann von Köpenick kommen als `figure`
+  mit Nachweis aus `vorgaben/bilder/` (Bilder-Session); bis zur Lieferung stehen dort nur Text und Kärtchen. Gezeichnete
+  Figuren als historische Personen sind nicht erlaubt; eigene SVG nur für Waage, Schaubild, Karte, Zeitstrahl, erfundene Figuren.
 - Jedes Bild: `alt` beschreibt, `caption` sagt, worauf man achtet; `source` und `licence` (CC0-1.0, eigene Zeichnung).
 
 ## Sources

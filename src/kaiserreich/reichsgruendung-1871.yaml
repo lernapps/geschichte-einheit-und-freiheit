@@ -317,39 +317,6 @@
         "blocks":
           [
             {
-              "type": "labelled-figure",
-              "image": "images/kaiserproklamation-nachzeichnung.svg",
-              "alt":
-                {
-                  "de": "Nachzeichnung als Schema: Ein Saal mit Fenstern, in der Mitte der Kaiser auf einem Podest, neben ihm ein Mann in weißer Uniform, dazu Fürsten und Soldaten mit Fahnen.",
-                  "en": "Redrawn as a scheme: a hall with windows, in the middle the emperor on a platform, beside him a man in a white uniform, plus princes and soldiers with flags.",
-                },
-              "caption":
-                {
-                  "de": "Eigene Nachzeichnung (Schema) des Gemäldes von Anton von Werner, nicht das Original.",
-                  "en": "Our own redrawing (scheme) of the painting by Anton von Werner, not the original.",
-                },
-              "legend": true,
-              "source": { "de": "eigene Zeichnung", "en": "own drawing" },
-              "licence": "CC0-1.0",
-              "labels":
-                [
-                  { "marker": "K", "x": 52, "y": 48, "text": { "de": "Kaiser Wilhelm I.", "en": "Emperor William I" } },
-                  {
-                    "marker": "B",
-                    "x": 41,
-                    "y": 48,
-                    "text": { "de": "Bismarck in weißer Uniform", "en": "Bismarck in a white uniform" },
-                  },
-                  {
-                    "marker": "S",
-                    "x": 50,
-                    "y": 80,
-                    "text": { "de": "Soldaten mit Fahnen", "en": "Soldiers with flags" },
-                  },
-                ],
-            },
-            {
               "type": "text",
               "text":
                 {
