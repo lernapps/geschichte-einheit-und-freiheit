@@ -200,8 +200,8 @@
               "image": "images/waage-1.svg",
               "alt":
                 {
-                  "de": "Eine Waage mit zwei Schalen, beide auf gleicher Höhe. In jeder Schale liegen nur gestrichelte Umrisse: links zwei Wünsche für Einheit, rechts zwei Wünsche für Freiheit.",
-                  "en": "A balance with two pans at the same height. Each pan holds only dashed outlines: left two wishes for unity, right two wishes for freedom.",
+                  "de": "Eine Waage mit zwei leeren Schalen auf gleicher Höhe: links steht E für Einheit, rechts F für Freiheit. Noch ist nichts erreicht.",
+                  "en": "A pair of scales with two empty pans at the same height: E for unity on the left, F for freedom on the right. Nothing has been achieved yet.",
                 },
               "caption":
                 {
