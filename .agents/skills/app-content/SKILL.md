@@ -5,59 +5,99 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
+Explainer "Einheit und Freiheit: Von 1815 bis zum Kaiserreich" (Epic Geschichte, Issue lernapps/apps#517). Strang
+`geschichte/revolutionen`, Sprachen Deutsch (Ausgangssprache) und Englisch (vollständige Übersetzung). Kapitel 1–3 sind
+gebaut; Kapitel 4 „Gleiche Rechte für alle?“ (Frauenbewegung, Juden im 19. Jahrhundert) fehlt und kommt als Inkrement.
 
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+Sekundarstufe I, Geschichte; in Titeln und Texten steht keine Klassenstufe (die Themen liegen je Bundesland in
+verschiedenen Jahren). Maßgeblich ist die Lernlandkarte https://lernapps.net/apps/map/geschichte.json (Strang
+`revolutionen`); die Lehrpläne HE, BY, NW dienen der Orientierung (`.vibe/research-geschichte.md` in lernapps/apps).
+Gemeinsame Regeln des Epics: Branch `vorgaben` dieses Repos, `konzepte/epic/regeln.md`; sie gehen dem Issue-Text vor.
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+Je Kompetenz eine Seite (`src/<kapitel>/<seite>.yaml`, Kompetenz-ID in `competencies`).
+
+- **Kapitel `ordnung-oder-freiheit`:** `wiener-kongress` (Wiener Kongress, Deutscher Bund), `nationalbewegung`,
+  `liberalismus-und-nationalismus`, `restauration`, `hambacher-fest`. Startseite `start` (Wiederholung
+  `geschichte/napoleon`, `geschichte/ende-des-reiches-1806`).
+- **Kapitel `revolution-1848`:** `revolution-1848`, `paulskirche`, `scheitern-1848`. Startseite `start` (Wiederholung
+  `geschichte/was-ist-eine-revolution`).
+- **Kapitel `kaiserreich`:** `reichsgruendung-1871`, `verfassung-des-kaiserreichs`, `obrigkeitsstaat-und-militarismus`,
+  `bismarcks-sozialpolitik`. Startseite `start` (Wiederholung `geschichte/konstitutionelle-monarchie`,
+  `geschichte/antworten-auf-die-soziale-frage`, `geschichte/sozialismus-und-kommunismus`).
+- Die „Ich kann …“-Sätze stehen in der Lernlandkarte; die Startseiten nennen sie. Übungs-IDs beginnen mit `k1-`,
+  `k2-`, `k3-` und dem Seitenkürzel (zum Beispiel `k1-hf-urteil`).
+- Nicht hier: Napoleon (#515), Soziale Frage (#516); dort geübt, hier wiederholt.
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+- Jede Seite: Abschnitt `einstieg` (Ziel „Das kannst du danach …“, kurze Szene), `erklaerung` (Text, Tabelle, Karte,
+  Bild), `uebung` (mindestens vier Übungen, steigend: erkennen, anwenden, begründen). Die Seiten `hambacher-fest`,
+  `scheitern-1848`, `bismarcks-sozialpolitik` haben `uebung` mit Urteil zur Leitfrage; `hambacher-fest` zusätzlich
+  `folgen` (Gegenwartsbezug: Fahne, Hymne), `reichsgruendung-1871` zusätzlich `quelle`.
+- Jedes Kapitel beginnt auf `start` mit der Leitfrage (Text, fett) und dem Zeitstrahl (`ZeitstrahlAnzeige`); höchstens
+  zwei Übungen, kein neuer Stoff. Das Urteil am Kapitelende beantwortet die Leitfrage.
+- Am Ende jeder Erklärung steht eine Box `note` „Merke“. Text je Seite unter 350 Wörtern.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+- Anrede „du“ (Deutsch, einfache Sprache), „you“ (Englisch, Key Stage 3). Fachwörter beim ersten Vorkommen auf jeder
+  Seite kurz erklärt. Begriffe: Einheit (ein gemeinsamer Staat), Freiheit (Grundrechte, Mitbestimmung), Nation,
+  Liberalismus, Nationalismus, Restauration, Obrigkeitsstaat, Militarismus. Einheit/Freiheit immer in dieser Reihenfolge.
+- Glossar: `definition` nur einmal je Begriff in der App (zurzeit `Liberalismus`, `Nationalismus`).
+- Jahreszahlen: „1815“, „18. Januar 1871“, „19. Jahrhundert“. Englisch: gleiche Zahlen ohne „AD“.
+- In Flow-Maps `{ de: …, en: … }` Texte mit „, “ oder „: “ in Anführungszeichen.
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+Blöcke der Plattform, keine eigene Übungskomponente.
+
+- **Begriff erkennen:** `single-choice`, vier Optionen gleicher Länge, falsche Optionen sind typische Fehlvorstellungen
+  (Beispiel `src/ordnung-oder-freiheit/nationalbewegung.yaml`, `k1-nb-nation`).
+- **Zuordnen:** `matching` mit Begriff → Bedeutung, rechte Seiten verschieden (`k1-wk-ideen`).
+- **Ablauf:** `ordering` **ohne Ziffern in den Optionen** (`k3-rg-folge`); Jahre stehen in der Rückmeldung.
+- **Quelle einordnen:** Quellenkärtchen (`table` mit `rowHeaders`: Was? Wer? Wann? Für wen? Warum? Überrest oder
+  Tradition?) plus Frage (`k3-rg-bild`, `k1-hf-quelle`).
+- **Urteil:** `single-choice` zur Leitfrage am Kapitelende mit vier glaubhaften Urteilen (`k1-hf-urteil`,
+  `k2-sc-urteil`, `k3-sp-urteil`).
+- Prüffrage (Nachtrag 3 der Epic-Regeln): Kann ein Kind die Übung ohne das Thema der Seite lösen (Sprachgefühl,
+  Signalwörter, einzige lange Option, absurde Ablenker)? Dann umbauen.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+- **Zeitstrahl** `ZeitstrahlAnzeige` (G-01, Kopie aus lernapps/geschichte-zeit-und-quellen, Commit 1c37655), Maßstab
+  `gross`, Name des Abschnitts kurz halten (das Etikett darf bei 360 px nicht überlaufen).
+- **Karte** `KarteAnzeige` (G-02, Kopie aus geschichte-griechenland, Commit fd1543a) mit `src/data/deutschland-grundkarte.yaml`
+  (Natural Earth, gemeinfrei, 4,5–24,5° O, 44,5–56,5° N; hier angelegt), `deutschland-gebiete.yaml` (eigene grobe
+  Zeichnung, Näherung), `deutschland-orte.yaml`. Stände: Bund 1815, Hambach 1832, klein-/großdeutsch 1849,
+  Norddeutscher Bund 1867 und Reich 1871.
+- **Schaubild** `SchaubildAnzeige` (G-03, Kopie aus geschichte-absolutismus, Commit 7d5f5a6) für die Verfassung 1871 in
+  `kaiserreich/verfassung-des-kaiserreichs.yaml`.
+- **Waage „Einheit – Freiheit“:** `labelled-figure` mit `images/waage-1.svg`, `waage-2.svg`, `waage-3.svg` (eigene
+  Zeichnung, CC0-1.0), Text nur in den Labels. Kapitel 1 und 2 beide Schalen leer (gestrichelt), Kapitel 3 Einheit
+  schwer, Freiheit leicht. Kapitel 4 bekommt eine dritte Frage „Freiheit für wen?“.
+- **Fahne** `images/fahne-schwarz-rot-gold.svg`; **Kaiserproklamation** `images/kaiserproklamation-nachzeichnung.svg`
+  (eigene schematische Nachzeichnung des Gemäldes von Anton von Werner, als Darstellung gekennzeichnet).
+- Jedes Bild: `alt` beschreibt, `caption` sagt, worauf man achtet; `source` und `licence` (CC0-1.0, eigene Zeichnung).
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+- Lernlandkarte (Kompetenzen, „Ich kann“); Vorgaben im Branch `vorgaben`. Wikipedia und Klexikon dürfen zur Prüfung
+  der Fakten gelesen werden (Freigabe des Menschen).
+- Zitate: „Lied der Deutschen“, 3. Strophe (Hoffmann von Fallersleben, 1841, gemeinfrei); Bismarcks Rede 1862
+  (Wortlaut sinngemäß überliefert). Das Hambacher Fest ist als **Nacherzählung in eigenen Worten** wiedergegeben.
+- Nicht übernommen: Gemälde und Fotos (Rechte), Schulbuchseiten, Atlasseiten.
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
-
-## Rules learned from mistakes
-
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+1. Kompetenzen des Kapitels aus der Lernlandkarte (`geschichte.json`, Strang `revolutionen`) lesen; Reihenfolge nach `requires`.
+2. Ordner `src/<kapitel>/` mit `chapter.yaml` (`pages`) anlegen, Kapitel in `chapters` von `src/app.yaml` eintragen.
+3. `start.yaml` mit Wiederholung (`recap`), Leitfrage und `ZeitstrahlAnzeige`; je Kompetenz eine Seite mit
+   `competencies`.
+4. Übungen nach den Mustern oben; Waage um die dritte Frage erweitern (neues SVG `images/waage-4.svg`, Labels).
+5. Für Kapitel 4: Karte nutzt dieselbe Grundkarte; Quellen von Frauen und jüdischen Familien als Quelle mit
+   Kärtchen, Menschen sprechen nur mit Worten aus Quellen, erfundene Figuren mit Marke „erfunden“.
+6. `npx vp check --fix`, `npx vp build`, `npx --no -- lernapps check`, Commit auf `work`, Vorschau-PR.
