@@ -26,6 +26,7 @@ Lernende (Sek I) erklären, wie aus dem Wunsch nach Einheit und Freiheit nach 18
 
 - Archetyp `explainer`, Strang `geschichte/revolutionen`, Sprachen de + en. Grund: Seiten mit Erklärung und Übungen; Auftrag des Orchestrators (Epic lernapps/apps#546).
 - Komponenten nur zur Anzeige: G-01 ZeitstrahlAnzeige, G-02 KarteAnzeige, G-03 SchaubildAnzeige (Kopien aus Branch `vorgaben`), dazu neue Grundkarte Deutschland (`src/data/deutschland-grundkarte.yaml`). Waagebild „Einheit – Freiheit“ als `labelled-figure` (eigenes SVG).
+- Kein `scope` in `src/app.yaml`: die App hat keine `open-task` und folgt keinem eigenen Material des Erstellers.
 - Rückfragen an den Menschen entfallen: Der Orchestrator ist Auftraggeber, die Vorgaben stehen im Branch `vorgaben`; die Checkpoints gehen als Meldung an ihn, ohne zu warten.
 
 ## Notes
@@ -153,16 +154,16 @@ page, which a link. -->
 
 - [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype explainer`.
-- [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
+- [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Musterseite: Kapitel 1, Seite Hambacher Fest aus vorbau/src einspielen (Karte, Waage, Quelle, Urteil) und im Build prüfen
+- [x] Musterseite: Kapitel 1, Seite Hambacher Fest aus vorbau/src einspielen (Karte, Waage, Quelle, Urteil) und im Build prüfen
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
