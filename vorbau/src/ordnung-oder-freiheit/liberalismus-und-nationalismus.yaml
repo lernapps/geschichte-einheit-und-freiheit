@@ -1,0 +1,318 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+{
+  "title": {
+    "de": "Liberalismus und Nationalismus",
+    "en": "Liberalism and nationalism"
+  },
+  "description": {
+    "de": "Was Liberale und Nationale im 19. Jahrhundert forderten.",
+    "en": "What liberals and nationalists demanded in the 19th century."
+  },
+  "competencies": [
+    "liberalismus-und-nationalismus"
+  ],
+  "blocks": [
+    {
+      "type": "section",
+      "id": "einstieg",
+      "title": {
+        "de": "Ziel und Einstieg",
+        "en": "Goal and start"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "de": "**Das kannst du danach:** erklären, was Liberale und Nationale im 19. Jahrhundert forderten. Du baust auf der Nationalbewegung auf.",
+            "en": "**After this page you can:** explain what liberals and nationalists demanded in the 19th century. You build on the national movement."
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "de": "Zwei Wörter, die du jetzt brauchst: **Liberalismus** und **Nationalismus**. Beide gehören zusammen, meinen aber Verschiedenes.",
+            "en": "Two words you now need: **liberalism** and **nationalism**. They belong together but mean different things."
+          }
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "erklaerung",
+      "title": {
+        "de": "Zwei Forderungen",
+        "en": "Two demands"
+      },
+      "blocks": [
+        {
+          "type": "definition",
+          "term": {
+            "de": "Liberalismus",
+            "en": "Liberalism"
+          },
+          "explanation": {
+            "de": "Der Liberalismus (von lateinisch liber, frei) fordert Freiheit für jeden Menschen: Grundrechte, eine Verfassung, die Macht der Herrscher begrenzt, und ein Parlament.",
+            "en": "Liberalism (from Latin liber, free) demands freedom for every person: basic rights, a constitution that limits rulers' power, and a parliament."
+          }
+        },
+        {
+          "type": "definition",
+          "term": {
+            "de": "Nationalismus",
+            "en": "Nationalism"
+          },
+          "explanation": {
+            "de": "Der Nationalismus fordert, dass eine Nation in einem eigenen Staat lebt. Im 19. Jahrhundert hieß das für Deutsche: ein gemeinsamer deutscher Staat.",
+            "en": "Nationalism demands that a nation lives in a state of its own. In the 19th century, for Germans this meant one shared German state."
+          }
+        },
+        {
+          "type": "table",
+          "caption": {
+            "de": "Liberale und Nationale im Vergleich",
+            "en": "Liberals and nationalists compared"
+          },
+          "rows": [
+            [
+              {
+                "de": "Liberale",
+                "en": "Liberals"
+              },
+              {
+                "de": "Freiheit: Grundrechte, Pressefreiheit, Verfassung, Parlament",
+                "en": "Freedom: basic rights, press freedom, constitution, parliament"
+              }
+            ],
+            [
+              {
+                "de": "Nationale",
+                "en": "Nationalists"
+              },
+              {
+                "de": "Einheit: ein gemeinsamer deutscher Staat",
+                "en": "Unity: one shared German state"
+              }
+            ]
+          ],
+          "header": [
+            {
+              "de": "Gruppe",
+              "en": "Group"
+            },
+            {
+              "de": "Wichtigste Forderung",
+              "en": "Main demand"
+            }
+          ],
+          "rowHeaders": true
+        },
+        {
+          "type": "text",
+          "text": {
+            "de": "Oft waren es dieselben Menschen: gebildete Bürger, Kaufleute, Professoren. Sie wollten **Einheit und Freiheit** zugleich. Die Fürsten sahen darin eine Gefahr für ihre Macht.",
+            "en": "Often these were the same people: educated citizens, merchants, professors. They wanted **unity and freedom** at the same time. The princes saw a danger to their power in this."
+          }
+        },
+        {
+          "type": "note",
+          "title": {
+            "de": "Merke",
+            "en": "Remember"
+          },
+          "blocks": [
+            {
+              "type": "text",
+              "text": {
+                "de": "Liberalismus = **Freiheit** des Einzelnen und Grenzen für die Macht. Nationalismus = **Einheit** der Nation im eigenen Staat.",
+                "en": "Liberalism = **freedom** of the individual and limits on power. Nationalism = **unity** of the nation in a state of its own."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "uebung",
+      "title": {
+        "de": "Übung",
+        "en": "Practice"
+      },
+      "blocks": [
+        {
+          "type": "matching",
+          "id": "k1-ln-zuordnung",
+          "text": {
+            "de": "Ordne die Forderung der Richtung zu.",
+            "en": "Match each demand with its direction."
+          },
+          "pairs": [
+            {
+              "left": {
+                "de": "Pressefreiheit",
+                "en": "Freedom of the press"
+              },
+              "right": {
+                "de": "Liberalismus",
+                "en": "Liberalism"
+              }
+            },
+            {
+              "left": {
+                "de": "Ein gemeinsamer deutscher Staat",
+                "en": "One shared German state"
+              },
+              "right": {
+                "de": "Nationalismus",
+                "en": "Nationalism"
+              }
+            },
+            {
+              "left": {
+                "de": "Eine Verfassung, die den Herrscher begrenzt",
+                "en": "A constitution that limits the ruler"
+              },
+              "right": {
+                "de": "Liberalismus",
+                "en": "Liberalism"
+              }
+            }
+          ],
+          "explanation": {
+            "de": "Freiheit des Einzelnen gehört zum Liberalismus, der gemeinsame Staat zum Nationalismus.",
+            "en": "Individual freedom belongs to liberalism, the shared state to nationalism."
+          }
+        },
+        {
+          "type": "single-choice",
+          "id": "k1-ln-fuersten",
+          "text": {
+            "de": "Warum waren die Fürsten gegen beide Bewegungen?",
+            "en": "Why were the princes against both movements?"
+          },
+          "options": [
+            {
+              "text": {
+                "de": "Sie fürchteten um ihre Macht und ihre eigenen Länder.",
+                "en": "They feared for their power and their own countries."
+              },
+              "correct": true,
+              "info": {
+                "de": "Eine Verfassung begrenzt sie, ein Nationalstaat würde ihre Länder auflösen.",
+                "en": "A constitution limits them, a nation state would dissolve their countries."
+              }
+            },
+            {
+              "text": {
+                "de": "Sie mochten die Farben nicht.",
+                "en": "They did not like the colours."
+              },
+              "correct": false,
+              "info": {
+                "de": "Es ging um Macht, nicht um Farben.",
+                "en": "It was about power, not colours."
+              }
+            },
+            {
+              "text": {
+                "de": "Sie wollten selbst eine Republik.",
+                "en": "They wanted a republic themselves."
+              },
+              "correct": false,
+              "info": {
+                "de": "Fürsten herrschten als Monarchen.",
+                "en": "Princes ruled as monarchs."
+              }
+            },
+            {
+              "text": {
+                "de": "Beides gab es nur in Frankreich.",
+                "en": "Both existed only in France."
+              },
+              "correct": false,
+              "info": {
+                "de": "Auch in Deutschland gab es beide Bewegungen.",
+                "en": "Both movements existed in Germany too."
+              }
+            }
+          ],
+          "explanation": {
+            "de": "Eine Verfassung begrenzt sie, ein Nationalstaat würde ihre Länder auflösen.",
+            "en": "A constitution limits them, a nation state would dissolve their countries."
+          }
+        },
+        {
+          "type": "multiple-choice",
+          "id": "k1-ln-liberal",
+          "text": {
+            "de": "Was forderten Liberale?",
+            "en": "What did liberals demand?"
+          },
+          "options": [
+            {
+              "text": {
+                "de": "Grundrechte",
+                "en": "basic rights"
+              },
+              "correct": true,
+              "info": {
+                "de": "Zum Beispiel Meinungsfreiheit.",
+                "en": "For example freedom of speech."
+              }
+            },
+            {
+              "text": {
+                "de": "Ein Parlament",
+                "en": "a parliament"
+              },
+              "correct": true,
+              "info": {
+                "de": "Es sollte mitbestimmen.",
+                "en": "It was to have a say."
+              }
+            },
+            {
+              "text": {
+                "de": "Mehr Macht für den Fürsten",
+                "en": "more power for the prince"
+              },
+              "correct": false,
+              "info": {
+                "de": "Das wollten Liberale gerade nicht.",
+                "en": "Liberals did not want that."
+              }
+            },
+            {
+              "text": {
+                "de": "Eine Verfassung",
+                "en": "a constitution"
+              },
+              "correct": true,
+              "info": {
+                "de": "Sie sollte die Macht begrenzen.",
+                "en": "It was to limit power."
+              }
+            }
+          ],
+          "explanation": {
+            "de": "Zum Beispiel Meinungsfreiheit.",
+            "en": "For example freedom of speech. Es sollte mitbestimmen. ‖ It was to have a say. Sie sollte die Macht begrenzen. ‖ It was to limit power."
+          }
+        },
+        {
+          "type": "true-false",
+          "id": "k1-ln-einheit",
+          "text": {
+            "de": "„Einheit“ meinten die Nationalen, „Freiheit“ die Liberalen.",
+            "en": "\"Unity\" was the demand of the nationalists, \"freedom\" that of the liberals."
+          },
+          "answer": true,
+          "explanation": {
+            "de": "Beide verbanden sich oft in einer Bewegung.",
+            "en": "Both often joined in one movement."
+          }
+        }
+      ]
+    }
+  ]
+}
