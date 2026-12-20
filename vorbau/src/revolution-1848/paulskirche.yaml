@@ -1,0 +1,420 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+{
+  "title": {
+    "de": "Das Paulskirchenparlament",
+    "en": "The Frankfurt Parliament"
+  },
+  "description": {
+    "de": "Was die Nationalversammlung in der Paulskirche beschloss.",
+    "en": "What the National Assembly in St Paul's Church decided."
+  },
+  "competencies": [
+    "paulskirche"
+  ],
+  "blocks": [
+    {
+      "type": "section",
+      "id": "einstieg",
+      "title": {
+        "de": "Ziel und Einstieg",
+        "en": "Goal and start"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "de": "**Das kannst du danach:** erklären, was die Nationalversammlung in der Frankfurter Paulskirche beschloss, zum Beispiel Grundrechte und eine Verfassung. Du kommst vom Verlauf der Revolution.",
+            "en": "**After this page you can:** explain what the National Assembly in St Paul's Church in Frankfurt decided, for example basic rights and a constitution. You come from the course of the revolution."
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "de": "Stell dir vor, ein ganzes Land soll neu gegründet werden und alle reden mit. Genau das passierte in Frankfurt.",
+            "en": "Imagine a whole country is to be founded anew and everyone has a say. That is just what happened in Frankfurt."
+          }
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "erklaerung",
+      "title": {
+        "de": "Grundrechte, Verfassung, Streitfrage",
+        "en": "Basic rights, constitution, a point of dispute"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "de": "Etwa 800 Abgeordnete, vor allem Beamte, Professoren, Juristen und Kaufleute, berieten ab Mai 1848. Den Vorsitz hatte Heinrich von Gagern. Frauen und viele Arme durften nicht wählen.",
+            "en": "About 800 delegates, mostly officials, professors, lawyers and merchants, debated from May 1848. Heinrich von Gagern chaired. Women and many poor men were not allowed to vote."
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "de": "Im Dezember 1848 beschloss die Versammlung **Grundrechte**: Gleichheit vor dem Gesetz, Pressefreiheit, Versammlungsfreiheit, Religionsfreiheit. Im März 1849 folgte die **Reichsverfassung**: ein Kaiser an der Spitze, ein Parlament (Reichstag) mit zwei Kammern, Wahlrecht für Männer ab 25 Jahren.",
+            "en": "In December 1848 the assembly decided **basic rights**: equality before the law, freedom of the press, of assembly and of religion. In March 1849 came the **imperial constitution**: an emperor at the head, a parliament (Reichstag) with two chambers, the vote for men from the age of 25."
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "de": "Streit gab es um die Grenzen. Zu Österreich gehörten viele Gebiete, in denen kaum Deutsche lebten. Wer sollte zum Reich gehören?",
+            "en": "There was a dispute over borders. Austria included many areas where hardly any Germans lived. Who was to belong to the empire?"
+          }
+        },
+        {
+          "type": "vue-component",
+          "component": "KarteAnzeige",
+          "props": {
+            "grundkarte": {
+              "data": "deutschland-grundkarte"
+            },
+            "gebiete": {
+              "data": "deutschland-gebiete"
+            },
+            "orte": {
+              "data": "deutschland-orte"
+            },
+            "start": "klein",
+            "staende": [
+              {
+                "id": "klein",
+                "name": {
+                  "de": "Kleindeutsch",
+                  "en": "Small German"
+                },
+                "gebiete": [
+                  "reich-klein"
+                ],
+                "orte": [
+                  "frankfurt",
+                  "berlin"
+                ],
+                "satz": {
+                  "de": "Kleindeutsche Lösung: Ein Reich ohne Österreich, mit Preußen an der Spitze.",
+                  "en": "Small German solution: an empire without Austria, led by Prussia."
+                }
+              },
+              {
+                "id": "gross",
+                "name": {
+                  "de": "Großdeutsch",
+                  "en": "Greater German"
+                },
+                "gebiete": [
+                  "reich-klein",
+                  "oesterreich-deutsch"
+                ],
+                "orte": [
+                  "frankfurt",
+                  "wien"
+                ],
+                "satz": {
+                  "de": "Großdeutsche Lösung: Ein Reich mit den deutschen Teilen Österreichs.",
+                  "en": "Greater German solution: an empire with the German parts of Austria."
+                }
+              }
+            ],
+            "texte": {
+              "staende": {
+                "de": "Stand der Karte",
+                "en": "Stage of the map"
+              },
+              "gebiete": {
+                "de": "Gebiete:",
+                "en": "Areas:"
+              },
+              "orte": {
+                "de": "Orte:",
+                "en": "Places:"
+              },
+              "neu": {
+                "de": "neu",
+                "en": "new"
+              },
+              "neuLegende": {
+                "de": "Neu:",
+                "en": "New:"
+              },
+              "schmal": {
+                "de": "Die Kürzel stehen in der Karte, die Namen in der Liste.",
+                "en": "The letters are in the map, the names in the list."
+              },
+              "karte": {
+                "de": "Karte von Deutschland (vereinfacht).",
+                "en": "Map of Germany (simplified)."
+              }
+            }
+          },
+          "nojs": {
+            "de": "Zwei Karten: kleindeutsch ohne Österreich, großdeutsch mit den deutschen Teilen Österreichs.",
+            "en": "Two maps: small German without Austria, greater German with the German parts of Austria."
+          }
+        },
+        {
+          "type": "table",
+          "caption": {
+            "de": "Zwei Lösungen im Vergleich",
+            "en": "Two solutions compared"
+          },
+          "rows": [
+            [
+              {
+                "de": "Großdeutsch",
+                "en": "Greater German"
+              },
+              {
+                "de": "Ein Reich mit den deutschen Teilen Österreichs; der Kaiser könnte aus Österreich kommen.",
+                "en": "An empire with the German parts of Austria; the emperor could come from Austria."
+              }
+            ],
+            [
+              {
+                "de": "Kleindeutsch",
+                "en": "Small German"
+              },
+              {
+                "de": "Ein Reich ohne Österreich; der Kaiser aus Preußen.",
+                "en": "An empire without Austria; the emperor from Prussia."
+              }
+            ]
+          ],
+          "header": [
+            {
+              "de": "Lösung",
+              "en": "Solution"
+            },
+            {
+              "de": "Was sie bedeutet",
+              "en": "What it means"
+            }
+          ],
+          "rowHeaders": true
+        },
+        {
+          "type": "text",
+          "text": {
+            "de": "Am Ende setzte sich die kleindeutsche Lösung durch. Österreich wollte seine Vielvölkerstaat-Gebiete nicht aufgeben.",
+            "en": "In the end the small German solution won out. Austria did not want to give up the lands of its multi-ethnic state."
+          }
+        },
+        {
+          "type": "note",
+          "title": {
+            "de": "Merke",
+            "en": "Remember"
+          },
+          "blocks": [
+            {
+              "type": "text",
+              "text": {
+                "de": "**Grundrechte** schützen die Menschen vor dem Staat. Die Paulskirche schrieb sie 1848 zum ersten Mal für ganz Deutschland auf.",
+                "en": "**Basic rights** protect people from the state. In 1848 St Paul's Church wrote them down for the first time for the whole of Germany."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "uebung",
+      "title": {
+        "de": "Übung",
+        "en": "Practice"
+      },
+      "blocks": [
+        {
+          "type": "single-choice",
+          "id": "k2-pk-klein",
+          "text": {
+            "de": "Was meint „kleindeutsch“?",
+            "en": "What does \"small German\" mean?"
+          },
+          "options": [
+            {
+              "text": {
+                "de": "Ein Reich ohne Österreich, mit Preußen an der Spitze",
+                "en": "an empire without Austria, led by Prussia"
+              },
+              "correct": true,
+              "info": {
+                "de": "So die spätere Lösung.",
+                "en": "That was the later solution."
+              }
+            },
+            {
+              "text": {
+                "de": "Ein Reich nur aus kleinen Fürstentümern",
+                "en": "an empire only of small principalities"
+              },
+              "correct": false,
+              "info": {
+                "de": "Es geht um Österreich, nicht um die Größe der Staaten.",
+                "en": "It is about Austria, not the size of the states."
+              }
+            },
+            {
+              "text": {
+                "de": "Ein Reich mit allen Gebieten Österreichs",
+                "en": "an empire with all Austrian lands"
+              },
+              "correct": false,
+              "info": {
+                "de": "Das wäre großdeutsch, und nur mit den deutschen Teilen.",
+                "en": "That would be greater German, and only with the German parts."
+              }
+            },
+            {
+              "text": {
+                "de": "Ein Reich ohne Preußen",
+                "en": "an empire without Prussia"
+              },
+              "correct": false,
+              "info": {
+                "de": "Preußen war der Kern.",
+                "en": "Prussia was the core."
+              }
+            }
+          ],
+          "explanation": {
+            "de": "So die spätere Lösung.",
+            "en": "That was the later solution."
+          }
+        },
+        {
+          "type": "matching",
+          "id": "k2-pk-zuordnung",
+          "text": {
+            "de": "Ordne den Beschluss richtig zu.",
+            "en": "Match each decision."
+          },
+          "pairs": [
+            {
+              "left": {
+                "de": "Grundrechte",
+                "en": "Basic rights"
+              },
+              "right": {
+                "de": "Dezember 1848, Rechte der Menschen",
+                "en": "December 1848, rights of people"
+              }
+            },
+            {
+              "left": {
+                "de": "Reichsverfassung",
+                "en": "Imperial constitution"
+              },
+              "right": {
+                "de": "März 1849, Kaiser und Reichstag",
+                "en": "March 1849, emperor and Reichstag"
+              }
+            }
+          ],
+          "distractors": [
+            {
+              "de": "Die Karlsbader Beschlüsse",
+              "en": "The Carlsbad Decrees"
+            }
+          ],
+          "explanation": {
+            "de": "Erst die Grundrechte, dann die Verfassung.",
+            "en": "First the basic rights, then the constitution."
+          }
+        },
+        {
+          "type": "multiple-choice",
+          "id": "k2-pk-grundrechte",
+          "text": {
+            "de": "Welche Rechte standen in den Grundrechten von 1848?",
+            "en": "Which rights were in the basic rights of 1848?"
+          },
+          "options": [
+            {
+              "text": {
+                "de": "Gleichheit vor dem Gesetz",
+                "en": "equality before the law"
+              },
+              "correct": true,
+              "info": {
+                "de": "Alle sollten gleich behandelt werden.",
+                "en": "All were to be treated equally."
+              }
+            },
+            {
+              "text": {
+                "de": "Pressefreiheit",
+                "en": "freedom of the press"
+              },
+              "correct": true,
+              "info": {
+                "de": "Die Zensur sollte enden.",
+                "en": "Censorship was to end."
+              }
+            },
+            {
+              "text": {
+                "de": "Religionsfreiheit",
+                "en": "freedom of religion"
+              },
+              "correct": true,
+              "info": {
+                "de": "Jeder darf glauben, was er will.",
+                "en": "Everyone may believe what they want."
+              }
+            },
+            {
+              "text": {
+                "de": "Das Recht des Fürsten auf Zensur",
+                "en": "the prince's right to censor"
+              },
+              "correct": false,
+              "info": {
+                "de": "Das wäre das Gegenteil.",
+                "en": "That would be the opposite."
+              }
+            }
+          ],
+          "explanation": {
+            "de": "Alle sollten gleich behandelt werden.",
+            "en": "All were to be treated equally. Die Zensur sollte enden. ‖ Censorship was to end. Jeder darf glauben, was er will. ‖ Everyone may believe what they want."
+          }
+        },
+        {
+          "type": "true-false",
+          "id": "k2-pk-wahl",
+          "text": {
+            "de": "In der Paulskirche wurden Frauen und Männer gleich gewählt.",
+            "en": "Women and men were elected equally to St Paul's Church."
+          },
+          "answer": false,
+          "explanation": {
+            "de": "Nur Männer durften wählen.",
+            "en": "Only men could vote."
+          }
+        },
+        {
+          "type": "number",
+          "id": "k2-pk-alter",
+          "text": {
+            "de": "Ab welchem Alter durften Männer nach der Verfassung von 1849 wählen?",
+            "en": "From what age were men to vote under the constitution of 1849?"
+          },
+          "answer": 25,
+          "tolerance": 0,
+          "unit": {
+            "de": "Jahre",
+            "en": "years"
+          },
+          "explanation": {
+            "de": "Wahlrecht ab 25 Jahren.",
+            "en": "The vote from the age of 25."
+          }
+        }
+      ]
+    }
+  ]
+}

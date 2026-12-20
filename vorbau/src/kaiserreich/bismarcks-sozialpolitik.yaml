@@ -1,0 +1,393 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+{
+  "title": {
+    "de": "Bismarcks Sozialpolitik",
+    "en": "Bismarck's social policy"
+  },
+  "description": {
+    "de": "Wie Bismarck die Sozialdemokratie bekämpfte und zugleich Sozialversicherungen einführte.",
+    "en": "How Bismarck fought the Social Democrats and at the same time introduced social insurance."
+  },
+  "competencies": [
+    "bismarcks-sozialpolitik"
+  ],
+  "blocks": [
+    {
+      "type": "section",
+      "id": "einstieg",
+      "title": {
+        "de": "Ziel und Einstieg",
+        "en": "Goal and start"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "de": "**Das kannst du danach:** erklären, wie Bismarck die Sozialdemokratie mit dem Sozialistengesetz bekämpfte und zugleich Sozialversicherungen einführte. Du kennst die Soziale Frage und den Sozialismus.",
+            "en": "**After this page you can:** explain how Bismarck fought the Social Democrats with the Anti-Socialist Law and at the same time introduced social insurance. You know the social question and socialism."
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "de": "Die Arbeiterpartei wuchs. Bismarck sah in ihr eine Gefahr und nutzte zwei Mittel zugleich: Verbot und Hilfe.",
+            "en": "The workers' party grew. Bismarck saw a danger in it and used two means at once: ban and help."
+          }
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "erklaerung",
+      "title": {
+        "de": "Peitsche und Zuckerbrot",
+        "en": "Stick and carrot"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "de": "Nach zwei Attentaten auf den Kaiser 1878 setzte Bismarck das **Sozialistengesetz** durch. Es verbot sozialdemokratische Vereine, Versammlungen und Zeitungen. Die Abgeordneten durften aber im Reichstag bleiben, und die Partei wuchs weiter.",
+            "en": "After two attempts on the emperor's life in 1878 Bismarck pushed through the **Anti-Socialist Law**. It banned social-democratic clubs, meetings and newspapers. The delegates could stay in the Reichstag, however, and the party kept growing."
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "de": "Zugleich führte er die ersten **Sozialversicherungen** der Welt ein. So sollten Arbeiter den Staat als Helfer sehen.",
+            "en": "At the same time he introduced the world's first **social insurance**. This was to make workers see the state as a helper."
+          }
+        },
+        {
+          "type": "table",
+          "caption": {
+            "de": "Die Sozialversicherungen",
+            "en": "The social insurance schemes"
+          },
+          "rows": [
+            [
+              {
+                "de": "1883",
+                "en": "1883"
+              },
+              {
+                "de": "Krankenversicherung",
+                "en": "health insurance"
+              }
+            ],
+            [
+              {
+                "de": "1884",
+                "en": "1884"
+              },
+              {
+                "de": "Unfallversicherung",
+                "en": "accident insurance"
+              }
+            ],
+            [
+              {
+                "de": "1889",
+                "en": "1889"
+              },
+              {
+                "de": "Invaliditäts- und Altersversicherung",
+                "en": "disability and old-age insurance"
+              }
+            ]
+          ],
+          "header": [
+            {
+              "de": "Jahr",
+              "en": "Year"
+            },
+            {
+              "de": "Versicherung",
+              "en": "Insurance"
+            }
+          ]
+        },
+        {
+          "type": "labelled-figure",
+          "image": "images/waage-3.svg",
+          "alt": {
+            "de": "Eine Waage: Die linke Schale mit drei schweren Steinen hängt tief, die rechte Schale mit einem kleinen Stein steht hoch.",
+            "en": "A balance: the left pan with three heavy stones hangs low, the right pan with one small stone stands high."
+          },
+          "caption": {
+            "de": "Die Waage „Einheit – Freiheit“ 1871: Einheit wiegt schwer, Freiheit nur wenig.",
+            "en": "The scales \"unity – freedom\" in 1871: unity weighs heavy, freedom only little."
+          },
+          "legend": true,
+          "source": {
+            "de": "eigene Zeichnung",
+            "en": "own drawing"
+          },
+          "licence": "CC0-1.0",
+          "labels": [
+            {
+              "marker": "E",
+              "x": 22,
+              "y": 82,
+              "text": {
+                "de": "Einheit: Reich, gemeinsames Geld, gemeinsames Recht",
+                "en": "Unity: empire, shared money, shared law"
+              }
+            },
+            {
+              "marker": "F",
+              "x": 78,
+              "y": 64,
+              "text": {
+                "de": "Freiheit: Reichstagswahl für Männer, aber Zensur und Sozialistengesetz",
+                "en": "Freedom: Reichstag vote for men, but censorship and the Anti-Socialist Law"
+              }
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "de": "**Gegenwartsbezug:** Auf deinem Lohnzettel würde heute Kranken-, Pflege-, Renten- und Arbeitslosenversicherung stehen. Die Idee dazu stammt aus dieser Zeit. Wählen dürfen heute alle ab 18, Frauen wie Männer, in geheimer Wahl.",
+            "en": "**Today:** on a pay slip today you would see health, care, pension and unemployment insurance. The idea comes from this time. Today everyone from 18 may vote, women as well as men, in a secret ballot."
+          }
+        },
+        {
+          "type": "note",
+          "title": {
+            "de": "Merke",
+            "en": "Remember"
+          },
+          "blocks": [
+            {
+              "type": "text",
+              "text": {
+                "de": "Bismarck wollte die Arbeiter **bekämpfen und zugleich binden**: mit Verbot und mit Versicherung.",
+                "en": "Bismarck wanted to **fight and bind** the workers at once: with a ban and with insurance."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "uebung",
+      "title": {
+        "de": "Übung und Urteil",
+        "en": "Practice and judgement"
+      },
+      "blocks": [
+        {
+          "type": "ordering",
+          "id": "k3-sp-folge",
+          "text": {
+            "de": "Ordne die Maßnahmen.",
+            "en": "Put the measures in order."
+          },
+          "items": [
+            {
+              "de": "Sozialistengesetz gegen die Sozialdemokraten",
+              "en": "Anti-Socialist Law against the Social Democrats"
+            },
+            {
+              "de": "Krankenversicherung für Arbeiter",
+              "en": "health insurance for workers"
+            },
+            {
+              "de": "Unfallversicherung",
+              "en": "accident insurance"
+            },
+            {
+              "de": "Invaliditäts- und Altersversicherung",
+              "en": "disability and old-age insurance"
+            }
+          ],
+          "explanation": {
+            "de": "Gesetz 1878, danach die Versicherungen 1883, 1884, 1889.",
+            "en": "The law in 1878, then the insurance schemes in 1883, 1884, 1889."
+          }
+        },
+        {
+          "type": "single-choice",
+          "id": "k3-sp-ziel",
+          "text": {
+            "de": "Warum führte Bismarck Sozialversicherungen ein?",
+            "en": "Why did Bismarck introduce social insurance?"
+          },
+          "options": [
+            {
+              "text": {
+                "de": "Er wollte Arbeiter an den Staat binden und der SPD Anhänger nehmen.",
+                "en": "He wanted to bind workers to the state and take supporters from the SPD."
+              },
+              "correct": true,
+              "info": {
+                "de": "Er verband Hilfe mit Verbot.",
+                "en": "He combined help with a ban."
+              }
+            },
+            {
+              "text": {
+                "de": "Er war selbst Sozialdemokrat.",
+                "en": "He was a Social Democrat himself."
+              },
+              "correct": false,
+              "info": {
+                "de": "Er bekämpfte sie.",
+                "en": "He fought them."
+              }
+            },
+            {
+              "text": {
+                "de": "Der Reichstag erzwang es.",
+                "en": "The Reichstag forced it."
+              },
+              "correct": false,
+              "info": {
+                "de": "Die Initiative ging von Bismarck aus.",
+                "en": "The initiative came from Bismarck."
+              }
+            },
+            {
+              "text": {
+                "de": "Die Arbeiter bezahlten alles allein.",
+                "en": "Workers paid everything alone."
+              },
+              "correct": false,
+              "info": {
+                "de": "Auch Arbeitgeber zahlten mit.",
+                "en": "Employers paid too."
+              }
+            }
+          ],
+          "explanation": {
+            "de": "Er verband Hilfe mit Verbot.",
+            "en": "He combined help with a ban."
+          }
+        },
+        {
+          "type": "matching",
+          "id": "k3-sp-zuordnung",
+          "text": {
+            "de": "Ordne Jahr und Maßnahme zu.",
+            "en": "Match year and measure."
+          },
+          "pairs": [
+            {
+              "left": {
+                "de": "1878",
+                "en": "1878"
+              },
+              "right": {
+                "de": "Sozialistengesetz",
+                "en": "Anti-Socialist Law"
+              }
+            },
+            {
+              "left": {
+                "de": "1883",
+                "en": "1883"
+              },
+              "right": {
+                "de": "Krankenversicherung",
+                "en": "health insurance"
+              }
+            },
+            {
+              "left": {
+                "de": "1889",
+                "en": "1889"
+              },
+              "right": {
+                "de": "Alters- und Invalidenversicherung",
+                "en": "old-age and disability insurance"
+              }
+            }
+          ],
+          "distractors": [
+            {
+              "de": "Wahlrecht für Frauen",
+              "en": "Votes for women"
+            }
+          ],
+          "explanation": {
+            "de": "Verbot und Hilfe liefen nebeneinander.",
+            "en": "Ban and help ran side by side."
+          }
+        },
+        {
+          "type": "true-false",
+          "id": "k3-sp-ende",
+          "text": {
+            "de": "Das Sozialistengesetz machte die SPD völlig bedeutungslos.",
+            "en": "The Anti-Socialist Law made the SPD completely meaningless."
+          },
+          "answer": false,
+          "explanation": {
+            "de": "Die Partei wuchs trotz Verbots weiter.",
+            "en": "The party kept growing despite the ban."
+          }
+        },
+        {
+          "type": "single-choice",
+          "id": "k3-sp-urteil",
+          "text": {
+            "de": "Urteil zur Leitfrage: Wie viel Freiheit gab es im Kaiserreich?",
+            "en": "Judgement on the key question: how much freedom was there in the empire?"
+          },
+          "options": [
+            {
+              "text": {
+                "de": "Es gab Einheit und einen Reichstag, aber wenig Freiheit: Zensur, Gehorsam, Verbote.",
+                "en": "There was unity and a Reichstag but little freedom: censorship, obedience, bans."
+              },
+              "correct": true,
+              "info": {
+                "de": "Die Waage hängt zur Einheit.",
+                "en": "The scales tip towards unity."
+              }
+            },
+            {
+              "text": {
+                "de": "Volle Freiheit wie in einer Demokratie",
+                "en": "full freedom as in a democracy"
+              },
+              "correct": false,
+              "info": {
+                "de": "Der Kanzler hing vom Kaiser ab.",
+                "en": "The chancellor depended on the emperor."
+              }
+            },
+            {
+              "text": {
+                "de": "Weder Einheit noch Freiheit",
+                "en": "neither unity nor freedom"
+              },
+              "correct": false,
+              "info": {
+                "de": "Das Reich war eine Einheit.",
+                "en": "The empire was a unity."
+              }
+            },
+            {
+              "text": {
+                "de": "Mehr Freiheit als 1849",
+                "en": "more freedom than in 1849"
+              },
+              "correct": false,
+              "info": {
+                "de": "Die Grundrechte der Paulskirche galten nicht.",
+                "en": "The basic rights of St Paul's did not apply."
+              }
+            }
+          ],
+          "explanation": {
+            "de": "Die Waage hängt zur Einheit.",
+            "en": "The scales tip towards unity."
+          }
+        }
+      ]
+    }
+  ]
+}

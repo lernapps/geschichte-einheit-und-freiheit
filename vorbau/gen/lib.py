@@ -3,6 +3,7 @@ import json,os,re
 SEP=' ‖ '
 def b(s):
     if isinstance(s,dict): return s
+    if SEP not in s and re.fullmatch(r'[\d\s/.,–-]+',s): return {'de':s,'en':s}
     if SEP not in s: raise ValueError('kein ‖: '+s[:60])
     d,e=s.split(SEP,1); return {'de':d.strip(),'en':e.strip()}
 def text(s): return {'type':'text','text':b(s)}

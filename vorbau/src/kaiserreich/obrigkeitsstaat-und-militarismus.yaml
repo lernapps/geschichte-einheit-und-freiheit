@@ -1,0 +1,319 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+{
+  "title": {
+    "de": "Obrigkeitsstaat und Militarismus",
+    "en": "Authoritarian state and militarism"
+  },
+  "description": {
+    "de": "Wie Gehorsam, Militär und Nationalismus das Leben im Kaiserreich prägten.",
+    "en": "How obedience, military and nationalism shaped life in the empire."
+  },
+  "competencies": [
+    "obrigkeitsstaat-und-militarismus"
+  ],
+  "blocks": [
+    {
+      "type": "section",
+      "id": "einstieg",
+      "title": {
+        "de": "Ziel und Einstieg",
+        "en": "Goal and start"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "de": "**Das kannst du danach:** an Beispielen zeigen, wie Gehorsam, Militär und Nationalismus das Leben im Kaiserreich prägten. Du kennst die Verfassung.",
+            "en": "**After this page you can:** show with examples how obedience, military and nationalism shaped life in the empire. You know the constitution."
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "de": "Eine Verfassung sagt nicht alles. Wie die Menschen lebten, zeigt ein Fall aus dem Jahr 1906.",
+            "en": "A constitution does not say everything. A case from 1906 shows how people lived."
+          }
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "erklaerung",
+      "title": {
+        "de": "Ein Hauptmann, der keiner war",
+        "en": "A captain who was not one"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "de": "Im **Obrigkeitsstaat** gilt: Wer oben steht (Beamte, Offiziere, der Kaiser), hat recht, und die Untertanen gehorchen. **Militarismus** heißt: Das Militär und seine Werte (Befehl, Gehorsam, Uniform) zählen mehr als anderes.",
+            "en": "In an **authoritarian state** whoever stands above (officials, officers, the emperor) is right and the subjects obey. **Militarism** means: the military and its values (command, obedience, uniform) count more than anything else."
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "de": "Im Oktober 1906 zog der arbeitslose Schuhmacher **Wilhelm Voigt** eine Hauptmannsuniform an, nahm Soldaten auf der Straße unter sein Kommando und besetzte das Rathaus von Köpenick bei Berlin. Er ließ den Bürgermeister verhaften und nahm die Stadtkasse mit. Niemand fragte nach einem Befehl, die Uniform genügte. Voigt wurde gefasst und verurteilt, später aber vom Kaiser begnadigt. Viele lachten, zugleich zeigte der Fall, wie blind viele der Uniform gehorchten.",
+            "en": "In October 1906 the unemployed shoemaker **Wilhelm Voigt** put on a captain's uniform, took soldiers in the street under his command and occupied the town hall of Köpenick near Berlin. He had the mayor arrested and took the town treasury. Nobody asked for an order; the uniform was enough. Voigt was caught and convicted but later pardoned by the emperor. Many laughed, yet the case showed how blindly many obeyed a uniform."
+          }
+        },
+        {
+          "type": "table",
+          "caption": {
+            "de": "Beispiele aus dem Alltag",
+            "en": "Examples from everyday life"
+          },
+          "rows": [
+            [
+              {
+                "de": "Schule und Familie",
+                "en": "School and family"
+              },
+              {
+                "de": "Gehorsam und Strafe galten als Erziehung.",
+                "en": "Obedience and punishment counted as upbringing."
+              }
+            ],
+            [
+              {
+                "de": "Gesellschaft",
+                "en": "Society"
+              },
+              {
+                "de": "Wer Reserveoffizier war, hatte hohes Ansehen.",
+                "en": "A reserve officer had high standing."
+              }
+            ],
+            [
+              {
+                "de": "Feiern",
+                "en": "Celebrations"
+              },
+              {
+                "de": "Sedantag: Feier des Sieges über Frankreich",
+                "en": "Sedan Day: celebration of the victory over France"
+              }
+            ],
+            [
+              {
+                "de": "Flotte",
+                "en": "Navy"
+              },
+              {
+                "de": "Die Flotte sollte die Macht des Reiches zeigen.",
+                "en": "The fleet was to show the empire's power."
+              }
+            ]
+          ],
+          "header": [
+            {
+              "de": "Bereich",
+              "en": "Area"
+            },
+            {
+              "de": "Wie es sich zeigte",
+              "en": "How it showed"
+            }
+          ],
+          "rowHeaders": true
+        },
+        {
+          "type": "note",
+          "title": {
+            "de": "Merke",
+            "en": "Remember"
+          },
+          "blocks": [
+            {
+              "type": "text",
+              "text": {
+                "de": "Im Kaiserreich gab es einen Reichstag, aber im Alltag zählten **Befehl und Gehorsam**. Wer Uniform trug, bekam Respekt.",
+                "en": "In the empire there was a Reichstag, but in everyday life **command and obedience** counted. Whoever wore a uniform got respect."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "uebung",
+      "title": {
+        "de": "Übung",
+        "en": "Practice"
+      },
+      "blocks": [
+        {
+          "type": "single-choice",
+          "id": "k3-om-koepenick",
+          "text": {
+            "de": "Was zeigt der Fall Köpenick?",
+            "en": "What does the Köpenick case show?"
+          },
+          "options": [
+            {
+              "text": {
+                "de": "Viele gehorchten einer Uniform, ohne zu fragen.",
+                "en": "Many obeyed a uniform without asking."
+              },
+              "correct": true,
+              "info": {
+                "de": "Das war der Kern des Obrigkeitsstaats.",
+                "en": "That was the core of the authoritarian state."
+              }
+            },
+            {
+              "text": {
+                "de": "Das Heer war schwach.",
+                "en": "The army was weak."
+              },
+              "correct": false,
+              "info": {
+                "de": "Es ging um den Gehorsam der Menschen.",
+                "en": "It was about people's obedience."
+              }
+            },
+            {
+              "text": {
+                "de": "Der Bürgermeister war bestechlich.",
+                "en": "The mayor was corrupt."
+              },
+              "correct": false,
+              "info": {
+                "de": "Davon ist nichts bekannt.",
+                "en": "Nothing of this is known."
+              }
+            },
+            {
+              "text": {
+                "de": "Soldaten durften Befehle verweigern.",
+                "en": "Soldiers could refuse orders."
+              },
+              "correct": false,
+              "info": {
+                "de": "Sie folgten ja dem Schein.",
+                "en": "They followed the appearance."
+              }
+            }
+          ],
+          "explanation": {
+            "de": "Das war der Kern des Obrigkeitsstaats.",
+            "en": "That was the core of the authoritarian state."
+          }
+        },
+        {
+          "type": "matching",
+          "id": "k3-om-begriff",
+          "text": {
+            "de": "Ordne den Begriff seiner Bedeutung zu.",
+            "en": "Match the term with its meaning."
+          },
+          "pairs": [
+            {
+              "left": {
+                "de": "Obrigkeitsstaat",
+                "en": "Authoritarian state"
+              },
+              "right": {
+                "de": "Wer oben steht, hat recht, alle anderen gehorchen.",
+                "en": "Those above are right, all others obey."
+              }
+            },
+            {
+              "left": {
+                "de": "Militarismus",
+                "en": "Militarism"
+              },
+              "right": {
+                "de": "Militärische Werte und Uniform zählen am meisten.",
+                "en": "Military values and uniform count most."
+              }
+            }
+          ],
+          "distractors": [
+            {
+              "de": "Volksherrschaft durch Wahlen",
+              "en": "Rule of the people by elections"
+            }
+          ],
+          "explanation": {
+            "de": "Beide prägten den Alltag.",
+            "en": "Both shaped everyday life."
+          }
+        },
+        {
+          "type": "multiple-choice",
+          "id": "k3-om-beispiele",
+          "text": {
+            "de": "Welche Dinge zeigen Militarismus im Kaiserreich?",
+            "en": "Which things show militarism in the empire?"
+          },
+          "options": [
+            {
+              "text": {
+                "de": "Ansehen für Reserveoffiziere",
+                "en": "high standing for reserve officers"
+              },
+              "correct": true,
+              "info": {
+                "de": "Der Offiziersrang war ein Statussymbol.",
+                "en": "Officer rank was a status symbol."
+              }
+            },
+            {
+              "text": {
+                "de": "Sedantag-Feiern",
+                "en": "Sedan Day celebrations"
+              },
+              "correct": true,
+              "info": {
+                "de": "Der Sieg über Frankreich wurde gefeiert.",
+                "en": "The victory over France was celebrated."
+              }
+            },
+            {
+              "text": {
+                "de": "Flottenbau",
+                "en": "building a navy"
+              },
+              "correct": true,
+              "info": {
+                "de": "Macht sollte sichtbar werden.",
+                "en": "Power was to be made visible."
+              }
+            },
+            {
+              "text": {
+                "de": "Pressefreiheit für alle",
+                "en": "press freedom for all"
+              },
+              "correct": false,
+              "info": {
+                "de": "Das passt eher zu einer Demokratie.",
+                "en": "That fits a democracy better."
+              }
+            }
+          ],
+          "explanation": {
+            "de": "Der Offiziersrang war ein Statussymbol.",
+            "en": "Officer rank was a status symbol. Der Sieg über Frankreich wurde gefeiert. ‖ The victory over France was celebrated. Macht sollte sichtbar werden. ‖ Power was to be made visible."
+          }
+        },
+        {
+          "type": "true-false",
+          "id": "k3-om-voigt",
+          "text": {
+            "de": "Wilhelm Voigt war ein echter Hauptmann.",
+            "en": "Wilhelm Voigt was a real captain."
+          },
+          "answer": false,
+          "explanation": {
+            "de": "Er war ein Schuhmacher in geliehener Uniform.",
+            "en": "He was a shoemaker in a borrowed uniform."
+          }
+        }
+      ]
+    }
+  ]
+}

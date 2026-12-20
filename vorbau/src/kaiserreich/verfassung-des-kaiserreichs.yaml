@@ -1,0 +1,580 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+{
+  "title": {
+    "de": "Die Verfassung des Kaiserreichs",
+    "en": "The constitution of the empire"
+  },
+  "description": {
+    "de": "Wie viel Macht Kaiser, Kanzler und Reichstag hatten.",
+    "en": "How much power the emperor, chancellor and Reichstag had."
+  },
+  "competencies": [
+    "verfassung-des-kaiserreichs"
+  ],
+  "blocks": [
+    {
+      "type": "section",
+      "id": "einstieg",
+      "title": {
+        "de": "Ziel und Einstieg",
+        "en": "Goal and start"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "de": "**Das kannst du danach:** die Verfassung des Kaiserreichs beschreiben und zeigen, wie viel Macht Kaiser, Kanzler und Reichstag hatten. Du kennst die Reichsgründung und die konstitutionelle Monarchie von 1791.",
+            "en": "**After this page you can:** describe the constitution of the empire and show how much power the emperor, chancellor and Reichstag had. You know the founding of the empire and the constitutional monarchy of 1791."
+          }
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "erklaerung",
+      "title": {
+        "de": "Wer bestimmt?",
+        "en": "Who decides?"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "de": "Das Reich war ein **Bundesstaat** aus 25 Einzelstaaten, mit Preußen als größtem. Das Schaubild zeigt, wer wen einsetzt, wählt oder berät. Lies auch die Sätze darunter.",
+            "en": "The empire was a **federal state** of 25 member states, with Prussia the largest. The diagram shows who appoints, elects or advises whom. Also read the sentences below it."
+          }
+        },
+        {
+          "type": "vue-component",
+          "component": "SchaubildAnzeige",
+          "props": {
+            "kaesten": [
+              {
+                "id": "kaiser",
+                "art": "herrscher",
+                "platz": "oben",
+                "name": {
+                  "de": "Kaiser",
+                  "en": "Emperor"
+                },
+                "zeile": {
+                  "de": "König von Preußen, Oberbefehl über das Heer",
+                  "en": "King of Prussia, commands the army"
+                },
+                "satzVon": {
+                  "de": "Der Kaiser",
+                  "en": "The emperor"
+                },
+                "satzNach": {
+                  "de": "den Kaiser",
+                  "en": "the emperor"
+                }
+              },
+              {
+                "id": "kanzler",
+                "art": "amt",
+                "platz": "mitte",
+                "name": {
+                  "de": "Reichskanzler",
+                  "en": "Chancellor"
+                },
+                "zeile": {
+                  "de": "nur dem Kaiser verantwortlich",
+                  "en": "answerable only to the emperor"
+                },
+                "satzVon": {
+                  "de": "Der Reichskanzler",
+                  "en": "The chancellor"
+                },
+                "satzNach": {
+                  "de": "den Reichskanzler",
+                  "en": "the chancellor"
+                }
+              },
+              {
+                "id": "bundesrat",
+                "art": "versammlung",
+                "platz": "links",
+                "name": {
+                  "de": "Bundesrat",
+                  "en": "Federal Council"
+                },
+                "zeile": {
+                  "de": "Vertreter der Fürsten",
+                  "en": "representatives of the princes"
+                },
+                "satzVon": {
+                  "de": "Der Bundesrat",
+                  "en": "The Federal Council"
+                },
+                "satzNach": {
+                  "de": "den Bundesrat",
+                  "en": "the Federal Council"
+                }
+              },
+              {
+                "id": "reichstag",
+                "art": "versammlung",
+                "platz": "rechts",
+                "name": {
+                  "de": "Reichstag",
+                  "en": "Reichstag"
+                },
+                "zeile": {
+                  "de": "vom Volk gewählt (Männer ab 25)",
+                  "en": "elected by the people (men from 25)"
+                },
+                "satzVon": {
+                  "de": "Der Reichstag",
+                  "en": "The Reichstag"
+                },
+                "satzNach": {
+                  "de": "den Reichstag",
+                  "en": "the Reichstag"
+                }
+              },
+              {
+                "id": "volk",
+                "art": "volk",
+                "platz": "unten",
+                "name": {
+                  "de": "Wähler",
+                  "en": "Voters"
+                },
+                "zeile": {
+                  "de": "Männer ab 25 Jahren",
+                  "en": "men from the age of 25"
+                },
+                "satzVon": {
+                  "de": "Die Wähler",
+                  "en": "The voters"
+                },
+                "satzNach": {
+                  "de": "die Wähler",
+                  "en": "the voters"
+                },
+                "mehrzahl": true
+              }
+            ],
+            "pfeile": [
+              {
+                "von": "kaiser",
+                "nach": "kanzler",
+                "verb": "ernennt"
+              },
+              {
+                "von": "kaiser",
+                "nach": "kanzler",
+                "verb": "entlaesst"
+              },
+              {
+                "von": "volk",
+                "nach": "reichstag",
+                "verb": "waehlt"
+              },
+              {
+                "von": "bundesrat",
+                "nach": "kaiser",
+                "verb": "beraet"
+              },
+              {
+                "von": "reichstag",
+                "nach": "bundesrat",
+                "verb": "beschliesst"
+              }
+            ],
+            "verben": [
+              {
+                "id": "ernennt",
+                "text": {
+                  "de": "ernennt",
+                  "en": "appoints"
+                },
+                "mehr": {
+                  "de": "ernennen",
+                  "en": "appoint"
+                }
+              },
+              {
+                "id": "entlaesst",
+                "text": {
+                  "de": "entlässt",
+                  "en": "dismisses"
+                },
+                "mehr": {
+                  "de": "entlassen",
+                  "en": "dismiss"
+                }
+              },
+              {
+                "id": "waehlt",
+                "text": {
+                  "de": "wählt",
+                  "en": "elects"
+                },
+                "mehr": {
+                  "de": "wählen",
+                  "en": "elect"
+                }
+              },
+              {
+                "id": "beraet",
+                "text": {
+                  "de": "berät",
+                  "en": "advises"
+                },
+                "mehr": {
+                  "de": "beraten",
+                  "en": "advise"
+                }
+              },
+              {
+                "id": "beschliesst",
+                "text": {
+                  "de": "beschließt mit",
+                  "en": "decides together with"
+                },
+                "mehr": {
+                  "de": "beschließen mit",
+                  "en": "decide together with"
+                }
+              }
+            ],
+            "texte": {
+              "satz": {
+                "de": "{von} {verb} {nach}.",
+                "en": "{von} {verb} {nach}."
+              },
+              "wegSatz": {
+                "de": "{satz} (Nicht mehr seit {datum}.)",
+                "en": "{satz} (No longer since {datum}.)"
+              },
+              "weg": {
+                "de": "bis",
+                "en": "until"
+              },
+              "titel": {
+                "de": "Schaubild: Verfassung des Kaiserreichs 1871",
+                "en": "Diagram: constitution of the empire 1871"
+              },
+              "liste": {
+                "de": "Die Pfeile als Sätze:",
+                "en": "The arrows as sentences:"
+              },
+              "volk": {
+                "de": "Volk",
+                "en": "People"
+              },
+              "amt": {
+                "de": "Amt",
+                "en": "Office"
+              },
+              "versammlung": {
+                "de": "Versammlung",
+                "en": "Assembly"
+              },
+              "herrscher": {
+                "de": "Herrscher",
+                "en": "Ruler"
+              }
+            }
+          },
+          "nojs": {
+            "de": "Schaubild der Reichsverfassung 1871: Der Kaiser ernennt und entlässt den Reichskanzler. Die Wähler wählen den Reichstag. Der Bundesrat berät den Kaiser. Der Reichstag beschließt Gesetze mit dem Bundesrat.",
+            "en": "Diagram of the imperial constitution of 1871: the emperor appoints and dismisses the chancellor. The voters elect the Reichstag. The Federal Council advises the emperor. The Reichstag decides laws together with the Federal Council."
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "de": "**Kaiser:** König von Preußen, oberster Befehlshaber des Heeres, ernennt und entlässt den Kanzler. **Reichskanzler:** leitet die Regierung, aber nur dem Kaiser verantwortlich, nicht dem Reichstag. **Reichstag:** wird von allen Männern ab 25 Jahren gewählt und beschließt Gesetze und den Haushalt mit; er kann den Kanzler aber nicht absetzen.",
+            "en": "**Emperor:** king of Prussia, supreme commander of the army, appoints and dismisses the chancellor. **Chancellor:** leads the government but is answerable only to the emperor, not the Reichstag. **Reichstag:** elected by all men from 25, decides laws and the budget together with the Federal Council but cannot remove the chancellor."
+          }
+        },
+        {
+          "type": "table",
+          "caption": {
+            "de": "Vergleich mit Frankreich 1791",
+            "en": "Comparison with France 1791"
+          },
+          "rows": [
+            [
+              {
+                "de": "Wer wählt?",
+                "en": "Who votes?"
+              },
+              {
+                "de": "Nur Männer mit genug Steuern",
+                "en": "only men paying enough tax"
+              },
+              {
+                "de": "Alle Männer ab 25 Jahren",
+                "en": "all men from 25"
+              }
+            ],
+            [
+              {
+                "de": "Wer ernennt die Regierung?",
+                "en": "Who appoints the government?"
+              },
+              {
+                "de": "Der König",
+                "en": "the king"
+              },
+              {
+                "de": "Der Kaiser",
+                "en": "the emperor"
+              }
+            ],
+            [
+              {
+                "de": "Wer führt das Heer?",
+                "en": "Who commands the army?"
+              },
+              {
+                "de": "Der König",
+                "en": "the king"
+              },
+              {
+                "de": "Der Kaiser, außerhalb der Kontrolle des Reichstags",
+                "en": "the emperor, outside the Reichstag's control"
+              }
+            ]
+          ],
+          "header": [
+            {
+              "de": "Frage",
+              "en": "Question"
+            },
+            {
+              "de": "Frankreich 1791",
+              "en": "France 1791"
+            },
+            {
+              "de": "Kaiserreich 1871",
+              "en": "Empire 1871"
+            }
+          ],
+          "rowHeaders": true
+        },
+        {
+          "type": "note",
+          "title": {
+            "de": "Merke",
+            "en": "Remember"
+          },
+          "blocks": [
+            {
+              "type": "text",
+              "text": {
+                "de": "Das Kaiserreich war eine **konstitutionelle Monarchie** mit starkem Kaiser. Der Reichstag hatte echte Rechte, aber die Regierung hing vom Kaiser ab, nicht von der Mehrheit im Reichstag.",
+                "en": "The empire was a **constitutional monarchy** with a strong emperor. The Reichstag had real rights, but the government depended on the emperor, not on a majority in the Reichstag."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "uebung",
+      "title": {
+        "de": "Übung",
+        "en": "Practice"
+      },
+      "blocks": [
+        {
+          "type": "single-choice",
+          "id": "k3-vf-kanzler",
+          "text": {
+            "de": "Wem war der Reichskanzler verantwortlich?",
+            "en": "To whom was the chancellor answerable?"
+          },
+          "options": [
+            {
+              "text": {
+                "de": "Nur dem Kaiser",
+                "en": "only the emperor"
+              },
+              "correct": true,
+              "info": {
+                "de": "Der Kaiser ernannte und entließ ihn.",
+                "en": "The emperor appointed and dismissed him."
+              }
+            },
+            {
+              "text": {
+                "de": "Dem Reichstag",
+                "en": "the Reichstag"
+              },
+              "correct": false,
+              "info": {
+                "de": "Der Reichstag konnte ihn nicht absetzen.",
+                "en": "The Reichstag could not remove him."
+              }
+            },
+            {
+              "text": {
+                "de": "Dem Volk durch eine Wahl",
+                "en": "the people by election"
+              },
+              "correct": false,
+              "info": {
+                "de": "Er wurde nicht gewählt.",
+                "en": "He was not elected."
+              }
+            },
+            {
+              "text": {
+                "de": "Dem Papst",
+                "en": "the pope"
+              },
+              "correct": false,
+              "info": {
+                "de": "Mit dem Papst hatte das nichts zu tun.",
+                "en": "The pope had nothing to do with it."
+              }
+            }
+          ],
+          "explanation": {
+            "de": "Der Kaiser ernannte und entließ ihn.",
+            "en": "The emperor appointed and dismissed him."
+          }
+        },
+        {
+          "type": "matching",
+          "id": "k3-vf-organ",
+          "text": {
+            "de": "Ordne jede Aufgabe dem Organ zu.",
+            "en": "Match each task with the body."
+          },
+          "pairs": [
+            {
+              "left": {
+                "de": "Ernennt den Kanzler",
+                "en": "Appoints the chancellor"
+              },
+              "right": {
+                "de": "Kaiser",
+                "en": "Emperor"
+              }
+            },
+            {
+              "left": {
+                "de": "Beschließt Gesetze mit dem Bundesrat",
+                "en": "Decides laws with the Federal Council"
+              },
+              "right": {
+                "de": "Reichstag",
+                "en": "Reichstag"
+              }
+            },
+            {
+              "left": {
+                "de": "Leitet die Regierung",
+                "en": "Leads the government"
+              },
+              "right": {
+                "de": "Reichskanzler",
+                "en": "Chancellor"
+              }
+            }
+          ],
+          "explanation": {
+            "de": "Wer was durfte, zeigt die Macht im Reich.",
+            "en": "Who could do what shows the power in the empire."
+          }
+        },
+        {
+          "type": "true-false",
+          "id": "k3-vf-wahl",
+          "text": {
+            "de": "Frauen durften den Reichstag wählen.",
+            "en": "Women could vote for the Reichstag."
+          },
+          "answer": false,
+          "explanation": {
+            "de": "Nur Männer ab 25 Jahren.",
+            "en": "Only men from 25."
+          }
+        },
+        {
+          "type": "multiple-choice",
+          "id": "k3-vf-vergleich",
+          "text": {
+            "de": "Was war 1871 anders als 1791 in Frankreich?",
+            "en": "What was different in 1871 compared with France in 1791?"
+          },
+          "options": [
+            {
+              "text": {
+                "de": "Mehr Männer durften wählen.",
+                "en": "More men could vote."
+              },
+              "correct": true,
+              "info": {
+                "de": "Alle Männer ab 25 statt nur Steuerzahler.",
+                "en": "All men from 25 instead of only taxpayers."
+              }
+            },
+            {
+              "text": {
+                "de": "Der Kaiser führte das Heer allein.",
+                "en": "The emperor commanded the army alone."
+              },
+              "correct": true,
+              "info": {
+                "de": "Der Reichstag hatte darauf kaum Einfluss.",
+                "en": "The Reichstag had little influence on this."
+              }
+            },
+            {
+              "text": {
+                "de": "Es gab keinen Monarchen.",
+                "en": "There was no monarch."
+              },
+              "correct": false,
+              "info": {
+                "de": "Beide waren Monarchien.",
+                "en": "Both were monarchies."
+              }
+            },
+            {
+              "text": {
+                "de": "Das Parlament stürzte den Kanzler.",
+                "en": "Parliament overthrew the chancellor."
+              },
+              "correct": false,
+              "info": {
+                "de": "Das konnte der Reichstag nicht.",
+                "en": "The Reichstag could not do this."
+              }
+            }
+          ],
+          "explanation": {
+            "de": "Alle Männer ab 25 statt nur Steuerzahler.",
+            "en": "All men from 25 instead of only taxpayers. Der Reichstag hatte darauf kaum Einfluss. ‖ The Reichstag had little influence on this."
+          }
+        },
+        {
+          "type": "number",
+          "id": "k3-vf-alter",
+          "text": {
+            "de": "Ab welchem Alter durften Männer den Reichstag wählen?",
+            "en": "From what age could men vote for the Reichstag?"
+          },
+          "answer": 25,
+          "tolerance": 0,
+          "unit": {
+            "de": "Jahre",
+            "en": "years"
+          },
+          "explanation": {
+            "de": "Ab 25 Jahren.",
+            "en": "From 25."
+          }
+        }
+      ]
+    }
+  ]
+}

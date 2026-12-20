@@ -1,0 +1,260 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+{
+  "title": {
+    "de": "Die Revolution von 1848/49",
+    "en": "The revolution of 1848/49"
+  },
+  "description": {
+    "de": "Der Verlauf der Revolution in Deutschland.",
+    "en": "The course of the revolution in Germany."
+  },
+  "competencies": [
+    "revolution-1848"
+  ],
+  "blocks": [
+    {
+      "type": "section",
+      "id": "einstieg",
+      "title": {
+        "de": "Ziel und Einstieg",
+        "en": "Goal and start"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "de": "**Das kannst du danach:** den Verlauf der Revolution von 1848/49 in Deutschland beschreiben. Du kennst die Restauration und die Forderungen nach Einheit und Freiheit.",
+            "en": "**After this page you can:** describe the course of the revolution of 1848/49 in Germany. You know the Restoration and the demands for unity and freedom."
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "de": "Im Februar 1848 stürzten die Pariser den König. Die Nachricht lief durch Europa. In vielen deutschen Städten fanden Versammlungen statt.",
+            "en": "In February 1848 people in Paris overthrew the king. The news ran through Europe. Meetings took place in many German towns."
+          }
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "erklaerung",
+      "title": {
+        "de": "Vom Protest zur Wahl",
+        "en": "From protest to election"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "de": "**Ursachen:** Unzufriedenheit mit Zensur und Fürstenmacht, der Wunsch nach Einheit und Freiheit, dazu Not nach Missernten und Armut. **Anlass:** die Revolution in Paris.",
+            "en": "**Causes:** discontent with censorship and princely power, the wish for unity and freedom, plus hardship after bad harvests and poverty. **Trigger:** the revolution in Paris."
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "de": "Im März 1848 stellten Bürger in vielen Ländern ihre **Märzforderungen**: Pressefreiheit, Versammlungsfreiheit, Geschworenengerichte und ein deutsches Parlament. In Berlin kam es am 18. März zu Barrikadenkämpfen zwischen Bürgern und Soldaten, es gab viele Tote. Der König von Preußen musste sich vor den gefallenen Kämpfern verbeugen und Zugeständnisse machen.",
+            "en": "In March 1848, citizens in many states made their **March demands**: freedom of the press, freedom of assembly, jury courts and a German parliament. In Berlin on 18 March there was fighting at barricades between citizens and soldiers, with many dead. The king of Prussia had to bow before the fallen fighters and make concessions."
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "de": "Danach gaben viele Fürsten nach und ernannten liberale Minister, die **Märzminister**. Im Mai 1848 wählten Männer die **Nationalversammlung**, die in der Frankfurter Paulskirche zusammentrat.",
+            "en": "After that many princes gave in and appointed liberal ministers, the **March ministers**. In May 1848 men elected the **National Assembly**, which met in St Paul's Church in Frankfurt."
+          }
+        },
+        {
+          "type": "note",
+          "title": {
+            "de": "Merke",
+            "en": "Remember"
+          },
+          "blocks": [
+            {
+              "type": "text",
+              "text": {
+                "de": "Die Revolution begann **von unten**: Bürger erzwangen Zugeständnisse. Die Fürsten gaben zuerst nach, behielten aber Heer und Beamte.",
+                "en": "The revolution began **from below**: citizens forced concessions. The princes first gave way but kept the army and officials."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "uebung",
+      "title": {
+        "de": "Übung",
+        "en": "Practice"
+      },
+      "blocks": [
+        {
+          "type": "ordering",
+          "id": "k2-rv-folge",
+          "text": {
+            "de": "Ordne den Verlauf der Revolution.",
+            "en": "Put the course of the revolution in order."
+          },
+          "items": [
+            {
+              "de": "Die Pariser stürzen ihren König",
+              "en": "The people of Paris overthrow their king"
+            },
+            {
+              "de": "Bürger stellen in deutschen Städten die Märzforderungen",
+              "en": "Citizens in German towns make the March demands"
+            },
+            {
+              "de": "Barrikadenkämpfe in Berlin",
+              "en": "Barricade fighting in Berlin"
+            },
+            {
+              "de": "Männer wählen die Nationalversammlung",
+              "en": "Men elect the National Assembly"
+            }
+          ],
+          "explanation": {
+            "de": "Februar: Paris. März: Forderungen und Berlin. Mai: Wahl der Nationalversammlung.",
+            "en": "February: Paris. March: demands and Berlin. May: election of the National Assembly."
+          }
+        },
+        {
+          "type": "matching",
+          "id": "k2-rv-begriff",
+          "text": {
+            "de": "Ordne Ursache, Anlass und Folge zu.",
+            "en": "Match cause, trigger and consequence."
+          },
+          "pairs": [
+            {
+              "left": {
+                "de": "Ursache",
+                "en": "Cause"
+              },
+              "right": {
+                "de": "Zensur, Fürstenmacht und Not",
+                "en": "censorship, princely power and hardship"
+              }
+            },
+            {
+              "left": {
+                "de": "Anlass",
+                "en": "Trigger"
+              },
+              "right": {
+                "de": "Der Sturz des Königs in Paris",
+                "en": "the fall of the king in Paris"
+              }
+            },
+            {
+              "left": {
+                "de": "Folge",
+                "en": "Consequence"
+              },
+              "right": {
+                "de": "Wahl einer Nationalversammlung",
+                "en": "election of a National Assembly"
+              }
+            }
+          ],
+          "explanation": {
+            "de": "Die Ursachen liegen länger zurück, der Anlass ist der Funke.",
+            "en": "The causes lie further back; the trigger is the spark."
+          }
+        },
+        {
+          "type": "multiple-choice",
+          "id": "k2-rv-forderung",
+          "text": {
+            "de": "Welche Forderungen gehörten zu den Märzforderungen?",
+            "en": "Which demands were among the March demands?"
+          },
+          "options": [
+            {
+              "text": {
+                "de": "Pressefreiheit",
+                "en": "freedom of the press"
+              },
+              "correct": true,
+              "info": {
+                "de": "Eine Kernforderung.",
+                "en": "A core demand."
+              }
+            },
+            {
+              "text": {
+                "de": "Versammlungsfreiheit",
+                "en": "freedom of assembly"
+              },
+              "correct": true,
+              "info": {
+                "de": "Die Verbote sollten enden.",
+                "en": "The bans were to end."
+              }
+            },
+            {
+              "text": {
+                "de": "Ein deutsches Parlament",
+                "en": "a German parliament"
+              },
+              "correct": true,
+              "info": {
+                "de": "Es sollte die Einheit schaffen.",
+                "en": "It was to create unity."
+              }
+            },
+            {
+              "text": {
+                "de": "Ein deutscher Kaiser",
+                "en": "a German emperor"
+              },
+              "correct": false,
+              "info": {
+                "de": "Das kam erst später als Streitfrage.",
+                "en": "That only came up later as a point of dispute."
+              }
+            }
+          ],
+          "explanation": {
+            "de": "Eine Kernforderung.",
+            "en": "A core demand. Die Verbote sollten enden. ‖ The bans were to end. Es sollte die Einheit schaffen. ‖ It was to create unity."
+          }
+        },
+        {
+          "type": "true-false",
+          "id": "k2-rv-fuersten",
+          "text": {
+            "de": "Im März 1848 gaben viele Fürsten zunächst nach.",
+            "en": "In March 1848 many princes gave way at first."
+          },
+          "answer": true,
+          "explanation": {
+            "de": "Sie fürchteten weitere Aufstände.",
+            "en": "They feared further uprisings."
+          }
+        },
+        {
+          "type": "number",
+          "id": "k2-rv-jahr",
+          "text": {
+            "de": "In welchem Monat des Jahres 1848 (als Zahl) kam es zu den Barrikadenkämpfen in Berlin?",
+            "en": "In which month of 1848 (as a number) did the barricade fighting in Berlin happen?"
+          },
+          "answer": 3,
+          "tolerance": 0,
+          "unit": {
+            "de": "Monat",
+            "en": "month"
+          },
+          "explanation": {
+            "de": "Am 18. März 1848.",
+            "en": "On 18 March 1848."
+          }
+        }
+      ]
+    }
+  ]
+}
