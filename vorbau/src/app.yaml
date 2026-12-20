@@ -1,6 +1,0 @@
-format: 2
-strand: geschichte/revolutionen
-languages: [de, en]
-title: { de: "Einheit und Freiheit: Von 1815 bis zum Kaiserreich", en: "Unity and freedom: From 1815 to the empire" }
-intro: { de: "Nach Napoleon wollten viele Deutsche Einheit und Freiheit. 1848 scheiterte der Versuch von unten, 1871 kam die Einheit von oben, in einem Kaiserreich mit wenig Freiheit.", en: "After Napoleon many Germans wanted unity and freedom. In 1848 the attempt from below failed; in 1871 unity came from above, in an empire with little freedom." }
-chapters: [ordnung-oder-freiheit, revolution-1848, kaiserreich]

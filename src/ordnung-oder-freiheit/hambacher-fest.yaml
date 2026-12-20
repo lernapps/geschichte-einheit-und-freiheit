@@ -1,0 +1,440 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+{
+  "title": { "de": "Das Hambacher Fest 1832", "en": "The Hambach Festival of 1832" },
+  "description":
+    {
+      "de": "Wie Tausende auf dem Hambacher Fest für Einheit und Freiheit demonstrierten.",
+      "en": "How thousands demonstrated for unity and freedom at the Hambach Festival.",
+    },
+  "competencies": ["hambacher-fest"],
+  "blocks":
+    [
+      {
+        "type": "section",
+        "id": "einstieg",
+        "title": { "de": "Ziel und Einstieg", "en": "Goal and start" },
+        "blocks":
+          [
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Das kannst du danach:** erklären, wie Studenten und Bürger zum Beispiel auf dem Hambacher Fest 1832 für Einheit und Freiheit demonstrierten. Davor hast du die Verbote der Restauration gesehen.",
+                  "en": "**After this page you can:** explain how students and citizens demonstrated for unity and freedom, for example at the Hambach Festival in 1832. Before, you saw the bans of the Restoration.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Trotz der Verbote kamen im Mai 1832 etwa 30 000 Menschen zum Schloss Hambach in der Pfalz, damals ein Teil Bayerns. Sie trugen schwarz-rot-goldene Fahnen.",
+                  "en": "Despite the bans, about 30 000 people came to Hambach Castle in the Palatinate, then part of Bavaria, in May 1832. They carried black-red-gold flags.",
+                },
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "erklaerung",
+        "title": { "de": "Ein Fest als Protest", "en": "A festival as a protest" },
+        "blocks":
+          [
+            {
+              "type": "vue-component",
+              "component": "KarteAnzeige",
+              "props":
+                {
+                  "grundkarte": { "data": "deutschland-grundkarte" },
+                  "gebiete": { "data": "deutschland-gebiete" },
+                  "orte": { "data": "deutschland-orte" },
+                  "start": "hambach",
+                  "staende":
+                    [
+                      {
+                        "id": "hambach",
+                        "name": { "de": "Hambacher Fest 1832", "en": "Hambach Festival 1832" },
+                        "gebiete": ["bund", "bayern"],
+                        "orte": ["hambach", "frankfurt", "muenchen"],
+                        "satz":
+                          {
+                            "de": "1832: Das Hambacher Schloss liegt in der Pfalz, im Westen des Deutschen Bundes.",
+                            "en": "1832: Hambach Castle lies in the Palatinate, in the west of the German Confederation.",
+                          },
+                      },
+                    ],
+                  "texte":
+                    {
+                      "staende": { "de": "Stand der Karte", "en": "Stage of the map" },
+                      "gebiete": { "de": "Gebiete:", "en": "Areas:" },
+                      "orte": { "de": "Orte:", "en": "Places:" },
+                      "neu": { "de": "neu", "en": "new" },
+                      "neuLegende": { "de": "Neu:", "en": "New:" },
+                      "schmal":
+                        {
+                          "de": "Die Kürzel stehen in der Karte, die Namen in der Liste.",
+                          "en": "The letters are in the map, the names in the list.",
+                        },
+                      "karte": { "de": "Karte von Deutschland (vereinfacht).", "en": "Map of Germany (simplified)." },
+                    },
+                },
+              "nojs":
+                {
+                  "de": "Karte mit dem Hambacher Schloss im Westen des Deutschen Bundes.",
+                  "en": "Map with Hambach Castle in the west of the German Confederation.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Die Journalisten Johann Georg August Wirth und Philipp Jakob Siebenpfeiffer luden zum Fest ein. Redner forderten **Pressefreiheit**, **Volkssouveränität** (die Macht geht vom Volk aus) und ein freies, einiges Deutschland. Manche forderten auch ein Europa freier Völker.",
+                  "en": "The journalists Johann Georg August Wirth and Philipp Jakob Siebenpfeiffer invited people to the festival. Speakers demanded **freedom of the press**, **popular sovereignty** (power comes from the people) and a free, united Germany. Some also demanded a Europe of free peoples.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Darstellung (Nacherzählung, eigene Worte):** Ein Redner ruft der Menge zu, das Volk sei der Herr im Land und kein Fürst dürfe es mehr bevormunden; die Menge ruft Hochrufe auf ein freies, einiges Deutschland.",
+                  "en": "**Account (retelling in our own words):** A speaker tells the crowd that the people are masters of the country and no prince may order them around any more; the crowd cheers for a free, united Germany.",
+                },
+            },
+            {
+              "type": "table",
+              "caption": { "de": "Quellenkärtchen", "en": "Source card" },
+              "rows":
+                [
+                  [
+                    { "de": "Was?", "en": "What?" },
+                    {
+                      "de": "Zeile aus dem „Lied der Deutschen“ (Strophe 3)",
+                      "en": 'Lines from the "Song of the Germans" (verse 3)',
+                    },
+                  ],
+                  [
+                    { "de": "Wer?", "en": "Who?" },
+                    {
+                      "de": "Hoffmann von Fallersleben, Germanist und Dichter (echt)",
+                      "en": "Hoffmann von Fallersleben, scholar and poet (real)",
+                    },
+                  ],
+                  [
+                    { "de": "Wann?", "en": "When?" },
+                    {
+                      "de": "1841, neun Jahre nach dem Hambacher Fest",
+                      "en": "1841, nine years after the Hambach Festival",
+                    },
+                  ],
+                  [
+                    { "de": "Für wen?", "en": "For whom?" },
+                    {
+                      "de": "Für alle, die ein einiges Deutschland wollten",
+                      "en": "For all who wanted a united Germany",
+                    },
+                  ],
+                  [
+                    { "de": "Warum?", "en": "Why?" },
+                    {
+                      "de": "Es sollte Einheit, Recht und Freiheit besingen",
+                      "en": "It was meant to sing of unity, justice and freedom",
+                    },
+                  ],
+                  [
+                    { "de": "Überrest oder Tradition?", "en": "Remain or tradition?" },
+                    {
+                      "de": "Tradition: ein Text, der bewusst für die Nachwelt geschrieben wurde",
+                      "en": "Tradition: a text deliberately written for later readers",
+                    },
+                  ],
+                ],
+              "header": [{ "de": "Frage", "en": "Question" }, { "de": "Antwort", "en": "Answer" }],
+              "rowHeaders": true,
+            },
+            {
+              "type": "quote",
+              "text":
+                {
+                  "de": "Einigkeit und Recht und Freiheit\nFür das deutsche Vaterland!\nDanach lasst uns alle streben\nBrüderlich mit Herz und Hand!\nEinigkeit und Recht und Freiheit\nSind des Glückes Unterpfand;\nBlüh' im Glanze dieses Glückes,\nBlühe, deutsches Vaterland.",
+                  "en": "Unity and justice and freedom\nFor the German fatherland!\nLet us all strive for this\nBrotherly, with heart and hand!\nUnity and justice and freedom\nAre the pledge of happiness;\nFlourish in the glow of this happiness,\nFlourish, German fatherland. (English: own translation)",
+                },
+              "origin":
+                {
+                  "author":
+                    {
+                      "de": "August Heinrich Hoffmann von Fallersleben",
+                      "en": "August Heinrich Hoffmann von Fallersleben",
+                    },
+                  "work":
+                    { "de": "Das Lied der Deutschen, dritte Strophe", "en": "The Song of the Germans, third verse" },
+                  "year": 1841,
+                },
+              "source": { "de": "Wikisource, „Das Lied der Deutschen“", "en": 'Wikisource, "Das Lied der Deutschen"' },
+              "licence": "gemeinfrei",
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "folgen",
+        "title": { "de": "Folgen und heute", "en": "Consequences and today" },
+        "blocks":
+          [
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Der Bund antwortete hart: Er verbot Vereine und Versammlungen noch strenger. Wirth und Siebenpfeiffer wurden angeklagt und verhaftet. Die Forderungen aber blieben.",
+                  "en": "The confederation responded harshly: it banned clubs and meetings even more strictly. Wirth and Siebenpfeiffer were charged and arrested. The demands, however, remained.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Gegenwartsbezug:** Schwarz-Rot-Gold ist heute die Fahne der Bundesrepublik Deutschland, im Grundgesetz festgelegt. Das „Lied der Deutschen“ liefert die Hymne: gesungen wird die dritte Strophe.",
+                  "en": '**Today:** black-red-gold is the flag of the Federal Republic of Germany, set in the Basic Law. The "Song of the Germans" gives the anthem: the third verse is sung.',
+                },
+            },
+            {
+              "type": "labelled-figure",
+              "image": "images/waage-1.svg",
+              "alt":
+                {
+                  "de": "Eine Waage mit zwei Schalen, beide auf gleicher Höhe. In jeder Schale liegen nur gestrichelte Umrisse: links zwei Wünsche für Einheit, rechts zwei Wünsche für Freiheit.",
+                  "en": "A balance with two pans at the same height. Each pan holds only dashed outlines: left two wishes for unity, right two wishes for freedom.",
+                },
+              "caption":
+                {
+                  "de": "Die Waage „Einheit – Freiheit“ um 1832: Es gibt Wünsche, aber noch nichts Erreichtes.",
+                  "en": 'The scales "unity – freedom" around 1832: there are wishes but nothing achieved yet.',
+                },
+              "legend": true,
+              "source": { "de": "eigene Zeichnung", "en": "own drawing" },
+              "licence": "CC0-1.0",
+              "labels":
+                [
+                  {
+                    "marker": "E",
+                    "x": 22,
+                    "y": 58,
+                    "text":
+                      { "de": "Einheit: nur der Wunsch nach einem Staat", "en": "Unity: only the wish for a state" },
+                  },
+                  {
+                    "marker": "F",
+                    "x": 78,
+                    "y": 58,
+                    "text":
+                      {
+                        "de": "Freiheit: nur der Wunsch nach Grundrechten",
+                        "en": "Freedom: only the wish for basic rights",
+                      },
+                  },
+                ],
+            },
+            {
+              "type": "note",
+              "title": { "de": "Merke", "en": "Remember" },
+              "blocks":
+                [
+                  {
+                    "type": "text",
+                    "text":
+                      {
+                        "de": "Das Hambacher Fest war ein **Protest**: Viele Menschen zeigten, wie sehr sie Einheit und Freiheit wollten. Erreicht war noch nichts.",
+                        "en": "The Hambach Festival was a **protest**: many people showed how much they wanted unity and freedom. Nothing was achieved yet.",
+                      },
+                  },
+                ],
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "uebung",
+        "title": { "de": "Übung und Urteil", "en": "Practice and judgement" },
+        "blocks":
+          [
+            {
+              "type": "single-choice",
+              "id": "k1-hf-quelle",
+              "text":
+                {
+                  "de": "Das „Lied der Deutschen“ entstand 1841. Wie nutzt du es für das Hambacher Fest von 1832?",
+                  "en": 'The "Song of the Germans" dates from 1841. How do you use it for the Hambach Festival of 1832?',
+                },
+              "options":
+                [
+                  {
+                    "text":
+                      {
+                        "de": "Als spätere Quelle: Sie zeigt, wofür die Bewegung stand, belegt das Fest aber nicht.",
+                        "en": "As a later source: it shows what the movement stood for but does not prove the festival.",
+                      },
+                    "correct": true,
+                    "info": { "de": "Beachte das Entstehungsjahr.", "en": "Note the year of origin." },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Als Augenzeugenbericht, weil das Lied schon in Hambach gesungen wurde.",
+                        "en": "As an eyewitness account because the song was already sung in Hambach.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Es wurde erst neun Jahre später geschrieben.",
+                        "en": "It was written nine years later.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Als Gesetzestext, der nach dem Fest die Grundrechte festlegte.",
+                        "en": "As a legal text that set the basic rights after the festival.",
+                      },
+                    "correct": false,
+                    "info": { "de": "Ein Lied ist kein Gesetz.", "en": "A song is not a law." },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Als Rede, die Wirth in Hambach selbst gehalten hat.",
+                        "en": "As a speech that Wirth himself gave in Hambach.",
+                      },
+                    "correct": false,
+                    "info":
+                      { "de": "Es stammt von Hoffmann von Fallersleben.", "en": "It is by Hoffmann von Fallersleben." },
+                  },
+                ],
+              "explanation": { "de": "Beachte das Entstehungsjahr.", "en": "Note the year of origin." },
+            },
+            {
+              "type": "multiple-choice",
+              "id": "k1-hf-forderung",
+              "text": { "de": "Was forderten Redner in Hambach?", "en": "What did speakers demand in Hambach?" },
+              "options":
+                [
+                  {
+                    "text": { "de": "Pressefreiheit", "en": "freedom of the press" },
+                    "correct": true,
+                    "info": { "de": "Zeitungen waren zensiert.", "en": "Newspapers were censored." },
+                  },
+                  {
+                    "text": { "de": "Ein einiges Deutschland", "en": "a united Germany" },
+                    "correct": true,
+                    "info": { "de": "Die nationale Forderung.", "en": "The national demand." },
+                  },
+                  {
+                    "text": { "de": "Volkssouveränität", "en": "popular sovereignty" },
+                    "correct": true,
+                    "info": { "de": "Die Macht sollte vom Volk ausgehen.", "en": "Power was to come from the people." },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Eine deutsche Krone für den preußischen König",
+                        "en": "a German crown for the Prussian king",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Das war nicht ihr Ziel; sie wollten das Volk beteiligen.",
+                        "en": "That was not their aim; they wanted the people involved.",
+                      },
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Zeitungen waren zensiert.",
+                  "en": "Newspapers were censored. Die nationale Forderung. ‖ The national demand. Die Macht sollte vom Volk ausgehen. ‖ Power was to come from the people.",
+                },
+            },
+            {
+              "type": "true-false",
+              "id": "k1-hf-folge",
+              "text":
+                {
+                  "de": "Nach dem Hambacher Fest lockerte der Deutsche Bund die Zensur, um die Lage zu beruhigen.",
+                  "en": "After the Hambach Festival the German Confederation relaxed censorship to calm the situation.",
+                },
+              "answer": false,
+              "explanation":
+                {
+                  "de": "Er verschärfte Verbote von Vereinen und Versammlungen.",
+                  "en": "It tightened bans on clubs and meetings.",
+                },
+            },
+            {
+              "type": "number",
+              "id": "k1-hf-menge",
+              "text":
+                {
+                  "de": "Etwa wie viele Menschen kamen zum Hambacher Fest 1832 (auf Tausend gerundet)?",
+                  "en": "About how many people came to the Hambach Festival in 1832 (rounded to thousands)?",
+                },
+              "answer": 30000,
+              "tolerance": 5000,
+              "unit": { "de": "Menschen", "en": "people" },
+              "explanation":
+                { "de": "Etwa 30 000, auch wenn die Zahlen schwanken.", "en": "About 30 000, although figures vary." },
+            },
+            {
+              "type": "single-choice",
+              "id": "k1-hf-urteil",
+              "text":
+                {
+                  "de": "Urteil zur Leitfrage: Wer setzte sich bis 1832 durch?",
+                  "en": "Judgement on the key question: who won out up to 1832?",
+                },
+              "options":
+                [
+                  {
+                    "text":
+                      {
+                        "de": "Die Ordnung der Fürsten: Sie behielten die Macht, die Wünsche blieben unerfüllt.",
+                        "en": "The princes' order: they kept power while the wishes stayed unmet.",
+                      },
+                    "correct": true,
+                    "info":
+                      {
+                        "de": "Die Waage zeigt Wünsche, keine Erfolge.",
+                        "en": "The scales show wishes, no successes.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Die Freiheit: Der Bund erlaubte nun Zeitungen und Versammlungen.",
+                        "en": "Freedom: the confederation now allowed newspapers and meetings.",
+                      },
+                    "correct": false,
+                    "info": { "de": "Er verbot sie schärfer.", "en": "It banned them more strictly." },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Die Einheit: Der Bund wurde zu einem gemeinsamen Staat.",
+                        "en": "Unity: the confederation became one shared state.",
+                      },
+                    "correct": false,
+                    "info": { "de": "Es blieben 39 Staaten.", "en": "There remained 39 states." },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Das Volk: Die Fürsten gaben nach der Demonstration nach.",
+                        "en": "The people: the princes gave way after the demonstration.",
+                      },
+                    "correct": false,
+                    "info": { "de": "Sie antworteten mit Verfolgung.", "en": "They answered with persecution." },
+                  },
+                ],
+              "explanation":
+                { "de": "Die Waage zeigt Wünsche, keine Erfolge.", "en": "The scales show wishes, no successes." },
+              "hint": { "de": "Denke an die Waage.", "en": "Think of the scales." },
+            },
+          ],
+      },
+    ],
+}

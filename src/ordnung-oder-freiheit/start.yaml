@@ -1,0 +1,163 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+{
+  "title": { "de": "Das brauchst du hier", "en": "What you need here" },
+  "description":
+    {
+      "de": "Wiederholung zu Napoleon und zum Ende des Alten Reiches, dazu Zeitstrahl und Leitfrage.",
+      "en": "A recap of Napoleon and the end of the Old Empire, plus a timeline and the key question.",
+    },
+  "recap": ["geschichte/napoleon", "geschichte/ende-des-reiches-1806"],
+  "blocks":
+    [
+      {
+        "type": "section",
+        "id": "einstieg",
+        "title": { "de": "Leitfrage und Zeitstrahl", "en": "Key question and timeline" },
+        "blocks":
+          [
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Leitfrage: Wollten die Deutschen nach 1815 lieber Ordnung oder Freiheit, und wer setzte sich durch?",
+                  "en": "Key question: After 1815, did Germans want order or freedom, and who won out?**",
+                },
+            },
+            {
+              "type": "vue-component",
+              "component": "ZeitstrahlAnzeige",
+              "props":
+                {
+                  "massstab": "gross",
+                  "abschnitt": { "von": 1815, "bis": 1848, "name": { "de": "Bund", "en": "Bund" } },
+                  "frueher":
+                    [
+                      { "name": { "de": "Französische Revolution", "en": "French Revolution" }, "jahr": 1789 },
+                      { "name": { "de": "Napoleon", "en": "Napoleon" }, "jahr": 1804 },
+                    ],
+                  "ereignisse":
+                    [
+                      { "name": { "de": "Wiener Kongress", "en": "Congress of Vienna" }, "jahr": 1815 },
+                      { "name": { "de": "Karlsbader Beschlüsse", "en": "Carlsbad Decrees" }, "jahr": 1819 },
+                      { "name": { "de": "Hambacher Fest", "en": "Hambach Festival" }, "jahr": 1832 },
+                    ],
+                  "texte":
+                    {
+                      "ur": { "de": "Ur­ge­schich­te", "en": "Pre­his­tory" },
+                      "antike": { "de": "Antike", "en": "Ancient times" },
+                      "mittelalter": { "de": "Mittel­alter", "en": "Middle Ages" },
+                      "neuzeit": { "de": "Neuzeit", "en": "Modern times" },
+                      "schrift": { "de": "ca. 3000 v. Chr.", "en": "about 3000 BC" },
+                      "christi": { "de": "Christi Geburt", "en": "Birth of Christ" },
+                      "heute": { "de": "heute", "en": "today" },
+                      "vChr": { "de": "v. Chr.", "en": "BC" },
+                      "ereignisse": { "de": "Eingetragen:", "en": "Marked:" },
+                      "davor": { "de": "Davor schon eingetragen:", "en": "Already marked before:" },
+                      "massstab": { "de": "Maßstab: große Zeitleiste", "en": "Scale: big timeline" },
+                      "kaestchen": { "de": "Ein Kästchen ist ein Jahrzehnt.", "en": "One box is one decade." },
+                      "satz":
+                        {
+                          "de": "Zeitstrahl: Ordnung oder Freiheit von 1815 bis 1848, nach der Französischen Revolution und Napoleon.",
+                          "en": "Timeline: order or freedom from 1815 to 1848, after the French Revolution and Napoleon.",
+                        },
+                    },
+                },
+              "nojs":
+                {
+                  "de": "Zeitstrahl der Neuzeit mit dem Abschnitt von 1815 bis 1848: Wiener Kongress 1815, Karlsbader Beschlüsse 1819, Hambacher Fest 1832. Früher: Französische Revolution 1789 und Napoleon 1804.",
+                  "en": "Timeline of modern times with the part from 1815 to 1848: Congress of Vienna 1815, Carlsbad Decrees 1819, Hambach Festival 1832. Earlier: the French Revolution 1789 and Napoleon 1804.",
+                },
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "wiederholung",
+        "title": { "de": "Das solltest du schon können", "en": "What you should already know" },
+        "blocks":
+          [
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Napoleon.** Ich kann beschreiben, wie Napoleon an die Macht kam, sich zum Kaiser krönte und große Teile Europas beherrschte.",
+                  "en": "**Napoleon.** I can describe how Napoleon came to power, crowned himself emperor and ruled large parts of Europe.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Ende des Alten Reiches 1806.** Ich kann erklären, wie unter Napoleon 1806 das Heilige Römische Reich endete und die Landkarte Deutschlands neu geordnet wurde. Die Menschen hatten danach keinen gemeinsamen Staat mehr, nur viele einzelne Länder.",
+                  "en": "**End of the Old Empire in 1806.** I can explain how the Holy Roman Empire ended under Napoleon in 1806 and how the map of Germany was redrawn. After that, people had no shared state any more, only many separate countries.",
+                },
+            },
+            {
+              "type": "single-choice",
+              "id": "k1-start-napoleon",
+              "text": { "de": "Was änderte sich 1806 für die Deutschen?", "en": "What changed for Germans in 1806?" },
+              "options":
+                [
+                  {
+                    "text":
+                      {
+                        "de": "Es gab keinen Kaiser des Reiches mehr, die Länder blieben einzeln bestehen.",
+                        "en": "There was no emperor of the empire any more; the countries remained separate.",
+                      },
+                    "correct": true,
+                    "info":
+                      {
+                        "de": "Franz II. legte die Krone nieder, einen gemeinsamen Staat gab es nicht mehr.",
+                        "en": "Francis II gave up the crown; there was no shared state any more.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Napoleon vereinte alle deutschen Länder zu einem Staat unter seiner Krone.",
+                        "en": "Napoleon united all German lands into one state under his crown.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Er baute den Rheinbund, aber keinen einheitlichen Staat.",
+                        "en": "He built the Confederation of the Rhine, but not a single state.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Österreich wurde zum Kaiserreich aller deutschen Länder erklärt.",
+                        "en": "Austria was declared the empire of all German lands.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Österreich wurde ein eigenes Kaisertum, nicht das aller Deutschen.",
+                        "en": "Austria became an empire of its own, not of all Germans.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Preußen übernahm die Führung eines neuen deutschen Reiches.",
+                        "en": "Prussia took over the lead of a new German empire.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Ein Reich unter Preußen kam erst 1871.",
+                        "en": "An empire under Prussia only came in 1871.",
+                      },
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Franz II. legte die Krone nieder, einen gemeinsamen Staat gab es nicht mehr.",
+                  "en": "Francis II gave up the crown; there was no shared state any more.",
+                },
+            },
+          ],
+      },
+    ],
+}

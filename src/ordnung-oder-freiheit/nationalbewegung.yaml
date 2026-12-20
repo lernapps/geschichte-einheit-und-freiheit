@@ -1,0 +1,260 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+{
+  "title": { "de": "Die Nationalbewegung entsteht", "en": "The national movement begins" },
+  "description":
+    {
+      "de": "Wie im Kampf gegen Napoleon die Idee einer deutschen Nation entstand.",
+      "en": "How the idea of a German nation arose in the fight against Napoleon.",
+    },
+  "competencies": ["nationalbewegung"],
+  "blocks":
+    [
+      {
+        "type": "section",
+        "id": "einstieg",
+        "title": { "de": "Ziel und Einstieg", "en": "Goal and start" },
+        "blocks":
+          [
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Das kannst du danach:** erklären, wie im Kampf gegen Napoleon die Idee einer deutschen Nation entstand. Davor hast du gesehen, dass der Bund keinen gemeinsamen Staat brachte.",
+                  "en": "**After this page you can:** explain how the idea of a German nation arose in the fight against Napoleon. Before, you saw that the confederation brought no shared state.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Eine **Nation** ist eine große Gruppe von Menschen, die sich als zusammengehörig fühlen, oft wegen gemeinsamer Sprache, Geschichte und Kultur. Viele Deutsche fühlten sich so, lebten aber in vielen Ländern.",
+                  "en": "A **nation** is a large group of people who feel they belong together, often because of a shared language, history and culture. Many Germans felt that way but lived in many countries.",
+                },
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "erklaerung",
+        "title": { "de": "Vom Widerstand zur Idee", "en": "From resistance to an idea" },
+        "blocks":
+          [
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Napoleons Herrschaft traf viele Deutsche hart. Im Krieg gegen ihn („Befreiungskriege“, 1813 bis 1815) kämpften Menschen aus vielen Ländern gemeinsam, zum Beispiel in der Völkerschlacht bei Leipzig 1813. Dichter und Lehrer sagten: Wir sind ein Volk.",
+                  "en": 'Napoleon''s rule hit many Germans hard. In the war against him (the "wars of liberation", 1813 to 1815) people from many countries fought together, for example in the Battle of the Nations near Leipzig in 1813. Poets and teachers said: we are one people.',
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Nach dem Krieg wollten viele nicht zurück zu den vielen kleinen Ländern. Studenten gründeten **Burschenschaften** (Vereine, die für Einheit und Freiheit eintraten). Turner um Friedrich Ludwig Jahn übten gemeinsam und träumten von einem geeinten Land. Die Farben **Schwarz, Rot und Gold** kamen von der Uniform eines Freikorps und wurden zum Zeichen der Bewegung.",
+                  "en": "After the war many did not want to go back to many small countries. Students founded **fraternities** (clubs that stood for unity and freedom). Gymnasts around Friedrich Ludwig Jahn trained together and dreamed of a united country. The colours **black, red and gold** came from the uniform of a volunteer corps and became the sign of the movement.",
+                },
+            },
+            {
+              "type": "figure",
+              "image": "images/fahne-schwarz-rot-gold.svg",
+              "alt":
+                {
+                  "de": "Eine Fahne mit drei waagrechten Streifen in Schwarz, Rot und Gold.",
+                  "en": "A flag with three horizontal stripes in black, red and gold.",
+                },
+              "caption":
+                {
+                  "de": "Die Farben der Nationalbewegung: Schwarz, Rot, Gold.",
+                  "en": "The colours of the national movement: black, red, gold.",
+                },
+              "source": { "de": "eigene Zeichnung", "en": "own drawing" },
+              "licence": "CC0-1.0",
+            },
+            {
+              "type": "note",
+              "title": { "de": "Merke", "en": "Remember" },
+              "blocks":
+                [
+                  {
+                    "type": "text",
+                    "text":
+                      {
+                        "de": "Die Idee der Nation entstand **von unten**, bei Bürgern, Studenten und Dichtern. Die Fürsten wollten sie nicht.",
+                        "en": "The idea of the nation arose **from below**, among citizens, students and poets. The princes did not want it.",
+                      },
+                  },
+                ],
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "uebung",
+        "title": { "de": "Übung", "en": "Practice" },
+        "blocks":
+          [
+            {
+              "type": "single-choice",
+              "id": "k1-nb-nation",
+              "text":
+                {
+                  "de": "Was meinten die Nationalen mit „Nation“?",
+                  "en": 'What did the nationalists mean by "nation"?',
+                },
+              "options":
+                [
+                  {
+                    "text":
+                      {
+                        "de": "Menschen, die sich durch Sprache, Geschichte und Kultur verbunden fühlen",
+                        "en": "people who feel connected by language, history and culture",
+                      },
+                    "correct": true,
+                    "info":
+                      {
+                        "de": "Das Gefühl der Zusammengehörigkeit zählte, nicht der Herrscher.",
+                        "en": "The feeling of belonging together counted, not the ruler.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Menschen, die im Gebiet desselben Fürsten leben und ihm dienen",
+                        "en": "people living in the area of the same prince and serving him",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Das beschreibt ein Fürstentum, nicht die Nation.",
+                        "en": "That describes a principality, not a nation.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Menschen, die dieselbe Religion haben und gemeinsam beten",
+                        "en": "people who share a religion and pray together",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "In Deutschland gab es Katholiken und Protestanten in einer Nation.",
+                        "en": "In Germany there were Catholics and Protestants in one nation.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Menschen, die hinter festen Grenzen und Zollstellen wohnen",
+                        "en": "people living behind fixed borders and customs posts",
+                      },
+                    "correct": false,
+                    "info":
+                      { "de": "Grenzen allein machten keine Nation.", "en": "Borders alone did not make a nation." },
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Das Gefühl der Zusammengehörigkeit zählte, nicht der Herrscher.",
+                  "en": "The feeling of belonging together counted, not the ruler.",
+                },
+            },
+            {
+              "type": "ordering",
+              "id": "k1-nb-reihe",
+              "text":
+                { "de": "Bringe die Schritte in die richtige Reihenfolge.", "en": "Put the steps in the right order." },
+              "items":
+                [
+                  {
+                    "de": "Napoleon beherrscht große Teile Deutschlands",
+                    "en": "Napoleon rules large parts of Germany",
+                  },
+                  {
+                    "de": "Menschen aus vielen Ländern kämpfen gemeinsam gegen ihn",
+                    "en": "People from many countries fight him together",
+                  },
+                  {
+                    "de": "Der Wiener Kongress schafft nur einen losen Bund",
+                    "en": "The Congress of Vienna creates only a loose confederation",
+                  },
+                  {
+                    "de": "Studenten gründen Burschenschaften für Einheit",
+                    "en": "Students found fraternities for unity",
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Aus dem gemeinsamen Kampf (1813) wuchs der Wunsch nach einem gemeinsamen Staat; der Bund von 1815 enttäuschte ihn.",
+                  "en": "The shared fight (1813) gave rise to the wish for a shared state; the confederation of 1815 disappointed it.",
+                },
+            },
+            {
+              "type": "multiple-choice",
+              "id": "k1-nb-zeichen",
+              "text":
+                {
+                  "de": "Was gehörte zur frühen Nationalbewegung?",
+                  "en": "What was part of the early national movement?",
+                },
+              "options":
+                [
+                  {
+                    "text": { "de": "Burschenschaften an den Universitäten", "en": "fraternities at the universities" },
+                    "correct": true,
+                    "info":
+                      { "de": "Studenten gründeten sie 1815 in Jena.", "en": "Students founded them in Jena in 1815." },
+                  },
+                  {
+                    "text": { "de": "Die Farben Schwarz, Rot und Gold", "en": "the colours black, red and gold" },
+                    "correct": true,
+                    "info":
+                      { "de": "Sie wurden das Zeichen der Bewegung.", "en": "They became the sign of the movement." },
+                  },
+                  {
+                    "text":
+                      { "de": "Ein gewähltes gesamtdeutsches Parlament", "en": "an elected all-German parliament" },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Ein solches Parlament gab es erst 1848.",
+                        "en": "Such a parliament only existed in 1848.",
+                      },
+                  },
+                  {
+                    "text":
+                      { "de": "Die Förderung durch den Deutschen Bund", "en": "support by the German Confederation" },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Der Bund verbot die Burschenschaften.",
+                        "en": "The confederation banned the fraternities.",
+                      },
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Studenten gründeten sie 1815 in Jena.",
+                  "en": "Students founded them in Jena in 1815. Sie wurden das Zeichen der Bewegung. ‖ They became the sign of the movement.",
+                },
+            },
+            {
+              "type": "true-false",
+              "id": "k1-nb-unten",
+              "text":
+                {
+                  "de": "Der Deutsche Bund förderte die Nationalbewegung nach 1815, weil sie die Macht der Fürsten stärkte.",
+                  "en": "After 1815 the German Confederation supported the national movement because it strengthened the princes' power.",
+                },
+              "answer": false,
+              "explanation":
+                {
+                  "de": "Die Fürsten sahen in ihr eine Gefahr für ihre Länder.",
+                  "en": "The princes saw a danger to their countries in it.",
+                },
+            },
+          ],
+      },
+    ],
+}
