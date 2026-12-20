@@ -84,6 +84,23 @@
                 },
             },
             {
+              "type": "figure",
+              "image": "images/hambacher-fest-1832.jpg",
+              "alt":
+                {
+                  "de": "Koloriertes Bild einer riesigen Menschenmenge in Festkleidung, die mit schwarz-rot-goldenen Fahnen einen Hügel zur Schlossruine hinaufzieht.",
+                  "en": "Coloured picture of a huge crowd in festive dress climbing a hill towards a castle ruin with black-red-gold flags.",
+                },
+              "caption":
+                {
+                  "de": "Der Festzug zum Hambacher Schloss im Mai 1832, zeitgenössische Zeichnung von Erhard Joseph Brenzinger.",
+                  "en": "The procession to Hambach Castle in May 1832, contemporary drawing by Erhard Joseph Brenzinger.",
+                },
+              "source": "https://commons.wikimedia.org/wiki/File:Hambacher_Fest_1832.jpg",
+              "licence": "gemeinfrei",
+              "author": "Erhard Joseph Brenzinger",
+            },
+            {
               "type": "text",
               "text":
                 {

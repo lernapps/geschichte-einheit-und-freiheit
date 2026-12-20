@@ -49,6 +49,23 @@
                 },
             },
             {
+              "type": "figure",
+              "image": "images/paulskirche-nationalversammlung-1848.jpg",
+              "alt":
+                {
+                  "de": "Farbige Darstellung eines runden Saals mit Rednerpult, Abgeordnetenreihen und überfüllten Galerien; über der Orgel hängen schwarz-rot-goldene Fahnen.",
+                  "en": "Coloured depiction of a round hall with a speaker's rostrum, rows of deputies and crowded galleries; black-red-gold flags hang above the organ.",
+                },
+              "caption":
+                {
+                  "de": "Die Nationalversammlung tagt 1848 in der Frankfurter Paulskirche (zeitgenössischer Druck).",
+                  "en": "The National Assembly meeting in St Paul's Church in Frankfurt, 1848 (contemporary print).",
+                },
+              "source": "https://commons.wikimedia.org/wiki/File:Frankfurt_Nationalversammlung_1848.jpg",
+              "licence": "gemeinfrei",
+              "author": { "de": "unbekannt", "en": "unknown" },
+            },
+            {
               "type": "text",
               "text":
                 {

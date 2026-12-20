@@ -56,6 +56,23 @@
                 },
             },
             {
+              "type": "figure",
+              "image": "images/hauptmann-von-koepenick-voigt.jpg",
+              "alt":
+                {
+                  "de": "Schwarz-weiß-Foto eines Mannes in langem Militärmantel mit Mütze und Säbel, der stramm steht.",
+                  "en": "Black-and-white photo of a man in a long military coat with cap and sabre, standing at attention.",
+                },
+              "caption":
+                {
+                  "de": "Wilhelm Voigt in Hauptmannsuniform. Mit diesem Kostüm besetzte er 1906 das Rathaus von Köpenick, und alle gehorchten.",
+                  "en": "Wilhelm Voigt in a captain's uniform. In this costume he took over Köpenick town hall in 1906, and everyone obeyed.",
+                },
+              "source": "https://commons.wikimedia.org/wiki/File:Wilhelm_Voigt22.jpg",
+              "licence": "gemeinfrei",
+              "author": { "de": "unbekannt", "en": "unknown" },
+            },
+            {
               "type": "table",
               "caption": { "de": "Beispiele aus dem Alltag", "en": "Examples from everyday life" },
               "rows":

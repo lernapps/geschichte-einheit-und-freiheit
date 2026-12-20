@@ -40,6 +40,23 @@
         "blocks":
           [
             {
+              "type": "figure",
+              "image": "images/bismarck-1885.jpg",
+              "alt":
+                {
+                  "de": "Schwarz-weißes Porträt eines älteren Mannes mit Schnurrbart in Uniform mit Eisernem Kreuz.",
+                  "en": "Black-and-white portrait of an older moustached man in uniform wearing an Iron Cross.",
+                },
+              "caption":
+                {
+                  "de": "Otto von Bismarck, Reichskanzler des Kaiserreichs, auf einer Fotografie von 1885.",
+                  "en": "Otto von Bismarck, chancellor of the German Empire, in a photograph of 1885.",
+                },
+              "source": "https://commons.wikimedia.org/wiki/File:Otto_von_Bismarck_1885_(cropped).jpg",
+              "licence": "gemeinfrei",
+              "author": { "de": "unbekannt", "en": "unknown" },
+            },
+            {
               "type": "quote",
               "text":
                 {
@@ -317,11 +334,45 @@
         "blocks":
           [
             {
+              "type": "figure",
+              "image": "images/werner-kaiserproklamation-1882.jpg",
+              "alt":
+                {
+                  "de": "Gemälde einer Menge uniformierter Männer im Spiegelsaal, die auf einem Podest den neuen Kaiser mit erhobenen Hüten und Waffen hochleben lassen.",
+                  "en": "Painting of a crowd of uniformed men in the Hall of Mirrors cheering the new emperor on a dais with raised helmets and weapons.",
+                },
+              "caption":
+                {
+                  "de": "Anton von Werner: Die Kaiserproklamation in Versailles, 2. Fassung von 1882.",
+                  "en": "Anton von Werner: the proclamation of the German Empire at Versailles, second version of 1882.",
+                },
+              "source": "https://commons.wikimedia.org/wiki/File:Anton_von_Werner-Kaiserproklamation,_zweite_Fassung_1882-1.jpg",
+              "licence": "gemeinfrei",
+              "author": "Anton von Werner",
+            },
+            {
+              "type": "figure",
+              "image": "images/werner-kaiserproklamation-1885.jpg",
+              "alt":
+                {
+                  "de": "Gemälde der Kaiserproklamation im Spiegelsaal; im Zentrum steht Bismarck in weißer Uniform vor dem Podest mit dem Kaiser.",
+                  "en": "Painting of the imperial proclamation in the Hall of Mirrors; Bismarck in a white uniform stands at the centre in front of the dais with the emperor.",
+                },
+              "caption":
+                {
+                  "de": "Dieselbe Szene in der 3. Fassung von 1885: Bismarck steht nun in weißer Uniform im Mittelpunkt.",
+                  "en": "The same scene in the third version of 1885: Bismarck now stands at the centre in a white uniform.",
+                },
+              "source": "https://commons.wikimedia.org/wiki/File:A_v_Werner_-_Kaiserproklamation_am_18_Januar_1871_(3._Fassung_1885).jpg",
+              "licence": "gemeinfrei",
+              "author": "Anton von Werner",
+            },
+            {
               "type": "text",
               "text":
                 {
-                  "de": "Der Berliner Maler **Anton von Werner** malte die Szene in **drei Fassungen** (je nach Zählung: 1877, 1882 und 1885). In der dritten steht Bismarck in weißer Uniform deutlich im Mittelpunkt. Auf den bekannten Fassungen sieht man vor allem Fürsten und Offiziere, nicht das Volk. Das Bild zeigt also, wie die Reichsgründung gesehen werden sollte.",
-                  "en": "The painter **Anton von Werner** painted the scene in **three versions** (depending on how you count: 1877, 1882 and 1885). In the third, Bismarck stands out in a white uniform. The known versions show mainly princes and officers, not the people. So the picture shows how the founding was meant to be seen.",
+                  "de": "Der Berliner Maler **Anton von Werner** malte die Szene in **drei Fassungen** (1877, 1882 und 1885; die erste gilt als verschollen). Auf den Bildern siehst du die zweite und die dritte: In der dritten steht Bismarck in weißer Uniform deutlich im Mittelpunkt. Auf den bekannten Fassungen sieht man vor allem Fürsten und Offiziere, nicht das Volk. Das Bild zeigt also, wie die Reichsgründung gesehen werden sollte.",
+                  "en": "The painter **Anton von Werner** painted the scene in **three versions** (1877, 1882 and 1885; the first is lost). The pictures show the second and the third: in the third, Bismarck stands out in a white uniform. The known versions show mainly princes and officers, not the people. So the picture shows how the founding was meant to be seen.",
                 },
             },
             {
