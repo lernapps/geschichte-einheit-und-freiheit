@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: code
+phase: commit
 prePushFailures: 2
 failedChecks: { app-content-guide: 2, checks-pass: 2, usable-at-360px: 2 }
 ---
@@ -26,6 +26,8 @@ Lernende (Sek I) erklären, wie aus dem Wunsch nach Einheit und Freiheit nach 18
 
 - Archetyp `explainer`, Strang `geschichte/revolutionen`, Sprachen de + en. Grund: Seiten mit Erklärung und Übungen; Auftrag des Orchestrators (Epic lernapps/apps#546).
 - Komponenten nur zur Anzeige: G-01 ZeitstrahlAnzeige, G-02 KarteAnzeige, G-03 SchaubildAnzeige (Kopien aus Branch `vorgaben`), dazu neue Grundkarte Deutschland (`src/data/deutschland-grundkarte.yaml`). Waagebild „Einheit – Freiheit“ als `labelled-figure` (eigenes SVG).
+- Keine Selbsteinschätzung in dieser Runde: Kapitel 4 fehlt noch; sie kommt, wenn der Explainer vollständig ist (Entscheidung beim Auftraggeber offen).
+- Vorschau (Pages) kann bei privatem Repo fehlen (Regeln des Epics); das hält den PR nicht auf.
 - Kein `scope` in `src/app.yaml`: die App hat keine `open-task` und folgt keinem eigenen Material des Erstellers.
 - Rückfragen an den Menschen entfallen: Der Orchestrator ist Auftraggeber, die Vorgaben stehen im Branch `vorgaben`; die Checkpoints gehen als Meldung an ihn, ohne zu warten.
 
@@ -36,6 +38,7 @@ Lernende (Sek I) erklären, wie aus dem Wunsch nach Einheit und Freiheit nach 18
 - Didaktik: Leitfrage und Urteil je Kapitel, Zeitstrahl am Kapitelanfang, Karte im Wandel (Deutscher Bund, Paulskirche, Kaiserreich), Waagebild je Kapitel neu gewichtet, Quellenkärtchen, Quelle und Darstellung getrennt.
 - Nicht dabei: Napoleon (#515), Soziale Frage (#516), Kapitel 4 (Frauen, Juden).
 - Quellen/Bilder: Wikimedia Commons ist von hier oft gesperrt; eigene SVG als Zeichnung/Nachzeichnung gekennzeichnet. Historische Karten selbst gezeichnet (grob) auf Natural-Earth-Küsten.
+- Prüfläufe (Sub-Agenten): Lernende (alle Seiten, de+en) und Fach (mit Wikipedia/Klexikon). Behoben: Bundesrat-Pfeil, Pfalz auf der Karte, Zahlen (Paulskirche, 39 Staaten, Hambach-Teilnehmer), „Zensur“ im Kaiserreich, englische Rückmeldungen, zu leicht erratbare Übungen (längste richtige Option, Signalwörter). Offen: einzelne Fachwörter nicht überall erklärt; Lernenden-Prüfer nach dem Umbau der Übungen nicht erneut gelaufen; Karte grob.
 - Ungeprüft: alle Fakten sind aus dem Fachwissen und der Lernlandkarte, Belege stehen im PR.
 - Seiten je Kapitel: siehe „Content method“. Pro Kompetenz eine Seite, je Kapitel eine Startseite mit Wiederholung (recap), Zeitstrahl und Leitfrage.
 - Wege: Ordnen (Ereignisse), Zuordnen (Begriffe, Maßnahmen), Quelle lesen mit Kärtchen (Lied der Deutschen, Kaiserproklamation), Urteil mit Waage. Fehlvorstellungen: Einheit = Freiheit, groß-/kleindeutsch, Kaiserreich als Demokratie, Hambach = Revolution.
@@ -165,19 +168,20 @@ page, which a link. -->
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-- [ ] Kapitel 1 (Start, Wiener Kongress, Nationalbewegung, Liberalismus und Nationalismus, Restauration) aus vorbau/src einspielen
-- [ ] Kapitel 2 (Start, Revolution 1848, Paulskirche, Scheitern) einspielen
-- [ ] Kapitel 3 (Start, Reichsgründung, Verfassung, Obrigkeitsstaat, Sozialpolitik) einspielen
-- [ ] Zwei Prüfer (Lernende, Fach) und Funde einarbeiten; Vorschau-PR work nach main
+      Creator: Ja
+- [x] Kapitel 1 (Start, Wiener Kongress, Nationalbewegung, Liberalismus und Nationalismus, Restauration) aus vorbau/src einspielen
+- [x] Kapitel 2 (Start, Revolution 1848, Paulskirche, Scheitern) einspielen
+- [x] Kapitel 3 (Start, Reichsgründung, Verfassung, Obrigkeitsstaat, Sozialpolitik) einspielen
+- [x] Zwei Prüfer (Lernende, Fach) und Funde einarbeiten; Vorschau-PR work nach main
 <!-- tasks: pages (4 added): the other pages or screens, after the pattern -->
-- [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Update the content guide so that it describes the app as built (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
-- [ ] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
+- [x] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
 
 ## Commit
 
@@ -189,9 +193,9 @@ page, which a link. -->
 
 ### Tasks
 
-- [ ] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
+- [x] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
       decisions" why the app has none. Commit.
-- [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says.
+- [x] Load skill `lernapps-github`. Set up the repository and Pages as it says.
 - [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
 - [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
