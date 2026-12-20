@@ -164,7 +164,7 @@ page, which a link. -->
 - [x] Musterseite: Kapitel 1, Seite Hambacher Fest aus vorbau/src einspielen (Karte, Waage, Quelle, Urteil) und im Build prüfen
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
 - [ ] Kapitel 1 (Start, Wiener Kongress, Nationalbewegung, Liberalismus und Nationalismus, Restauration) aus vorbau/src einspielen
