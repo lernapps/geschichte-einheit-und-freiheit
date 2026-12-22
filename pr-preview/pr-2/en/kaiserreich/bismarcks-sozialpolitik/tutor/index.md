@@ -67,7 +67,7 @@ The social insurance schemes:
 - Year | Insurance
 - 1883 | health insurance
 - 1884 | accident insurance
-- 1889 | disability and old-age insurance
+- 1889 | disability and old-age insurance (disability: being permanently unable to work)
 
 How much unity and how much freedom were there in the empire? The scales give an answer.
 

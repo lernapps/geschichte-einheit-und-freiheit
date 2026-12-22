@@ -110,7 +110,7 @@ Liberalism demands **freedom** for the individual and limits on power. Nationali
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ one shared state for all Germans – That is the demand of nationalism.
   - ✓ freedom of the press – Liberals wanted to end censorship.
-  - ✗ higher wages through trade unions – Trade unions and wages belong to the social question, not to the liberalism of this time.
+  - ✗ a prince who decides alone – The opposite is true: Liberals wanted to limit the ruler's power.
   - ✓ a parliament with a say – The parliament was to limit the prince's power.
 - Solution: freedom of the press; a parliament with a say
 - Explanation: Liberals wanted freedom and a say: a free press and a parliament that limits the prince's power.
@@ -124,7 +124,7 @@ Liberalism demands **freedom** for the individual and limits on power. Nationali
   - ✗ freedom without unity: a liberal but not a nationalist – A liberal would want to limit the king's power.
   - ✗ unity and freedom: a nationalist and a liberal – Freedom is missing from his demand, because the king is to rule alone.
   - ✓ unity without freedom: a nationalist but not a liberal – He wants the shared state. But he does not want to limit the king's power.
-  - ✗ neither unity nor freedom: he supports the Restoration – He wants one shared state for all Germans. That is unity.
+  - ✗ neither unity nor freedom: everything is to stay as it is – He wants one shared state for all Germans. That is unity.
 - Solution: unity without freedom: a nationalist but not a liberal
 - Explanation: The shared state is a national demand. Because the king is to rule alone, freedom is missing.
 - Link: [../?via=tutor#k1-ln-einheit](../?via=tutor#k1-ln-einheit)

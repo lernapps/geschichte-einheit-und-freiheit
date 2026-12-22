@@ -103,7 +103,7 @@ Die Idee der Nation entstand **von unten**: bei Bürgern, Studenten und Dichtern
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ein gewähltes gesamtdeutsches Parlament – Ein solches Parlament gab es erst 1848.
   - ✓ Burschenschaften an den Universitäten – Studenten gründeten sie 1815 in Jena.
-  - ✗ Die Förderung durch den Deutschen Bund – Der Deutsche Bund förderte die Bewegung nicht. Er verbot die Burschenschaften.
+  - ✗ Die Förderung durch den Deutschen Bund – Die meisten Fürsten wollten die Bewegung nicht. Deshalb förderte der Deutsche Bund sie nicht.
   - ✓ Die Farben Schwarz, Rot und Gold – Sie wurden das Zeichen der Bewegung.
 - Lösung: Burschenschaften an den Universitäten; Die Farben Schwarz, Rot und Gold
 - Erklärung: Studenten gründeten 1815 in Jena eine Burschenschaft. Schwarz, Rot und Gold wurden das Zeichen der Bewegung.

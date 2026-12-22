@@ -51,13 +51,13 @@ In diesem Kapitel geht es um das Jahr 1848. Damals erhoben sich viele Menschen i
 
 **Leitfrage: Warum scheiterte die Revolution von 1848/49, und was blieb von ihr?**
 
-Wann war diese Revolution, und was geschah davor? Das zeigt der Zeitstrahl.
+Suche auf dem Zeitstrahl, was vor dieser Revolution geschah.
 
 Interaktiv: Zeitstrahl der Neuzeit mit dem Abschnitt 1848 bis 1849: Märzrevolution, Paulskirche, Reichsverfassung. Früher: Napoleon 1804, Hambacher Fest 1832.
 
 ### Das solltest du schon können
 
-**Was ist eine Revolution?** Eine Revolution stürzt eine Ordnung oder verändert sie grundlegend, oft mit Gewalt. Du kannst bei einer Revolution schon Ursachen, Anlass und Folgen unterscheiden.
+**Was ist eine Revolution?** Eine Revolution stürzt eine Ordnung oder verändert sie grundlegend, oft mit Gewalt. Du kannst bei einer Revolution schon Ursachen, Anlass und Folgen unterscheiden. Ursachen wirken schon lange vorher, der Anlass löst den Aufstand aus, Folgen sind das, was danach kommt.
 
 - Aufgabe `k2-start-anlass` (unten)
 

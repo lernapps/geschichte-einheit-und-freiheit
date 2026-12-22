@@ -51,9 +51,9 @@ In diesem Kapitel geht es darum, wie aus vielen deutschen Staaten 1871 ein Kaise
 
 **Leitfrage: Wie wurde das Kaiserreich gegründet, und wie viel Freiheit gab es darin?**
 
-Wann spielt dieses Kapitel? Das zeigt der Zeitstrahl.
+Suche auf dem Zeitstrahl das Jahr der Reichsgründung.
 
-Interaktiv: Zeitstrahl der Neuzeit mit dem Abschnitt 1862 bis 1890: Königgrätz 1866, Reichsgründung 1871, Sozialistengesetz 1878. Früher: Napoleon 1804, Revolution 1848.
+Interaktiv: Zeitstrahl der Neuzeit mit dem Abschnitt 1862 bis 1890: Sieg über Österreich 1866, Reichsgründung 1871, Sozialistengesetz 1878. Früher: Napoleon 1804, Revolution 1848.
 
 ### Das solltest du schon können
 
@@ -70,10 +70,10 @@ Interaktiv: Zeitstrahl der Neuzeit mit dem Abschnitt 1862 bis 1890: Königgrätz
 - Aufgabe: Was kennzeichnet eine konstitutionelle Monarchie?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Der König regiert allein, das Parlament darf nur beraten. – Dann begrenzt nichts die Macht des Königs. Das beschreibt den Absolutismus.
+  - ✗ Der König regiert allein, das Parlament darf nur beraten. – Dann begrenzt nichts die Macht des Königs.
   - ✗ Ein gewählter Präsident führt den Staat mit dem Parlament. – Ohne König ist der Staat keine Monarchie, sondern eine Republik.
   - ✓ Ein König regiert, aber eine Verfassung begrenzt seine Macht. – So war es 1791 in Frankreich.
-  - ✗ Der Adel wählt den König und kontrolliert ihn. – Das wäre eine Wahlmonarchie. Entscheidend ist hier die Verfassung.
+  - ✗ Der Adel wählt den König und kontrolliert ihn. – Entscheidend ist nicht, wer den König wählt, sondern ob eine Verfassung seine Macht begrenzt.
 - Lösung: Ein König regiert, aber eine Verfassung begrenzt seine Macht.
 - Erklärung: In einer konstitutionellen Monarchie gilt eine Verfassung auch für den König. So war es 1791 in Frankreich.
 - Link: [../?via=tutor#k3-start-monarchie](../?via=tutor#k3-start-monarchie)

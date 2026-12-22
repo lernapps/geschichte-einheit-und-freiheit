@@ -53,7 +53,7 @@ Despite the bans, about 20 000 to 30 000 people went to Hambach Castle in May 18
 
 **Why here?** Many people in the Palatinate were discontented. They suffered hardship and heavy charges. The Palatinate had belonged to France for a time before. Now the Bavarian government cut back rights that people had known from these French times.
 
-Where was the castle? The map shows it.
+Find the dot on the map: that is where Hambach Castle stands, in the Palatinate.
 
 Interactive: Map with Hambach Castle in the west of the German Confederation.
 
@@ -67,7 +67,7 @@ Picture: Coloured picture of a huge crowd in festive dress climbing a hill towar
 
 **Example (invented, not a real speech):** A speaker tells the crowd that the people are masters of the country and no prince may order them around any more. The crowd answers with cheers for a free, united Germany.
 
-A well-known song puts similar aims into words. Is it a good source for the festival? The source card helps you check.
+A well-known song puts similar aims into words. Is it a good source for the festival? The source card helps you check. It is a small table with questions about the source and the answers next to them. “Remains” come from the time itself. A “tradition” is meant to tell later people about it.
 
 Source card:
 - Question | Answer
@@ -76,7 +76,7 @@ Source card:
 - When? | 1841, nine years after the Hambach Festival
 - For whom? | For all who wanted a united Germany
 - Why? | It was meant to sing of unity, justice and freedom
-- At the same time as the festival? | No, written nine years later; it shows the movement's aims but is no witness of the festival
+- Remains or tradition? | Remains from 1841: the song shows the movement's aims but does not report on the festival
 
 > Unity and justice and freedom
 > For the German fatherland!
@@ -95,7 +95,7 @@ Source card:
 
 **And today?** The flag of the Federal Republic of Germany is black, red and gold, as the Basic Law says. The third verse of the "Song of the Germans" (see above) is now the national anthem.
 
-How much unity and freedom had been achieved by 1832? The scales show it.
+How much unity and freedom had been achieved by 1832? The scales show it. The left pan E stands for unity, the right pan F for freedom. What has been achieved lies in a pan as a stone, and the heavier pan hangs lower. Two lines below the picture explain E and F. There is nothing to click.
 
 Picture: A pair of scales with two empty pans at the same height: E for unity on the left, F for freedom on the right. Nothing has been achieved yet. Caption: The scales "unity – freedom" around 1832: there are wishes but nothing achieved yet. Labels: E Unity: only the wish for a state, F Freedom: only the wish for basic rights
 

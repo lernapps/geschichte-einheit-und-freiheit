@@ -81,7 +81,7 @@ Three wars:
 
 **The founding.** On 18 January 1871 the princes proclaimed the Prussian king William I **German Emperor** in the Hall of Mirrors at Versailles near Paris. So the empire was founded **from above**: it was created mainly by princes, government and war. The parliaments could only agree.
 
-Which states belonged in 1867, and which joined in 1871? The map shows it.
+Which states belonged in 1867, and which joined in 1871? Switch between the two stages of the map and compare. What was added in 1871 has a thick border and the note “newly added” in the list.
 
 Interactive: Two maps: the North German Confederation of 1867 and the empire of 1871 with southern Germany and Alsace-Lorraine.
 
@@ -111,7 +111,7 @@ Picture: Painting of the imperial proclamation in the Hall of Mirrors; Bismarck 
 
 **Who is at the centre?** In the third version Bismarck stands out in a white uniform. You see mainly princes and officers, not the people. So the pictures show how the founding was meant to be seen.
 
-Who painted the picture, when and why? The source card answers these questions.
+Who painted the picture, when and why? The source card answers these questions. “Remains” come from the time itself. A “tradition” is meant to tell later people about it.
 
 Source card:
 - Question | Answer
@@ -120,7 +120,7 @@ Source card:
 - When? | 1877, 1882, 1885, 1913; the event was in 1871
 - For whom? | For the emperor, Bismarck and the public in the empire
 - Why? | It was meant to celebrate Prussia's victory and the princes' role
-- At the same time as the event? | No, painted years later and deliberately staged
+- Remains or tradition? | Tradition: painted years later to show later people the day, and deliberately staged
 
 - Exercise `k3-rg-bild` (below)
 

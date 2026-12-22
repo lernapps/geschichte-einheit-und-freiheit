@@ -110,7 +110,7 @@ Liberalismus fordert **Freiheit** für den Einzelnen und Grenzen für die Macht.
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Einen gemeinsamen Staat aller Deutschen – Das ist die Forderung des Nationalismus.
   - ✓ Pressefreiheit – Die Liberalen wollten die Zensur abschaffen.
-  - ✗ Höhere Löhne durch Gewerkschaften – Gewerkschaften und Löhne gehören zur Sozialen Frage, nicht zum Liberalismus dieser Zeit.
+  - ✗ Einen Fürsten, der allein entscheidet – Das Gegenteil ist richtig: Liberale wollten die Macht des Herrschers begrenzen.
   - ✓ Ein Parlament mit Mitsprache – Das Parlament sollte die Macht des Fürsten begrenzen.
 - Lösung: Pressefreiheit; Ein Parlament mit Mitsprache
 - Erklärung: Liberale wollten Freiheit und Mitbestimmung: freie Zeitungen und ein Parlament, das die Macht des Fürsten begrenzt.
@@ -124,7 +124,7 @@ Liberalismus fordert **Freiheit** für den Einzelnen und Grenzen für die Macht.
   - ✗ Freiheit ohne Einheit: ein Liberaler, aber kein Nationaler – Ein Liberaler würde die Macht des Königs begrenzen wollen.
   - ✗ Einheit und Freiheit: ein Nationaler und ein Liberaler – In seiner Forderung fehlt die Freiheit, weil der König allein regieren soll.
   - ✓ Einheit ohne Freiheit: ein Nationaler, aber kein Liberaler – Er will den gemeinsamen Staat. Die Macht des Königs will er aber nicht begrenzen.
-  - ✗ Weder Einheit noch Freiheit: er stützt die Restauration – Er will einen gemeinsamen Staat aller Deutschen. Das ist Einheit.
+  - ✗ Weder Einheit noch Freiheit: alles soll bleiben, wie es ist – Er will einen gemeinsamen Staat aller Deutschen. Das ist Einheit.
 - Lösung: Einheit ohne Freiheit: ein Nationaler, aber kein Liberaler
 - Erklärung: Der gemeinsame Staat ist eine nationale Forderung. Weil der König allein regieren soll, fehlt die Freiheit.
 - Link: [../?via=tutor#k1-ln-einheit](../?via=tutor#k1-ln-einheit)

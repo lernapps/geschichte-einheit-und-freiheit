@@ -53,7 +53,7 @@ The empire was a **federal state**: it consisted of 25 member states, which stil
 
 **Who wanted what?** Bismarck wanted Prussia and the emperor to stay strong. The princes wanted a say in the empire. The Liberals wanted a parliament with rights. So the constitution divided power, but not equally.
 
-Who had power over whom? The diagram shows who appoints or elects whom and who makes laws. The explanations follow below.
+Who had power over whom? The diagram shows it: each box is a person, an office, an assembly or a group. Colour and border show the kind, and the key below names it. The arrows say who does what to whom. Under “The arrows as sentences” each arrow is written out again. On narrow screens the boxes are stacked without arrows, so read the sentences. There is nothing to click.
 
 Interactive: Diagram of the imperial constitution of 1871: the emperor appoints and dismisses the chancellor. The voters elect the Reichstag. The Federal Council and the Reichstag pass laws together.
 

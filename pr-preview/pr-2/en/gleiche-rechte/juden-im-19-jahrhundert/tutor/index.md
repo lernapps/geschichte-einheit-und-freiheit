@@ -128,7 +128,7 @@ Since 1869 and 1871 Jews had equal rights **in law**. Nevertheless they were exc
 
 How much unity and how much freedom were there in the empire, and for whom? The scales answer. The two dashed circles beside the base stand for those whose freedom is not in the pan: women without the vote and Jews who were excluded in everyday life.
 
-Picture: A balance: the left pan (E, unity) with three heavy stones hangs low, the right pan (F, freedom) with one small stone stands high. At the base lie two dashed circles: 1 for women, 2 for Jews. Caption: The scales "unity – freedom" with the question "freedom for whom?" Labels: E Unity: one shared empire, F Freedom: limited and not equal for all, 1 Women: no vote until 1918, 2 Jews: equal rights in law, but hatred of Jews
+Picture: A balance: the left pan (E, unity) with three heavy stones hangs low, the right pan (F, freedom) with one small stone stands high. At the base lie two dashed circles: 1 for women, 2 for Jews. Caption: The scales "unity – freedom" for the empire with the question "freedom for whom?" Labels: E Unity: one shared empire, F Freedom: limited and not equal for all, 1 Women: no vote until 1918, 2 Jews: equal rights in law, but hatred of Jews
 
 **And today?** Article 3 of the Basic Law says that men and women have equal rights and that nobody may be disadvantaged because of their faith. So in law the answer to "freedom for whom?" is: for everyone. In everyday life people are still disadvantaged. That is why these rights have to be claimed again and again.
 
@@ -152,7 +152,7 @@ Picture: A balance: the left pan (E, unity) with three heavy stones hangs low, t
 
 - Task: Put the Jews' road to equal rights in order.
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. Prussia makes many Jews citizens, 2. Jews are attacked in many towns, 3. St Paul's Church passes equal rights without lasting success, 4. the North German Confederation abolishes the restrictions, 5. the law applies in the whole empire
+- Solution: 1. Prussia makes many Jews citizens, 2. Jews are attacked in many towns, 3. St Paul's Church passes equal rights without lasting success, 4. The North German Confederation abolishes the restrictions, 5. The law applies in the whole empire
 - Explanation: The years: 1812, 1819, 1849, 1869 and 1871. The road did not lead straight ahead.
 - Link: [../?via=tutor#k4-jd-folge](../?via=tutor#k4-jd-folge)
 

@@ -70,9 +70,9 @@ Gründe für das Scheitern:
 
 **Was blieb?** Die Grundrechte galten auf dem Papier, wurden aber vielerorts nicht beachtet und 1851 aufgehoben. Trotzdem wurden die **Grundrechte** ein Vorbild für spätere Verfassungen. Die Deutschen hatten erlebt, wie ein Parlament arbeitet, und **Schwarz-Rot-Gold** blieb als Zeichen. Viele Demokraten flohen aus Angst vor Verfolgung, zum Beispiel nach Amerika.
 
-Was hatte die Revolution 1849 bei Einheit und Freiheit erreicht? Das zeigt die Waage.
+Was hatte die Revolution 1849 bei Einheit und Freiheit erreicht? Lies es an der Waage ab. Gestrichelte Umrisse sind Pläne, aus denen nichts wurde.
 
-Bild: Eine Waage mit zwei Schalen auf gleicher Höhe. In beiden liegen nur gestrichelte Umrisse: links Einheit, rechts Freiheit. Bildunterschrift: Die Waage „Einheit – Freiheit“: Das Reich kam nicht zustande, und die Grundrechte wurden 1851 aufgehoben. Beschriftungen: E Einheit: Reichsverfassung, aber kein Reich, F Freiheit: Grundrechte auf dem Papier, 1851 aufgehoben
+Bild: Eine Waage mit zwei Schalen auf gleicher Höhe. In beiden liegen nur gestrichelte Umrisse: links Einheit, rechts Freiheit. Bildunterschrift: Die Waage „Einheit – Freiheit“ 1849: Das Reich kam nicht zustande, und die Grundrechte wurden 1851 aufgehoben. Beschriftungen: E Einheit: Reichsverfassung, aber kein Reich, F Freiheit: Grundrechte auf dem Papier, 1851 aufgehoben
 
 **Merke: Merke**
 

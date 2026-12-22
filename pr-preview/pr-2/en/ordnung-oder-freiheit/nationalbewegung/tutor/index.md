@@ -103,7 +103,7 @@ The idea of the nation arose **from below**: among citizens, students and poets.
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ an elected all-German parliament – Such a parliament only existed in 1848.
   - ✓ student associations at the universities – Students founded them in Jena in 1815.
-  - ✗ support by the German Confederation – The German Confederation did not support the movement. It banned the student associations.
+  - ✗ support by the German Confederation – Most princes did not want the movement, so the German Confederation did not support it.
   - ✓ the colours black, red and gold – They became the sign of the movement.
 - Solution: student associations at the universities; the colours black, red and gold
 - Explanation: Students founded a student association in Jena in 1815. Black, red and gold became the sign of the movement.

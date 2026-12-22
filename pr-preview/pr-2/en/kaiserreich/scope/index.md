@@ -2,7 +2,7 @@
 
 ## What you need here
 
-Recap: constitutional monarchy (France 1791), answers to the social question, socialism and communism. Key question of the chapter: how was the empire founded, and how much freedom was there in it? Timeline: Königgrätz 1866, founding of the empire 1871, Anti-Socialist Law 1878.
+Recap: constitutional monarchy (France 1791), answers to the social question, socialism and communism. Key question of the chapter: how was the empire founded, and how much freedom was there in it? Timeline: victory over Austria 1866, founding of the empire 1871, Anti-Socialist Law 1878.
 
 ## The founding of the empire in 1871
 

@@ -51,7 +51,7 @@ In diesem Kapitel geht es um die Jahre nach Napoleon. Die Fürsten wollten **Ord
 
 **Leitfrage: Wollten die Deutschen nach 1815 lieber Ordnung oder Freiheit, und wer setzte sich durch?**
 
-Wann geschah was? Der Zeitstrahl zeigt es dir.
+Wann geschah was? Das zeigt der Zeitstrahl. Oben siehst du die ganze Geschichte in vier großen Abschnitten. Der Balken darunter markiert die Zeit dieses Kapitels. Der „Ausschnitt“ vergrößert sie: Jede Zahl darin steht für ein Ereignis aus der Liste darunter. Anklicken musst du nichts.
 
 Interaktiv: Zeitstrahl der Neuzeit mit dem Abschnitt von 1815 bis 1848: Wiener Kongress 1815, Karlsbader Beschlüsse 1819, Hambacher Fest 1832. Früher: Französische Revolution 1789 und Napoleon 1804.
 
@@ -71,7 +71,7 @@ Interaktiv: Zeitstrahl der Neuzeit mit dem Abschnitt von 1815 bis 1848: Wiener K
   - ✗ Napoleon wurde selbst Kaiser des Reiches und regierte alle deutschen Länder. – Napoleon war Kaiser der Franzosen. Kaiser des Heiligen Römischen Reiches wurde er nicht.
   - ✗ Das Reich blieb bestehen, aber sein Kaiser regierte nun nur noch Österreich. – Franz blieb Kaiser von Österreich. Das Heilige Römische Reich aber endete.
   - ✓ Das Reich und sein Kaiser verschwanden, die Länder blieben einzeln. – Franz II. legte die Krone des Reiches nieder. Seitdem gab es keinen gemeinsamen Staat mehr.
-  - ✗ Die deutschen Länder wurden im Rheinbund zu einem einzigen Staat vereint. – Der Rheinbund war ein Bündnis mehrerer Länder, kein einzelner Staat.
+  - ✗ Die deutschen Länder wurden zu einem einzigen neuen Staat vereint. – Es blieben viele einzelne Länder. Einen gemeinsamen Staat gab es nicht.
 - Lösung: Das Reich und sein Kaiser verschwanden, die Länder blieben einzeln.
 - Erklärung: 1806 endete das Heilige Römische Reich, weil Franz II. die Krone niederlegte. Übrig blieben viele einzelne Länder.
 - Link: [../?via=tutor#k1-start-napoleon](../?via=tutor#k1-start-napoleon)

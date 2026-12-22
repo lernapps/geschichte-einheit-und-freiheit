@@ -81,7 +81,7 @@ Drei Kriege:
 
 **Die Gründung.** Am 18. Januar 1871 riefen die Fürsten im Spiegelsaal des Schlosses von Versailles bei Paris den preußischen König Wilhelm I. zum **Deutschen Kaiser** aus. Das Reich entstand also **von oben**: Es schufen vor allem Fürsten, Regierung und Krieg. Die Parlamente durften nur noch zustimmen.
 
-Welche Länder gehörten 1867 dazu, und welche kamen 1871 hinzu? Das zeigt die Karte.
+Welche Länder gehörten 1867 dazu, und welche kamen 1871 hinzu? Wechsle zwischen den beiden Ständen der Karte und vergleiche. Was 1871 hinzukam, hat einen dicken Rand und in der Liste den Zusatz „neu dabei“.
 
 Interaktiv: Zwei Karten: der Norddeutsche Bund 1867 und das Kaiserreich 1871 mit Süddeutschland und Elsass-Lothringen.
 
@@ -111,7 +111,7 @@ Bild: Gemälde der Kaiserproklamation im Spiegelsaal; im Zentrum steht Bismarck 
 
 **Wer steht im Mittelpunkt?** In der dritten Fassung fällt Bismarck in weißer Uniform besonders auf. Zu sehen sind vor allem Fürsten und Offiziere, nicht das Volk. Die Bilder zeigen also, wie man die Reichsgründung sehen sollte.
 
-Wer hat das Bild wann und wozu gemalt? Das Quellenkärtchen beantwortet diese Fragen.
+Wer hat das Bild wann und wozu gemalt? Das Quellenkärtchen beantwortet diese Fragen. Ein „Überrest“ ist in der Zeit selbst entstanden. Eine „Tradition“ will Späteren davon berichten.
 
 Quellenkärtchen:
 - Frage | Antwort
@@ -120,7 +120,7 @@ Quellenkärtchen:
 - Wann? | 1877, 1882, 1885, 1913; das Ereignis war 1871
 - Für wen? | Für Kaiser und Bismarck und das Publikum im Reich
 - Warum? | Es sollte Preußens Sieg und die Rolle der Fürsten feiern
-- Gleichzeitig zum Ereignis? | Nein, Jahre später gemalt und bewusst inszeniert
+- Überrest oder Tradition? | Tradition: Jahre später gemalt, um Späteren den Tag zu zeigen, und bewusst inszeniert
 
 - Aufgabe `k3-rg-bild` (unten)
 

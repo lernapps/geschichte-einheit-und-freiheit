@@ -53,7 +53,7 @@ Das Reich war ein **Bundesstaat**: Es bestand aus 25 Einzelstaaten, die weiter e
 
 **Wer wollte was?** Bismarck wollte, dass Preußen und der Kaiser stark bleiben. Die Fürsten wollten im Reich mitreden. Die Liberalen wollten ein Parlament mit Rechten. Deshalb teilte die Verfassung die Macht auf, aber nicht gleichmäßig.
 
-Wer bestimmte über wen? Das Schaubild zeigt, wer wen ernennt oder wählt und wer Gesetze macht. Darunter stehen die Erklärungen.
+Wer bestimmte über wen? Das Schaubild zeigt es: Jeder Kasten ist eine Person, ein Amt, eine Versammlung oder eine Gruppe. Farbe und Rand zeigen die Art, die Legende darunter nennt sie. Die Pfeile sagen, wer mit wem was tut. Unter „Die Pfeile als Sätze“ steht jeder Pfeil noch einmal ausgeschrieben. Auf schmalen Bildschirmen stehen die Kästen ohne Pfeile untereinander, dann liest du die Sätze. Anklicken musst du nichts.
 
 Interaktiv: Schaubild der Reichsverfassung 1871: Der Kaiser ernennt und entlässt den Reichskanzler. Die Wähler wählen den Reichstag. Der Bundesrat und der Reichstag beschließen gemeinsam die Gesetze.
 

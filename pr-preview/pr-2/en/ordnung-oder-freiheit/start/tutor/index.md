@@ -51,7 +51,7 @@ This chapter is about the years after Napoleon. The princes wanted **order**: ev
 
 **Key question: After 1815, did Germans want order or freedom, and who won out?**
 
-When did what happen? The timeline shows you.
+When did what happen? The timeline shows you. At the top you see the whole of history in four large periods. The bar below marks the time of this chapter. The “close-up” enlarges it: each number in it stands for an event in the list below. There is nothing to click.
 
 Interactive: Timeline of modern times with the part from 1815 to 1848: Congress of Vienna 1815, Carlsbad Decrees 1819, Hambach Festival 1832. Earlier: the French Revolution 1789 and Napoleon 1804.
 
@@ -71,7 +71,7 @@ Interactive: Timeline of modern times with the part from 1815 to 1848: Congress 
   - ✗ Napoleon became emperor of the empire himself and ruled all German lands. – Napoleon was Emperor of the French. He did not become emperor of the Holy Roman Empire.
   - ✗ The empire went on, but its emperor now ruled only Austria. – Francis remained Emperor of Austria. The Holy Roman Empire, however, ended.
   - ✓ The empire and emperor were gone; the countries stayed separate. – Francis II gave up the crown of the empire. From then on there was no shared state.
-  - ✗ The German lands were united into one single state in the Confederation of the Rhine. – The Confederation of the Rhine was an alliance of several countries, not one state.
+  - ✗ The German lands were united into one single new state. – Many separate countries remained. There was no shared state.
 - Solution: The empire and emperor were gone; the countries stayed separate.
 - Explanation: In 1806 the Holy Roman Empire ended because Francis II gave up the crown. Many separate countries remained.
 - Link: [../?via=tutor#k1-start-napoleon](../?via=tutor#k1-start-napoleon)

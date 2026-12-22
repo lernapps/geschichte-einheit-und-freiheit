@@ -50,7 +50,7 @@ Die Seite erklärt, warum die Revolution von 1848/49 scheiterte und was von ihr 
 
 ### Das brauchst du hier
 
-Wiederholung: konstitutionelle Monarchie (Frankreich 1791), Antworten auf die Soziale Frage, Sozialismus und Kommunismus. Leitfrage des Kapitels: Wie wurde das Kaiserreich gegründet, und wie viel Freiheit gab es darin? Zeitstrahl: Königgrätz 1866, Reichsgründung 1871, Sozialistengesetz 1878.
+Wiederholung: konstitutionelle Monarchie (Frankreich 1791), Antworten auf die Soziale Frage, Sozialismus und Kommunismus. Leitfrage des Kapitels: Wie wurde das Kaiserreich gegründet, und wie viel Freiheit gab es darin? Zeitstrahl: Sieg über Österreich 1866, Reichsgründung 1871, Sozialistengesetz 1878.
 
 ### Die Reichsgründung 1871
 
@@ -72,7 +72,7 @@ Bismarcks Sozialpolitik: Lage der Arbeiter; Ziele der Sozialdemokraten; Bismarck
 
 ### Das brauchst du hier
 
-Wiederholung: Erklärung der Menschen- und Bürgerrechte 1789 (versprach Freiheit und Gleichheit, politische Rechte vor allem für Männer); Juden im Mittelalter (lebten oft in eigenen Vierteln, wurden ausgegrenzt und verfolgt). Leitfrage des Kapitels: Freiheit für wen? Zeitstrahl: Frauen-Zeitung 1849, gleiche Rechte für Menschen jeder Religion 1869, Antisemitismus-Streit 1879, Frauenwahlrecht 1918. Hinweis: Das Kapitel handelt auch von Judenhass.
+Wiederholung: Erklärung der Menschen- und Bürgerrechte 1789 (versprach Freiheit und Gleichheit, politische Rechte vor allem für Männer); Juden im Mittelalter (lebten oft in eigenen Vierteln, wurden ausgegrenzt und verfolgt). Leitfrage des Kapitels: Freiheit für wen? Zeitstrahl: Frauen-Zeitung 1849, gleiche Rechte für Menschen jeder Religion 1869, Streit um Judenhass 1879, Frauenwahlrecht 1918. Hinweis: Das Kapitel handelt auch von Judenhass.
 
 ### Die Frauenbewegung im Kaiserreich
 

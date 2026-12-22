@@ -51,13 +51,13 @@ This chapter is about the year 1848. Back then many people in Germany rose up be
 
 **Key question: Why did the revolution of 1848/49 fail, and what remained of it?**
 
-When was this revolution, and what happened before it? The timeline shows you.
+Find on the timeline what happened before this revolution.
 
 Interactive: Timeline of modern times with the part 1848 to 1849: March revolution, St Paul's Church, imperial constitution. Earlier: Napoleon 1804, Hambach Festival 1832.
 
 ### What you should already know
 
-**What is a revolution?** A revolution overthrows an order or changes it fundamentally, often with violence. You can already tell apart the causes, the trigger and the consequences of a revolution.
+**What is a revolution?** A revolution overthrows an order or changes it fundamentally, often with violence. You can already tell apart the causes, the trigger and the consequences of a revolution. Causes are at work long before, the trigger sets off the uprising, consequences are what comes afterwards.
 
 - Exercise `k2-start-anlass` (below)
 

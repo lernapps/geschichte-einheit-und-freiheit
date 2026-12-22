@@ -55,15 +55,15 @@ In diesem Kapitel geht es um zwei Gruppen, die um gleiche Rechte kämpften: Frau
 
 Wann kämpften Frauen und Juden um ihre Rechte? Der Zeitstrahl zeigt vier Schritte.
 
-Interaktiv: Zeitstrahl der Neuzeit mit dem Abschnitt 1849 bis 1918: Frauen-Zeitung 1849, gleiche Rechte für Menschen jeder Religion 1869, Antisemitismus-Streit 1879, Frauen bekommen das Wahlrecht 1918. Davor: Menschenrechte 1789, Revolution 1848.
+Interaktiv: Zeitstrahl der Neuzeit mit dem Abschnitt 1849 bis 1918: Frauen-Zeitung 1849, gleiche Rechte für Menschen jeder Religion 1869, Streit um Judenhass 1879, Frauen bekommen das Wahlrecht 1918. Davor: Menschenrechte 1789, Revolution 1848.
 
 - Aufgabe `k4-start-folge` (unten)
 
 ### Das solltest du schon können
 
-**Menschenrechte 1789.** Ich kann erklären, was die Erklärung der Menschen- und Bürgerrechte von 1789 versprach und für wen sie damals galt.
+**Menschenrechte 1789.** Ich kann erklären, was die Erklärung der Menschen- und Bürgerrechte von 1789 versprach und für wen sie damals galt. Die Erklärung versprach Freiheit und Gleichheit. Wählen durften aber nur Männer.
 
-**Juden im Mittelalter.** Ich kann beschreiben, wie Juden in mittelalterlichen Städten lebten und wie sie ausgegrenzt und verfolgt wurden.
+**Juden im Mittelalter.** Ich kann beschreiben, wie Juden in mittelalterlichen Städten lebten und wie sie ausgegrenzt und verfolgt wurden. Für Juden galten eigene Regeln und viele Verbote. In Notzeiten wurden sie oft verfolgt.
 
 - Aufgabe `k4-start-rueckblick` (unten)
 

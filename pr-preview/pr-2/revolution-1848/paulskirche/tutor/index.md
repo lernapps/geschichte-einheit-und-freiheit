@@ -63,7 +63,7 @@ Bild: Farbiger Druck: ein runder Saal mit Rednerpult, Reihen von Abgeordneten un
 
 **Verfassung:** Im März 1849 folgte die **Reichsverfassung**. Sie sah einen Kaiser an der Spitze vor, dazu ein Parlament (den Reichstag) mit zwei Kammern (zwei Teilen). Männer ab 25 Jahren sollten wählen dürfen.
 
-**Streit um die Grenzen:** Zu Österreich gehörten auch viele Gebiete, in denen kaum Deutsche lebten, zum Beispiel Ungarn. Wer sollte also zum Reich gehören? Die Abgeordneten stritten über eine „großdeutsche“ und eine „kleindeutsche“ Lösung. Die Karte zeigt, welche Gebiete jeweils dazugehört hätten.
+**Streit um die Grenzen:** Zu Österreich gehörten auch viele Gebiete, in denen kaum Deutsche lebten, zum Beispiel Ungarn. Wer sollte also zum Reich gehören? Die Abgeordneten stritten über eine „großdeutsche“ und eine „kleindeutsche“ Lösung. Die Karte zeigt, welche Gebiete jeweils dazugehört hätten. Tippe über der Karte auf „Großdeutsch“ oder „Kleindeutsch“ und vergleiche.
 
 Interaktiv: Zwei Karten: kleindeutsch ohne Österreich, großdeutsch mit den Gebieten Österreichs im Deutschen Bund.
 

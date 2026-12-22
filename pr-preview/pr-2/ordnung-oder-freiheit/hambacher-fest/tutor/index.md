@@ -53,7 +53,7 @@ Trotz der Verbote zogen im Mai 1832 etwa 20 000 bis 30 000 Menschen zum Schloss 
 
 **Warum gerade hier?** In der Pfalz waren viele unzufrieden. Sie litten unter Not und hohen Abgaben. Die Pfalz hatte vorher eine Zeit lang zu Frankreich gehört. Nun beschnitt die bayerische Regierung Rechte, die die Menschen aus dieser französischen Zeit kannten.
 
-Wo lag das Schloss? Die Karte zeigt es.
+Such auf der Karte den Punkt: Dort steht das Hambacher Schloss, in der Pfalz.
 
 Interaktiv: Karte mit dem Hambacher Schloss im Westen des Deutschen Bundes.
 
@@ -67,7 +67,7 @@ Bild: Koloriertes Bild einer riesigen Menschenmenge in Festkleidung, die mit sch
 
 **Beispiel (erfunden, keine echte Rede):** Ein Redner ruft der Menge zu, das Volk sei der Herr im Land und kein Fürst dürfe es mehr bevormunden. Die Menge antwortet mit Hochrufen auf ein freies, einiges Deutschland.
 
-Ein bekanntes Lied fasst ähnliche Ziele in Worte. Taugt es als Quelle für das Fest? Das Quellenkärtchen hilft dir beim Prüfen.
+Ein bekanntes Lied fasst ähnliche Ziele in Worte. Taugt es als Quelle für das Fest? Das Quellenkärtchen hilft dir beim Prüfen: eine kleine Tabelle mit Fragen an die Quelle und den Antworten daneben. Ein „Überrest“ ist in der Zeit selbst entstanden. Eine „Tradition“ will Späteren davon berichten.
 
 Quellenkärtchen:
 - Frage | Antwort
@@ -76,7 +76,7 @@ Quellenkärtchen:
 - Wann? | 1841, neun Jahre nach dem Hambacher Fest
 - Für wen? | Für alle, die ein einiges Deutschland wollten
 - Warum? | Es sollte Einheit, Recht und Freiheit besingen
-- Gleichzeitig zum Fest? | Nein, neun Jahre später entstanden; es zeigt die Ziele der Bewegung, ist aber kein Zeugnis des Festes
+- Überrest oder Tradition? | Überrest von 1841: Das Lied zeigt Ziele der Bewegung, berichtet aber nicht vom Fest
 
 > Einigkeit und Recht und Freiheit
 > Für das deutsche Vaterland!
@@ -95,7 +95,7 @@ Quellenkärtchen:
 
 **Und heute?** Schwarz-Rot-Gold ist die Fahne der Bundesrepublik Deutschland, so steht es im Grundgesetz. Die dritte Strophe des „Liedes der Deutschen“ (siehe oben) ist heute die Nationalhymne.
 
-Wie viel war 1832 von Einheit und Freiheit erreicht? Das zeigt die Waage.
+Wie viel war 1832 von Einheit und Freiheit erreicht? Das zeigt die Waage. Links hängt die Schale E für Einheit, rechts die Schale F für Freiheit. Was erreicht ist, liegt als Stein in der Schale, und die schwerere Schale hängt tiefer. Unter dem Bild erklären zwei Zeilen E und F. Anklicken musst du nichts.
 
 Bild: Eine Waage mit zwei leeren Schalen auf gleicher Höhe: links steht E für Einheit, rechts F für Freiheit. Noch ist nichts erreicht. Bildunterschrift: Die Waage „Einheit – Freiheit“ um 1832: Es gibt Wünsche, aber noch nichts Erreichtes. Beschriftungen: E Einheit: nur der Wunsch nach einem Staat, F Freiheit: nur der Wunsch nach Grundrechten
 

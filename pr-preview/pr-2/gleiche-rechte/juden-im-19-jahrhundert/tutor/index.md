@@ -128,7 +128,7 @@ Seit 1869 und 1871 hatten Juden **im Gesetz** gleiche Rechte. Trotzdem wurden si
 
 Wie viel Einheit und wie viel Freiheit gab es im Kaiserreich, und für wen? Die Waage antwortet. Die zwei gestrichelten Kreise neben ihrem Fuß stehen für die, deren Freiheit nicht in der Schale liegt: Frauen ohne Wahlrecht und Juden, die im Alltag ausgegrenzt wurden.
 
-Bild: Eine Waage: Die linke Schale (E, Einheit) mit drei schweren Steinen hängt tief, die rechte Schale (F, Freiheit) mit einem kleinen Stein steht hoch. Am Fuß liegen zwei gestrichelte Kreise: 1 für die Frauen, 2 für die Juden. Bildunterschrift: Die Waage „Einheit – Freiheit“ mit der Frage „Freiheit für wen?“ Beschriftungen: E Einheit: ein gemeinsames Reich, F Freiheit: begrenzt und nicht für alle gleich, 1 Frauen: kein Wahlrecht bis 1918, 2 Juden: gleiche Rechte im Gesetz, aber Judenhass
+Bild: Eine Waage: Die linke Schale (E, Einheit) mit drei schweren Steinen hängt tief, die rechte Schale (F, Freiheit) mit einem kleinen Stein steht hoch. Am Fuß liegen zwei gestrichelte Kreise: 1 für die Frauen, 2 für die Juden. Bildunterschrift: Die Waage „Einheit – Freiheit“ für das Kaiserreich mit der Frage „Freiheit für wen?“ Beschriftungen: E Einheit: ein gemeinsames Reich, F Freiheit: begrenzt und nicht für alle gleich, 1 Frauen: kein Wahlrecht bis 1918, 2 Juden: gleiche Rechte im Gesetz, aber Judenhass
 
 **Und heute?** Artikel 3 des Grundgesetzes sagt: Männer und Frauen sind gleichberechtigt, und niemand darf wegen seines Glaubens benachteiligt werden. Im Gesetz heißt die Antwort auf „Freiheit für wen?“ also: für alle. Im Alltag werden Menschen trotzdem benachteiligt. Darum muss man diese Rechte immer wieder einfordern.
 

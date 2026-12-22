@@ -63,7 +63,7 @@ Picture: Coloured print: a round hall with a speaker's rostrum, rows of delegate
 
 **Constitution:** in March 1849 came the **imperial constitution**. It provided for an emperor at the head and a parliament (the Reichstag) with two chambers (two parts). Men from the age of 25 were to have the vote.
 
-**Dispute over borders:** Austria also included many areas where hardly any Germans lived, for example Hungary. So who was to belong to the empire? The delegates argued about a "greater German" and a "Lesser German" (kleindeutsch) solution. The map shows which areas each would have included.
+**Dispute over borders:** Austria also included many areas where hardly any Germans lived, for example Hungary. So who was to belong to the empire? The delegates argued about a "greater German" and a "Lesser German" (kleindeutsch) solution. The map shows which areas each would have included. Tap "Greater German" or "Lesser German" above the map and compare.
 
 Interactive: Two maps: Lesser German without Austria, greater German with the Austrian lands in the German Confederation.
 

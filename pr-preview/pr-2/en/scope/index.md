@@ -50,7 +50,7 @@ The page explains why the revolution of 1848/49 failed and what remained of it. 
 
 ### What you need here
 
-Recap: constitutional monarchy (France 1791), answers to the social question, socialism and communism. Key question of the chapter: how was the empire founded, and how much freedom was there in it? Timeline: Königgrätz 1866, founding of the empire 1871, Anti-Socialist Law 1878.
+Recap: constitutional monarchy (France 1791), answers to the social question, socialism and communism. Key question of the chapter: how was the empire founded, and how much freedom was there in it? Timeline: victory over Austria 1866, founding of the empire 1871, Anti-Socialist Law 1878.
 
 ### The founding of the empire in 1871
 
@@ -72,7 +72,7 @@ Bismarck's social policy: the workers' situation; the aims of the Social Democra
 
 ### What you need here
 
-Recap: Declaration of the Rights of Man and of the Citizen 1789 (promised freedom and equality, political rights mainly for men); Jews in the Middle Ages (often lived in their own quarters, were excluded and persecuted). Key question of the chapter: freedom for whom? Timeline: women's paper 1849, equal rights for people of every religion 1869, antisemitism dispute 1879, votes for women 1918. Note: the chapter also deals with hatred of Jews.
+Recap: Declaration of the Rights of Man and of the Citizen 1789 (promised freedom and equality, political rights mainly for men); Jews in the Middle Ages (often lived in their own quarters, were excluded and persecuted). Key question of the chapter: freedom for whom? Timeline: women's paper 1849, equal rights for people of every religion 1869, dispute over hatred of Jews 1879, votes for women 1918. Note: the chapter also deals with hatred of Jews.
 
 ### The women's movement in the empire
 

@@ -55,15 +55,15 @@ This chapter is about two groups who struggled for equal rights: women and Jews.
 
 When did women and Jews struggle for their rights? The timeline shows four steps.
 
-Interactive: Timeline of modern times with the part 1849 to 1918: women's paper 1849, equal rights for people of every religion 1869, antisemitism dispute 1879, women get the vote 1918. Before that: human rights 1789, revolution of 1848.
+Interactive: Timeline of modern times with the part 1849 to 1918: women's paper 1849, equal rights for people of every religion 1869, dispute over hatred of Jews 1879, women get the vote 1918. Before that: human rights 1789, revolution of 1848.
 
 - Exercise `k4-start-folge` (below)
 
 ### What you should already know
 
-**Human rights of 1789.** I can explain what the Declaration of the Rights of Man and of the Citizen of 1789 promised and for whom it applied at the time.
+**Human rights of 1789.** I can explain what the Declaration of the Rights of Man and of the Citizen of 1789 promised and for whom it applied at the time. The declaration promised freedom and equality. But only men were allowed to vote.
 
-**Jews in the Middle Ages.** I can describe how Jews lived in medieval towns and how they were excluded and persecuted.
+**Jews in the Middle Ages.** I can describe how Jews lived in medieval towns and how they were excluded and persecuted. Special rules and many bans applied to Jews. In times of hardship they were often persecuted.
 
 - Exercise `k4-start-rueckblick` (below)
 

@@ -67,7 +67,7 @@ Die Sozialversicherungen:
 - Jahr | Versicherung
 - 1883 | Krankenversicherung
 - 1884 | Unfallversicherung
-- 1889 | Invaliditäts- und Altersversicherung
+- 1889 | Invaliditäts- und Altersversicherung (Invalidität: man kann dauerhaft nicht mehr arbeiten)
 
 Wie viel Einheit und wie viel Freiheit gab es im Kaiserreich? Darauf antwortet die Waage.
 

@@ -57,7 +57,7 @@ Napoleon was beaten. He had moved borders and removed rulers. So princes and min
 
 **The German Confederation.** The princes of the German countries wanted to stay independent. So only a loose union of up to 39 states was formed: the **German Confederation**. It had no emperor, no shared government and no shared parliament. Only envoys, that is, representatives of the princes, met in Frankfurt. Their meeting was called the Federal Assembly.
 
-Which areas belonged to the confederation, and how large were they? The map shows this in simplified form. Austria and Prussia were the largest states. Prussia lay in two separate parts: in the west (Rhineland) and in the east. The key under the map explains names and colours.
+Which areas belonged to the confederation, and how large were they? The map shows this in simplified form: each area has a colour and a pattern, dots stand for towns. The list below tells you which area looks how. On narrow screens the map shows only letters and the list gives the names. There is nothing to click here. Austria and Prussia were the largest states. Prussia lay in two separate parts: in the west (Rhineland) and in the east.
 
 Interactive: Simplified map of the German Confederation of 1815 with Austria, Prussia and Bavaria.
 

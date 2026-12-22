@@ -70,9 +70,9 @@ Reasons for the failure:
 
 **What remained?** The basic rights applied on paper, but in many places they were ignored, and in 1851 they were abolished. Still, the **basic rights** became a model for later constitutions. Germans had seen how a parliament works, and **black-red-gold** remained as a symbol. Many democrats fled for fear of persecution, for example to America.
 
-What had the revolution achieved for unity and freedom by 1849? The scales show it.
+What had the revolution achieved for unity and freedom by 1849? Read it from the scales. Dashed outlines are plans that came to nothing.
 
-Picture: A balance with two pans at the same height. Both hold only dashed outlines: unity on the left, freedom on the right. Caption: The scales "unity – freedom": the empire never came into being, and the basic rights were abolished in 1851. Labels: E Unity: an imperial constitution but no empire, F Freedom: basic rights on paper, abolished in 1851
+Picture: A balance with two pans at the same height. Both hold only dashed outlines: unity on the left, freedom on the right. Caption: The scales "unity – freedom" in 1849: the empire never came into being, and the basic rights were abolished in 1851. Labels: E Unity: an imperial constitution but no empire, F Freedom: basic rights on paper, abolished in 1851
 
 **Remember: Remember**
 

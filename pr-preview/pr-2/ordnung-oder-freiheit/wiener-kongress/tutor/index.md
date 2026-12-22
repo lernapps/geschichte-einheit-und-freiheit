@@ -57,7 +57,7 @@ Napoleon war besiegt. Er hatte Grenzen verschoben und Herrscher abgesetzt. Desha
 
 **Der Deutsche Bund.** Die Fürsten der deutschen Länder wollten selbstständig bleiben. Deshalb entstand nur ein lockerer Zusammenschluss von bis zu 39 Staaten: der **Deutsche Bund**. Er hatte keinen Kaiser, keine gemeinsame Regierung und kein gemeinsames Parlament. In Frankfurt trafen sich nur Gesandte, also Vertreter der Fürsten. Ihre Versammlung hieß Bundesversammlung.
 
-Welche Gebiete gehörten zum Bund, und wie groß waren sie? Die Karte zeigt es vereinfacht. Österreich und Preußen waren die größten Staaten. Preußen lag in zwei getrennten Teilen: im Westen (Rheinland) und im Osten. Namen und Farben erklärt die Legende unter der Karte.
+Welche Gebiete gehörten zum Bund, und wie groß waren sie? Die Karte zeigt es vereinfacht: Jedes Gebiet hat eine Farbe und ein Muster, Punkte stehen für Städte. Die Liste darunter sagt, welches Gebiet wie aussieht. Auf schmalen Bildschirmen stehen in der Karte nur Buchstaben, die Namen in der Liste. Anklicken musst du hier nichts. Österreich und Preußen waren die größten Staaten. Preußen lag in zwei getrennten Teilen: im Westen (Rheinland) und im Osten.
 
 Interaktiv: Vereinfachte Karte des Deutschen Bundes von 1815 mit Österreich, Preußen und Bayern.
 

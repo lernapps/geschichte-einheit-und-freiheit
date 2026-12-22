@@ -51,9 +51,9 @@ This chapter is about how many German states became one empire in 1871. In 1848 
 
 **Key question: How was the empire founded, and how much freedom was there in it?**
 
-When does this chapter take place? The timeline shows it.
+Find on the timeline the year the empire was founded.
 
-Interactive: Timeline of modern times with the part 1862 to 1890: Königgrätz 1866, founding of the empire 1871, Anti-Socialist Law 1878. Earlier: Napoleon 1804, revolution of 1848.
+Interactive: Timeline of modern times with the part 1862 to 1890: victory over Austria 1866, founding of the empire 1871, Anti-Socialist Law 1878. Earlier: Napoleon 1804, revolution of 1848.
 
 ### What you should already know
 
@@ -70,10 +70,10 @@ Interactive: Timeline of modern times with the part 1862 to 1890: Königgrätz 1
 - Task: What marks a constitutional monarchy?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ The king rules alone; parliament may only advise. – Then nothing limits the king's power. That describes absolutism.
+  - ✗ The king rules alone; parliament may only advise. – Then nothing limits the king's power.
   - ✗ An elected president leads the state with parliament. – Without a king the state is not a monarchy but a republic.
   - ✓ A king rules, but a constitution limits his power. – That is how it was in France in 1791.
-  - ✗ The nobles elect the king and control him. – That would be an elective monarchy. What matters here is the constitution.
+  - ✗ The nobles elect the king and control him. – What matters is not who chooses the king but whether a constitution limits his power.
 - Solution: A king rules, but a constitution limits his power.
 - Explanation: In a constitutional monarchy a constitution binds the king too. That is how it was in France in 1791.
 - Link: [../?via=tutor#k3-start-monarchie](../?via=tutor#k3-start-monarchie)
