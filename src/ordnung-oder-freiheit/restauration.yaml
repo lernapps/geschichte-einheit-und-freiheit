@@ -3,10 +3,15 @@
   "title": { "de": "Die Restauration unter Metternich", "en": "The Restoration under Metternich" },
   "description":
     {
-      "de": "Wie Fürsten wie Metternich die liberale und nationale Bewegung unterdrückten.",
-      "en": "How princes like Metternich suppressed the liberal and national movement.",
+      "de": "Wie die Fürsten und Metternich die liberale und nationale Bewegung unterdrückten.",
+      "en": "How the princes and Metternich suppressed the liberal and national movement.",
     },
   "competencies": ["restauration"],
+  "scope":
+    {
+      "de": "Restauration (Wiederherstellung der alten Ordnung) unter Metternich, dem Außenminister Österreichs. Motive: Angst vor einer Revolution; in Österreich lebten viele Völker, nationale Forderungen hätten den Staat zerfallen lassen. 1819 ermordete ein Student aus einer Burschenschaft Kotzebue, der über die Bewegung gespottet hatte und für den russischen Zaren berichtete; Anlass für die Karlsbader Beschlüsse: Zensur (Prüfung vor dem Druck), Verbot der Burschenschaften, Überwachung der Universitäten. Sie galten im ganzen Deutschen Bund. Protestierende wurden verfolgt, verhaftet oder flohen; die Bewegung machte heimlich weiter.",
+      "en": "Restoration (putting back the old order) under Metternich, Austria's foreign minister. Motives: fear of revolution; many peoples lived in Austria, national demands would have broken the state apart. In 1819 a student from a student association murdered Kotzebue, who had mocked the movement and sent reports to the Russian tsar; the occasion for the Carlsbad Decrees: censorship (checks before printing), ban on student associations, surveillance of universities. They applied in the whole German Confederation. Protesters were persecuted, arrested or fled; the movement carried on in secret.",
+    },
   "blocks":
     [
       {
@@ -19,16 +24,16 @@
               "type": "text",
               "text":
                 {
-                  "de": "**Das kannst du danach:** erklären, wie Fürsten wie Metternich nach 1815 die liberale und nationale Bewegung mit Zensur und Verboten unterdrückten. Davor kennst du den Wiener Kongress und die beiden Bewegungen.",
-                  "en": "**After this page you can:** explain how princes like Metternich suppressed the liberal and national movement after 1815 with censorship and bans. Before, you know the Congress of Vienna and the two movements.",
+                  "de": "**Das kannst du danach:** erklären, wie die Fürsten und Metternich nach 1815 die liberale und nationale Bewegung mit Zensur und Verboten unterdrückten. Den Wiener Kongress und die beiden Bewegungen kennst du schon.",
+                  "en": "**After this page you can:** explain how the princes and Metternich suppressed the liberal and national movement after 1815 with censorship and bans. You already know the Congress of Vienna and the two movements.",
                 },
             },
             {
               "type": "text",
               "text":
                 {
-                  "de": "Was tut ein Fürst, der Angst vor Kritik hat? Er verbietet sie. So machte es der Deutsche Bund.",
-                  "en": "What does a prince do who fears criticism? He bans it. That is what the German Confederation did.",
+                  "de": "Was tut ein Herrscher, der Kritik fürchtet? Er verbietet sie. So handelte auch der Deutsche Bund.",
+                  "en": "What does a ruler do who fears criticism? He bans it. The German Confederation acted in just this way.",
                 },
             },
           ],
@@ -43,8 +48,32 @@
               "type": "text",
               "text":
                 {
-                  "de": "**Restauration** heißt „Wiederherstellung“: Die alte Ordnung sollte bleiben. Metternich, der Außenminister Österreichs, wurde ihr wichtigster Politiker. 1819 ermordete ein Student den Schriftsteller Kotzebue. Metternich nutzte das als Anlass für die **Karlsbader Beschlüsse**.",
-                  "en": '**Restoration** means "putting back": the old order was to stay. Metternich, Austria''s foreign minister, became its leading politician. In 1819 a student murdered the writer Kotzebue. Metternich used this as a reason for the **Carlsbad Decrees**.',
+                  "de": "**Restauration** heißt „Wiederherstellung“: Die alte Ordnung der Fürsten sollte zurückkehren und bleiben. Ihr wichtigster Politiker war Metternich, der Außenminister Österreichs.",
+                  "en": '**Restoration** means "putting back": the old order of the princes was to return and stay. Its leading politician was Metternich, Austria''s foreign minister.',
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Metternichs Sorge.** Er fürchtete eine neue Revolution. Außerdem lebten in Österreich viele Völker unter einem Kaiser. Hätte jede Nation einen eigenen Staat verlangt, wäre Österreich zerfallen.",
+                  "en": "**Metternich's worry.** He feared a new revolution. Besides, many peoples lived in Austria under one emperor. If every nation had demanded a state of its own, Austria would have broken apart.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Ein Mord als Anlass.** 1819 ermordete ein Student aus einer Burschenschaft den Schriftsteller Kotzebue. Der Student hielt ihn für einen Feind der Bewegung, denn Kotzebue hatte über sie gespottet und berichtete für den russischen Zaren. Metternich nahm die Tat zum Anlass für die **Karlsbader Beschlüsse**.",
+                  "en": "**A murder as the occasion.** In 1819 a student from a student association murdered the writer Kotzebue. The student saw him as an enemy of the movement, because Kotzebue had mocked it and sent reports to the Russian tsar. Metternich used the deed as the occasion for the **Carlsbad Decrees**.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Wie sollten diese Beschlüsse die Kritiker zum Schweigen bringen? Die Tabelle zeigt drei Maßnahmen.",
+                  "en": "How were these decrees meant to silence the critics? The table shows three measures.",
                 },
             },
             {
@@ -60,8 +89,8 @@
                     },
                   ],
                   [
-                    { "de": "Verbot der Burschenschaften", "en": "Ban on fraternities" },
-                    { "de": "Studentenvereine sind illegal.", "en": "Student clubs are illegal." },
+                    { "de": "Verbot der Burschenschaften", "en": "Ban on student associations" },
+                    { "de": "Die Vereine der Studenten sind verboten.", "en": "The students' clubs are illegal." },
                   ],
                   [
                     { "de": "Überwachung der Universitäten", "en": "Surveillance of universities" },
@@ -78,8 +107,8 @@
               "type": "text",
               "text":
                 {
-                  "de": "Wer protestierte, wurde verfolgt, verhaftet oder musste fliehen. Die Bewegung ging in den Untergrund, aber sie verschwand nicht.",
-                  "en": "Those who protested were persecuted, arrested or had to flee. The movement went underground, but it did not disappear.",
+                  "de": "Wer trotzdem protestierte, wurde verfolgt, verhaftet oder musste fliehen. Deshalb arbeitete die Bewegung heimlich weiter. Sie verschwand nicht.",
+                  "en": "Those who protested anyway were persecuted, arrested or had to flee. So the movement carried on in secret. It did not disappear.",
                 },
             },
             {
@@ -118,20 +147,15 @@
                   {
                     "text":
                       {
-                        "de": "Die alte Ordnung der Fürsten bewahren und Neues verhindern",
-                        "en": "keep the old order of the princes and prevent new things",
-                      },
-                    "correct": true,
-                    "info": { "de": "Das war Metternichs Ziel.", "en": "That was Metternich's aim." },
-                  },
-                  {
-                    "text":
-                      {
                         "de": "Eine neue Verfassung mit Rechten für Bürger und Parlament einführen",
                         "en": "introduce a new constitution with rights for citizens and parliament",
                       },
                     "correct": false,
-                    "info": { "de": "Das wollten die Liberalen.", "en": "That is what liberals wanted." },
+                    "info":
+                      {
+                        "de": "Eine Verfassung mit Rechten für die Bürger wollten die Liberalen.",
+                        "en": "A constitution with rights for citizens is what liberals wanted.",
+                      },
                   },
                   {
                     "text":
@@ -140,48 +164,81 @@
                         "en": "unite the countries of Germany into one state and strengthen it",
                       },
                     "correct": false,
-                    "info": { "de": "Das wollten die Nationalen.", "en": "That is what nationalists wanted." },
+                    "info":
+                      {
+                        "de": "Einen gemeinsamen Staat wollten die Nationalen.",
+                        "en": "One shared state is what nationalists wanted.",
+                      },
                   },
                   {
                     "text":
                       {
-                        "de": "Die Macht des Königs durch Wahlen begrenzen und teilen",
-                        "en": "limit and share the king's power by elections",
+                        "de": "Die Ordnung aus der Zeit Napoleons bewahren und weiter ausbauen",
+                        "en": "keep the order of Napoleon's time and extend it further",
                       },
                     "correct": false,
                     "info":
                       {
-                        "de": "Das wäre eine konstitutionelle Monarchie.",
-                        "en": "That would be a constitutional monarchy.",
+                        "de": "Metternich wollte die Macht der alten Fürsten sichern, nicht Napoleons Ordnung.",
+                        "en": "Metternich wanted to secure the power of the old princes, not Napoleon's order.",
                       },
                   },
-                ],
-              "explanation": { "de": "Das war Metternichs Ziel.", "en": "That was Metternich's aim." },
-            },
-            {
-              "type": "matching",
-              "id": "k1-re-massnahme",
-              "text": { "de": "Ordne jede Maßnahme ihrem Ziel zu.", "en": "Match each measure with its aim." },
-              "pairs":
-                [
                   {
-                    "left": { "de": "Zensur", "en": "Censorship" },
-                    "right": { "de": "Kritik in Zeitungen verhindern", "en": "prevent criticism in newspapers" },
-                  },
-                  {
-                    "left": { "de": "Verbot der Burschenschaften", "en": "Ban on fraternities" },
-                    "right": { "de": "Politische Studentenvereine auflösen", "en": "break up political student clubs" },
-                  },
-                  {
-                    "left": { "de": "Überwachung der Universitäten", "en": "Surveillance of universities" },
-                    "right":
-                      { "de": "Professoren und Studenten kontrollieren", "en": "control professors and students" },
+                    "text":
+                      {
+                        "de": "Die alte Ordnung der Fürsten bewahren und Neues verhindern",
+                        "en": "keep the old order of the princes and prevent new things",
+                      },
+                    "correct": true,
+                    "info":
+                      {
+                        "de": "Das war das Ziel Metternichs: Die Macht der Fürsten sollte bleiben.",
+                        "en": "That was Metternich's aim: the power of the princes was to stay.",
+                      },
                   },
                 ],
               "explanation":
                 {
-                  "de": "Alle Maßnahmen schützten die Macht der Fürsten.",
-                  "en": "All measures protected the power of the princes.",
+                  "de": "Restauration heißt Wiederherstellung. Metternich wollte die alte Ordnung der Fürsten bewahren und Neues verhindern.",
+                  "en": "Restoration means putting back. Metternich wanted to keep the old order of the princes and prevent change.",
+                },
+            },
+            {
+              "type": "matching",
+              "id": "k1-re-massnahme",
+              "text":
+                { "de": "Welches Beispiel passt zu welcher Maßnahme?", "en": "Which example fits which measure?" },
+              "pairs":
+                [
+                  {
+                    "left": { "de": "Zensur", "en": "Censorship" },
+                    "right":
+                      {
+                        "de": "Ein Artikel gegen den Fürsten darf nicht gedruckt werden.",
+                        "en": "An article against the prince may not be printed.",
+                      },
+                  },
+                  {
+                    "left": { "de": "Verbot der Burschenschaften", "en": "Ban on student associations" },
+                    "right":
+                      {
+                        "de": "Ein junger Mann darf sich mit seiner Verbindung nicht mehr treffen.",
+                        "en": "A young man may no longer meet with the members of his club.",
+                      },
+                  },
+                  {
+                    "left": { "de": "Überwachung der Universitäten", "en": "Surveillance of universities" },
+                    "right":
+                      {
+                        "de": "Im Hörsaal sitzt ein Beamter und notiert, was der Professor sagt.",
+                        "en": "An official sits in the lecture hall and notes what the professor says.",
+                      },
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Alle drei Maßnahmen sollten Kritik verhindern und so die Macht der Fürsten schützen.",
+                  "en": "All three measures were meant to prevent criticism and so protect the power of the princes.",
                 },
             },
             {
@@ -195,8 +252,8 @@
               "answer": false,
               "explanation":
                 {
-                  "de": "Der Deutsche Bund setzte sie in allen Mitgliedsstaaten durch.",
-                  "en": "The German Confederation enforced them in all member states.",
+                  "de": "Die Karlsbader Beschlüsse waren Beschlüsse des Deutschen Bundes. Deshalb galten sie in allen Mitgliedsstaaten.",
+                  "en": "The Carlsbad Decrees were decisions of the German Confederation. So they applied in all member states.",
                 },
             },
             {
@@ -225,8 +282,8 @@
                 ],
               "explanation":
                 {
-                  "de": "Die Tat diente als Vorwand für das Verbot der Bewegung.",
-                  "en": "The deed served as a pretext to ban the movement.",
+                  "de": "Die Bewegung gab es schon vor dem Mord. Metternich nahm die Tat als Vorwand, um die Burschenschaften im ganzen Bund zu verbieten.",
+                  "en": "The movement existed before the murder. Metternich used the deed as a pretext to ban the student associations across the confederation.",
                 },
             },
           ],

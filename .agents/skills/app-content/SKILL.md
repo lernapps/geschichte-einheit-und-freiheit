@@ -40,7 +40,7 @@ Je Kompetenz eine Seite (`src/<kapitel>/<seite>.yaml`, Kompetenz-ID in `competen
   `folgen` (Gegenwartsbezug: Fahne, Hymne), `reichsgruendung-1871` zusätzlich `quelle`.
 - Jedes Kapitel beginnt auf `start` mit der Leitfrage (Text, fett) und dem Zeitstrahl (`ZeitstrahlAnzeige`); höchstens
   zwei Übungen, kein neuer Stoff. Das Urteil am Kapitelende beantwortet die Leitfrage.
-- Am Ende jeder Erklärung steht eine Box `note` „Merke“. Text je Seite unter 350 Wörtern.
+- Am Ende jeder Erklärung steht eine Box `note` „Merke“. Text je Seite möglichst um 400 Wörter (ohne Übungen); wird eine Seite deutlich länger, woanders kürzen oder Absätze klarer teilen.
 
 ## Terminology
 
@@ -50,6 +50,14 @@ Je Kompetenz eine Seite (`src/<kapitel>/<seite>.yaml`, Kompetenz-ID in `competen
 - Glossar: `definition` nur einmal je Begriff in der App (zurzeit `Liberalismus`, `Nationalismus`).
 - Jahreszahlen: „1815“, „18. Januar 1871“, „19. Jahrhundert“. Englisch: gleiche Zahlen ohne „AD“.
 - In Flow-Maps `{ de: …, en: … }` Texte mit „, “ oder „: “ in Anführungszeichen.
+
+## Sprache
+
+- Wolf Schneider: kurze Sätze, starke Verben, konkrete Wörter. Verständlichkeit und Konsistenz gehen vor Kürze.
+- Zusammenhänge ausschreiben (weil, deshalb, trotzdem). Für jede beteiligte Gruppe: Lage, Ziele, Antrieb.
+- Ein Gedanke je Absatz. Vor Tabellen, Karten, Schaubildern und Waage steht die Frage, die sie beantworten.
+- „Darstellung“ steht nur neben einer Quelle. Interne Notizen („ungeprüft“) gehören in Nachweis und PR.
+- Heißt überall gleich: „Heer und Beamte“, „Sozialdemokraten“, englisch „student association“ für Burschenschaft.
 
 ## Exercise patterns
 
@@ -68,7 +76,7 @@ Blöcke der Plattform, keine eigene Übungskomponente.
 
 ## Figures
 
-- **Zeitstrahl** `ZeitstrahlAnzeige` (G-01, Kopie aus lernapps/geschichte-zeit-und-quellen, Commit 1c37655), Maßstab
+- **Zeitstrahl** `ZeitstrahlAnzeige` (G-01, Vorlage aus dem Branch `vorgaben`, Stand c31b72d; `texte.ausschnitt` setzen), Maßstab
   `gross`, Name des Abschnitts kurz halten (das Etikett darf bei 360 px nicht überlaufen).
 - **Karte** `KarteAnzeige` (G-02, Kopie aus geschichte-griechenland, Commit fd1543a) mit `src/data/deutschland-grundkarte.yaml`
   (Natural Earth, gemeinfrei, 4,5–24,5° O, 44,5–56,5° N; hier angelegt), `deutschland-gebiete.yaml` (eigene grobe
@@ -91,7 +99,8 @@ Blöcke der Plattform, keine eigene Übungskomponente.
   der Fakten gelesen werden (Freigabe des Menschen).
 - Zitate: „Lied der Deutschen“, 3. Strophe (Hoffmann von Fallersleben, 1841, gemeinfrei); Bismarcks Rede 1862
   (Wortlaut sinngemäß überliefert). Das Hambacher Fest ist als **Nacherzählung in eigenen Worten** wiedergegeben.
-- Nicht übernommen: Gemälde und Fotos (Rechte), Schulbuchseiten, Atlasseiten.
+- Historische Personen und Ereignisse nur als Originalbilder (`src/images/`, mit `source`, `author`, `licence`).
+- Nicht übernommen: Schulbuchseiten, Atlasseiten.
 
 ## Adding a chapter or round
 
@@ -105,6 +114,10 @@ Blöcke der Plattform, keine eigene Übungskomponente.
 6. `npx vp check --fix`, `npx vp build`, `npx --no -- lernapps check`, Commit auf `work`, Vorschau-PR.
 
 ## Rules learned from mistakes
+
+- Die richtige Option einer Einfachwahl steht an wechselnden Stellen: Die App mischt nicht.
+- Wo mehrere Gruppen mit eigenen Interessen handeln, endet das Kapitel mit einer offenen Aufgabe zu Lage und Motiven,
+  mit Musterantwort und Quellverweisen. Sie verlangt `scope` in `src/app.yaml` und auf jeder Seite.
 
 - Das Etikett des Zeitstrahl-Abschnitts (`abschnitt.name`) kurz halten (ein bis zwei Wörter, „Reich“, „1848/49“): Lange
   Namen laufen bei 360 px über die Seite hinaus (Regel `usable-at-360px`).

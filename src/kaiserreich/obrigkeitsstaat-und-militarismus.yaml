@@ -3,10 +3,15 @@
   "title": { "de": "Obrigkeitsstaat und Militarismus", "en": "Authoritarian state and militarism" },
   "description":
     {
-      "de": "Wie Gehorsam, Militär und Nationalismus das Leben im Kaiserreich prägten.",
-      "en": "How obedience, military and nationalism shaped life in the empire.",
+      "de": "Wie Gehorsam und Militär das Leben im Kaiserreich prägten.",
+      "en": "How obedience and the military shaped life in the empire.",
     },
   "competencies": ["obrigkeitsstaat-und-militarismus"],
+  "scope":
+    {
+      "de": "Obrigkeitsstaat und Militarismus: Begriffe; Respekt vor dem Militär nach drei gewonnenen Kriegen; Hauptmann von Köpenick 1906 (Voigts Lage mit Vorstrafen und Ausweisungen, Tat, Nachfrage des Bürgermeisters nach einer Vollmacht, Gehorsam gegenüber der Uniform, Verurteilung und Begnadigung); Beispiele aus Schule und Familie, Reserveoffiziere, Sedantag, Flotte.",
+      "en": "Authoritarian state and militarism: the terms; respect for the military after three victorious wars; the Captain of Köpenick in 1906 (Voigt's situation with criminal record and expulsions, the deed, the mayor's request for authorisation, obedience to the uniform, conviction and pardon); examples from school and family, reserve officers, Sedan Day, navy.",
+    },
   "blocks":
     [
       {
@@ -19,16 +24,16 @@
               "type": "text",
               "text":
                 {
-                  "de": "**Das kannst du danach:** an Beispielen zeigen, wie Gehorsam, Militär und Nationalismus das Leben im Kaiserreich prägten. Du kennst die Verfassung.",
-                  "en": "**After this page you can:** show with examples how obedience, military and nationalism shaped life in the empire. You know the constitution.",
+                  "de": "**Das kannst du danach:** an Beispielen zeigen, wie Gehorsam und Militär das Leben im Kaiserreich prägten. Die Verfassung kennst du schon.",
+                  "en": "**After this page you can:** show with examples how obedience and the military shaped life in the empire. You already know the constitution.",
                 },
             },
             {
               "type": "text",
               "text":
                 {
-                  "de": "Eine Verfassung sagt nicht alles. Wie die Menschen lebten, zeigt ein Fall aus dem Jahr 1906.",
-                  "en": "A constitution does not say everything. A case from 1906 shows how people lived.",
+                  "de": "Die Verfassung sagt, wer wählen darf und wer regiert. Wie aber gingen die Menschen im Alltag miteinander um? Das zeigt ein Fall aus dem Jahr 1906.",
+                  "en": "The constitution says who may vote and who governs. But how did people treat each other in everyday life? A case from 1906 shows it.",
                 },
             },
           ],
@@ -43,16 +48,56 @@
               "type": "text",
               "text":
                 {
-                  "de": "Im **Obrigkeitsstaat** gilt: Wer oben steht (Beamte, Offiziere, der Kaiser), hat recht, und die Untertanen gehorchen. **Militarismus** heißt: Das Militär und seine Werte (Befehl, Gehorsam, Uniform) zählen mehr als anderes.",
-                  "en": "In an **authoritarian state** whoever stands above (officials, officers, the emperor) is right and the subjects obey. **Militarism** means: the military and its values (command, obedience, uniform) count more than anything else.",
+                  "de": "In einem **Obrigkeitsstaat** bestimmen die oben: Kaiser, Beamte und Offiziere. Von den Untertanen wird vor allem Gehorsam erwartet.",
+                  "en": "In an **authoritarian state** those at the top are in charge: emperor, officials and officers. The subjects are expected above all to obey.",
                 },
             },
             {
               "type": "text",
               "text":
                 {
-                  "de": "Im Oktober 1906 zog der arbeitslose Schuhmacher **Wilhelm Voigt** eine Hauptmannsuniform an, nahm Soldaten auf der Straße unter sein Kommando und besetzte das Rathaus von Köpenick bei Berlin. Er ließ den Bürgermeister verhaften und nahm die Stadtkasse mit. Niemand fragte nach einem Befehl, die Uniform genügte. Voigt wurde gefasst und verurteilt, später aber vom Kaiser begnadigt (vorzeitig aus der Haft entlassen). Viele lachten, zugleich zeigte der Fall, wie blind viele der Uniform gehorchten.",
-                  "en": "In October 1906 the unemployed shoemaker **Wilhelm Voigt** put on a captain's uniform, took soldiers in the street under his command and occupied the town hall of Köpenick near Berlin. He had the mayor arrested and took the town treasury. Nobody asked for an order; the uniform was enough. Voigt was caught and convicted but later pardoned by the emperor (released early from prison). Many laughed, yet the case showed how blindly many obeyed a uniform.",
+                  "de": "**Militarismus** heißt: Das Militär und seine Werte (Befehl, Gehorsam, Uniform) gelten mehr als anderes.",
+                  "en": "**Militarism** means: the military and its values (command, obedience, uniform) count for more than other things.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Warum so viel Respekt?** Das Heer hatte in drei Kriegen gesiegt und so die Einheit ermöglicht. Deshalb waren viele Menschen stolz auf die Soldaten und bewunderten die Offiziere.",
+                  "en": "**Why so much respect?** The army had won three wars and so made unity possible. That is why many people were proud of the soldiers and admired the officers.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Voigts Lage.** Der Schuhmacher **Wilhelm Voigt** hatte viele Jahre im Gefängnis gesessen. Wegen seiner Vorstrafen wurde er immer wieder ausgewiesen, auch aus Berlin, und fand nur schwer Arbeit. Im Oktober 1906 war er arbeitslos und in Not.",
+                  "en": "**Voigt's situation.** The shoemaker **Wilhelm Voigt** had spent many years in prison. Because of his criminal record he was expelled again and again, also from Berlin, and found it hard to get work. In October 1906 he was unemployed and in need.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Die Tat.** Er zog eine Hauptmannsuniform an, nahm Soldaten auf der Straße unter sein Kommando und besetzte das Rathaus von Köpenick bei Berlin. Dort ließ er den Bürgermeister verhaften und nahm die Stadtkasse mit.",
+                  "en": "**The deed.** He put on a captain's uniform, took soldiers in the street under his command and occupied the town hall of Köpenick near Berlin. There he had the mayor arrested and took the town treasury.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Warum gehorchten alle?** Die Soldaten hatten gelernt, einem Offizier ohne Rückfrage zu folgen. Der Bürgermeister fragte zwar nach einer Vollmacht, also nach einem schriftlichen Auftrag. Voigt verwies aber auf seine Soldaten, und am Ende fügten sich alle.",
+                  "en": "**Why did everyone obey?** The soldiers had learned to follow an officer without asking questions. The mayor did ask for an authorisation, that is, a written order. But Voigt pointed to his soldiers, and in the end everyone gave in.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Das Ende.** Voigt wurde gefasst und verurteilt. Später begnadigte ihn der Kaiser, er kam also früher aus der Haft. Viele lachten über den Fall, obwohl er zeigte, wie blind viele einer Uniform gehorchten.",
+                  "en": "**The end.** Voigt was caught and convicted. Later the emperor pardoned him, so he was released early. Many laughed about the case, although it showed how blindly many obeyed a uniform.",
                 },
             },
             {
@@ -65,12 +110,20 @@
                 },
               "caption":
                 {
-                  "de": "Wilhelm Voigt in Hauptmannsuniform. Mit diesem Kostüm besetzte er 1906 das Rathaus von Köpenick, und alle gehorchten.",
-                  "en": "Wilhelm Voigt in a captain's uniform. In this costume he took over Köpenick town hall in 1906, and everyone obeyed.",
+                  "de": "Wilhelm Voigt, später für ein Foto gestellt, in ähnlicher Kleidung wie bei der Tat. Achte auf Mantel, Mütze und Säbel.",
+                  "en": "Wilhelm Voigt, posing later for a photo in clothes similar to those he wore for the deed. Look at the coat, cap and sabre.",
                 },
               "source": "https://commons.wikimedia.org/wiki/File:Wilhelm_Voigt22.jpg",
               "licence": "gemeinfrei",
               "author": { "de": "unbekannt", "en": "unknown" },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Wo zeigte sich der Militarismus noch? Die Tabelle nennt Beispiele aus vier Bereichen.",
+                  "en": "Where else did militarism show? The table gives examples from four areas.",
+                },
             },
             {
               "type": "table",
@@ -80,15 +133,15 @@
                   [
                     { "de": "Schule und Familie", "en": "School and family" },
                     {
-                      "de": "Gehorsam und Strafe galten als Erziehung.",
-                      "en": "Obedience and punishment counted as upbringing.",
+                      "de": "Kinder sollten gehorchen, und Strafen galten als gute Erziehung.",
+                      "en": "Children were to obey, and punishment counted as good upbringing.",
                     },
                   ],
                   [
                     { "de": "Gesellschaft", "en": "Society" },
                     {
-                      "de": "Wer Reserveoffizier war (ein ausgebildeter Offizier außerhalb des Dienstes), hatte hohes Ansehen.",
-                      "en": "A reserve officer (a trained officer outside active service) had high standing.",
+                      "de": "Wer Reserveoffizier war (ein ausgebildeter Offizier, der sonst einen anderen Beruf hatte), hatte hohes Ansehen.",
+                      "en": "A reserve officer (a trained officer who otherwise had a different job) had high standing.",
                     },
                   ],
                   [
@@ -118,8 +171,8 @@
                     "type": "text",
                     "text":
                       {
-                        "de": "Im Kaiserreich gab es einen Reichstag, aber im Alltag zählten **Befehl und Gehorsam**. Wer Uniform trug, bekam Respekt.",
-                        "en": "In the empire there was a Reichstag, but in everyday life **command and obedience** counted. Whoever wore a uniform got respect.",
+                        "de": "Im Kaiserreich gab es einen gewählten Reichstag. Trotzdem zählten im Alltag oft **Befehl und Gehorsam**, und wer Uniform trug, bekam Respekt.",
+                        "en": "The empire had an elected Reichstag. Even so, **command and obedience** often counted in everyday life, and whoever wore a uniform got respect.",
                       },
                   },
                 ],
@@ -145,53 +198,60 @@
                   {
                     "text":
                       {
-                        "de": "Viele gehorchten einer Uniform, ohne den Befehl zu prüfen.",
-                        "en": "Many obeyed a uniform without checking the order.",
+                        "de": "Die Beamten prüften streng, doch Voigts gefälschter Auftrag täuschte sie.",
+                        "en": "The officials checked strictly, but Voigt's forged order deceived them.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Voigt legte keinen schriftlichen Auftrag vor. Er verwies auf seine Soldaten.",
+                        "en": "Voigt showed no written order. He pointed to his soldiers.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Die Beamten fügten sich nur, weil die Soldaten auf sie geschossen hatten.",
+                        "en": "The officials only gave in because the soldiers had shot at them.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Niemand schoss. Uniform und Soldaten genügten.",
+                        "en": "Nobody fired. The uniform and the soldiers were enough.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Eine Uniform genügte, damit am Ende Soldaten und Beamte gehorchten.",
+                        "en": "A uniform was enough to make soldiers and officials obey in the end.",
                       },
                     "correct": true,
                     "info":
                       {
-                        "de": "Das war der Kern des Obrigkeitsstaats.",
-                        "en": "That was the core of the authoritarian state.",
+                        "de": "So viel Gewicht hatte das Militär im Obrigkeitsstaat.",
+                        "en": "That is how much weight the military had in an authoritarian state.",
                       },
                   },
                   {
                     "text":
                       {
-                        "de": "Die Armee hatte kaum Soldaten und konnte sich nicht wehren.",
-                        "en": "The army had hardly any soldiers and could not defend itself.",
-                      },
-                    "correct": false,
-                    "info":
-                      { "de": "Es ging um Gehorsam, nicht um Stärke.", "en": "It was about obedience, not strength." },
-                  },
-                  {
-                    "text":
-                      {
-                        "de": "Der Bürgermeister war bestechlich und half Voigt dabei.",
-                        "en": "The mayor was corrupt and helped Voigt.",
-                      },
-                    "correct": false,
-                    "info": { "de": "Er wurde verhaftet.", "en": "He was arrested." },
-                  },
-                  {
-                    "text":
-                      {
-                        "de": "Die Bürger lehnten das Militär ab und folgten ihm deshalb.",
-                        "en": "The citizens rejected the military and so followed him.",
+                        "de": "Viele misstrauten dem Staat und halfen Voigt deshalb mit voller Absicht.",
+                        "en": "Many distrusted the state and therefore helped Voigt on purpose.",
                       },
                     "correct": false,
                     "info":
                       {
-                        "de": "Gerade der Respekt vor dem Militär machte es möglich.",
-                        "en": "It was precisely respect for the military that made it possible.",
+                        "de": "Soldaten und Beamte hielten ihn für einen Hauptmann.",
+                        "en": "Soldiers and officials took him for a captain.",
                       },
                   },
                 ],
               "explanation":
                 {
-                  "de": "Das war der Kern des Obrigkeitsstaats.",
-                  "en": "That was the core of the authoritarian state.",
+                  "de": "Der Bürgermeister fragte nach einer Vollmacht. Voigt verwies auf seine Soldaten, und am Ende fügten sich alle.",
+                  "en": "The mayor asked for an authorisation. Voigt pointed to his soldiers, and in the end everyone gave in.",
                 },
             },
             {
@@ -204,20 +264,30 @@
                     "left": { "de": "Obrigkeitsstaat", "en": "Authoritarian state" },
                     "right":
                       {
-                        "de": "Wer oben steht, hat recht, alle anderen gehorchen.",
-                        "en": "Those above are right, all others obey.",
+                        "de": "Kaiser und Beamte bestimmen, die Untertanen sollen folgen.",
+                        "en": "Emperor and officials decide, the subjects are to follow.",
                       },
                   },
                   {
                     "left": { "de": "Militarismus", "en": "Militarism" },
                     "right":
                       {
-                        "de": "Militärische Werte und Uniform zählen am meisten.",
-                        "en": "Military values and uniform count most.",
+                        "de": "Befehl und Uniform gelten auch im Alltag als Vorbild.",
+                        "en": "Command and uniform count as a model in everyday life too.",
                       },
                   },
                 ],
-              "distractors": [{ "de": "Volksherrschaft durch Wahlen", "en": "Rule of the people by elections" }],
+              "distractors":
+                [
+                  {
+                    "de": "Die Wähler bestimmen, und die Regierung muss ihnen folgen.",
+                    "en": "The voters decide, and the government has to follow them.",
+                  },
+                  {
+                    "de": "Jeder Staat im Reich behält seine eigene Regierung.",
+                    "en": "Every state in the empire keeps its own government.",
+                  },
+                ],
               "explanation": { "de": "Beide prägten den Alltag.", "en": "Both shaped everyday life." },
             },
             {
@@ -225,45 +295,74 @@
               "id": "k3-om-beispiele",
               "text":
                 {
-                  "de": "Welche Dinge zeigen Militarismus im Kaiserreich?",
-                  "en": "Which things show militarism in the empire?",
+                  "de": "In welchen Beispielen zeigt sich der Militarismus?",
+                  "en": "In which examples can you see militarism?",
                 },
               "options":
                 [
                   {
-                    "text": { "de": "Ansehen für Reserveoffiziere", "en": "high standing for reserve officers" },
-                    "correct": true,
-                    "info":
-                      { "de": "Der Offiziersrang war ein Statussymbol.", "en": "Officer rank was a status symbol." },
-                  },
-                  {
-                    "text": { "de": "Sedantag-Feiern", "en": "Sedan Day celebrations" },
-                    "correct": true,
-                    "info":
+                    "text":
                       {
-                        "de": "Der Sieg über Frankreich wurde gefeiert.",
-                        "en": "The victory over France was celebrated.",
+                        "de": "Männer wählen Abgeordnete, die über neue Gesetze beraten.",
+                        "en": "Men elect delegates who discuss new laws.",
                       },
-                  },
-                  {
-                    "text": { "de": "Flottenbau", "en": "building a navy" },
-                    "correct": true,
-                    "info": { "de": "Macht sollte sichtbar werden.", "en": "Power was to be made visible." },
+                    "correct": false,
+                    "info":
+                      { "de": "Das ist Mitbestimmung durch Wahlen.", "en": "That is having a say through elections." },
                   },
                   {
                     "text":
                       {
-                        "de": "Ein Heer, das dem Reichstag unterstellt war",
-                        "en": "an army placed under the Reichstag",
+                        "de": "Ein Beamter ist stolz, nebenbei Reserveoffizier zu sein.",
+                        "en": "An official is proud to be a reserve officer on the side.",
+                      },
+                    "correct": true,
+                    "info":
+                      {
+                        "de": "Ein Rang im Heer brachte Ansehen auch im übrigen Leben.",
+                        "en": "A rank in the army brought respect in the rest of life too.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Der Staat baut für viel Geld Kriegsschiffe, um Macht zu zeigen.",
+                        "en": "The state spends much money on warships to show power.",
+                      },
+                    "correct": true,
+                    "info":
+                      {
+                        "de": "Die Flotte sollte die Stärke des Reiches sichtbar machen.",
+                        "en": "The navy was to make the empire's strength visible.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Der Staat führt eine Versicherung für kranke Arbeiter ein.",
+                        "en": "The state introduces insurance for sick workers.",
                       },
                     "correct": false,
-                    "info": { "de": "Der Kaiser führte das Heer.", "en": "The emperor commanded the army." },
+                    "info": { "de": "Das ist Sozialpolitik.", "en": "That is social policy." },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Schulen feiern jedes Jahr den Sieg in einer Schlacht.",
+                        "en": "Schools celebrate a victory in battle every year.",
+                      },
+                    "correct": true,
+                    "info":
+                      {
+                        "de": "So wurde am Sedantag der Krieg gefeiert.",
+                        "en": "That is how war was celebrated on Sedan Day.",
+                      },
                   },
                 ],
               "explanation":
                 {
-                  "de": "Der Offiziersrang war ein Statussymbol. Der Sieg über Frankreich wurde gefeiert. Macht sollte sichtbar werden.",
-                  "en": "Officer rank was a status symbol. The victory over France was celebrated. Power was to be made visible.",
+                  "de": "Militarismus zeigt sich dort, wo Heer, Krieg und Offiziersrang auch außerhalb der Kaserne viel gelten.",
+                  "en": "Militarism shows where army, war and officer rank count for much outside the barracks too.",
                 },
             },
             {

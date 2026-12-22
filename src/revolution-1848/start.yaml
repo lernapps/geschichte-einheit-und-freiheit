@@ -1,140 +1,175 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-{
-  "title": { "de": "Das brauchst du hier", "en": "What you need here" },
-  "description":
-    {
-      "de": "Wiederholung zu Revolutionen, dazu Zeitstrahl und Leitfrage.",
-      "en": "A recap of revolutions, plus a timeline and the key question.",
-    },
-  "recap": "geschichte/was-ist-eine-revolution",
-  "blocks":
-    [
-      {
-        "type": "section",
-        "id": "einstieg",
-        "title": { "de": "Leitfrage und Zeitstrahl", "en": "Key question and timeline" },
-        "blocks":
-          [
-            {
-              "type": "text",
-              "text":
-                {
-                  "de": "**Leitfrage: Warum scheiterte die Revolution von 1848/49, und was blieb von ihr?**",
-                  "en": "**Key question: Why did the revolution of 1848/49 fail, and what remained of it?**",
-                },
-            },
-            {
-              "type": "vue-component",
-              "component": "ZeitstrahlAnzeige",
-              "props":
-                {
-                  "massstab": "gross",
-                  "abschnitt": { "von": 1848, "bis": 1849, "name": { "de": "1848/49", "en": "1848/49" } },
-                  "frueher":
-                    [
-                      { "name": { "de": "Napoleon", "en": "Napoleon" }, "jahr": 1804 },
-                      { "name": { "de": "Hambacher Fest", "en": "Hambach Festival" }, "jahr": 1832 },
-                    ],
-                  "ereignisse":
-                    [
-                      { "name": { "de": "Märzrevolution", "en": "March revolution" }, "jahr": 1848 },
-                      { "name": { "de": "Paulskirche", "en": "St Paul's Church" }, "jahr": 1848 },
-                      { "name": { "de": "Reichsverfassung", "en": "Imperial constitution" }, "jahr": 1849 },
-                    ],
-                  "texte":
-                    {
-                      "ur": { "de": "Ur­ge­schich­te", "en": "Pre­his­tory" },
-                      "antike": { "de": "Antike", "en": "Ancient times" },
-                      "mittelalter": { "de": "Mittel­alter", "en": "Middle Ages" },
-                      "neuzeit": { "de": "Neuzeit", "en": "Modern times" },
-                      "schrift": { "de": "ca. 3000 v. Chr.", "en": "about 3000 BC" },
-                      "christi": { "de": "Christi Geburt", "en": "Birth of Christ" },
-                      "heute": { "de": "heute", "en": "today" },
-                      "vChr": { "de": "v. Chr.", "en": "BC" },
-                      "ereignisse": { "de": "Eingetragen:", "en": "Marked:" },
-                      "davor": { "de": "Davor schon eingetragen:", "en": "Already marked before:" },
-                      "massstab": { "de": "Maßstab: große Zeitleiste", "en": "Scale: big timeline" },
-                      "kaestchen": { "de": "Ein Kästchen ist ein Jahrzehnt.", "en": "One box is one decade." },
-                      "satz":
-                        {
-                          "de": "Zeitstrahl: die Revolution von 1848 und 1849, nach Napoleon und dem Hambacher Fest.",
-                          "en": "Timeline: the revolution of 1848 and 1849, after Napoleon and the Hambach Festival.",
-                        },
-                    },
-                },
-              "nojs":
-                {
-                  "de": "Zeitstrahl der Neuzeit mit dem Abschnitt 1848 bis 1849: Märzrevolution, Paulskirche, Reichsverfassung. Früher: Napoleon 1804, Hambacher Fest 1832.",
-                  "en": "Timeline of modern times with the part 1848 to 1849: March revolution, St Paul's Church, imperial constitution. Earlier: Napoleon 1804, Hambach Festival 1832.",
-                },
-            },
-          ],
-      },
-      {
-        "type": "section",
-        "id": "wiederholung",
-        "title": { "de": "Das solltest du schon können", "en": "What you should already know" },
-        "blocks":
-          [
-            {
-              "type": "text",
-              "text":
-                {
-                  "de": "**Was ist eine Revolution?** Ich kann erklären, was eine Revolution ist, und Ursachen, Anlass und Folgen einer Revolution unterscheiden. Eine Revolution stürzt oder verändert die Ordnung grundlegend, oft mit Gewalt.",
-                  "en": "**What is a revolution?** I can explain what a revolution is and tell causes, trigger and consequences apart. A revolution overthrows or changes the order fundamentally, often with violence.",
-                },
-            },
-            {
-              "type": "single-choice",
-              "id": "k2-start-anlass",
-              "text":
-                { "de": "Was ist der **Anlass** einer Revolution?", "en": "What is the **trigger** of a revolution?" },
-              "options":
-                [
-                  {
-                    "text":
-                      {
-                        "de": "Das Ereignis, das den Aufstand unmittelbar auslöst",
-                        "en": "the event that directly sets off the uprising",
-                      },
-                    "correct": true,
-                    "info": { "de": "Der Anlass ist der Funke.", "en": "The trigger is the spark." },
-                  },
-                  {
-                    "text":
-                      {
-                        "de": "Die tieferen Gründe, die lange vorher entstanden sind",
-                        "en": "the deeper reasons that arose long before",
-                      },
-                    "correct": false,
-                    "info": { "de": "Das sind die Ursachen.", "en": "Those are the causes." },
-                  },
-                  {
-                    "text":
-                      {
-                        "de": "Die Veränderungen, die nach dem Aufstand bleiben",
-                        "en": "the changes that remain after the uprising",
-                      },
-                    "correct": false,
-                    "info": { "de": "Das sind die Folgen.", "en": "Those are the consequences." },
-                  },
-                  {
-                    "text":
-                      {
-                        "de": "Die Menschen, die den Aufstand anführen und planen",
-                        "en": "the people who lead and plan the uprising",
-                      },
-                    "correct": false,
-                    "info":
-                      {
-                        "de": "Anführer sind keine Kategorie von Ursache, Anlass, Folge.",
-                        "en": "Leaders are not a category of cause, trigger, consequence.",
-                      },
-                  },
-                ],
-              "explanation": { "de": "Der Anlass ist der Funke.", "en": "The trigger is the spark." },
-            },
-          ],
-      },
-    ],
-}
+title:
+  de: Das brauchst du hier
+  en: What you need here
+description:
+  de: Das weißt du schon über Revolutionen. Dazu ein Zeitstrahl und die Leitfrage.
+  en: What you already know about revolutions, plus a timeline and the key question.
+recap: geschichte/was-ist-eine-revolution
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Leitfrage und Zeitstrahl
+      en: Key question and timeline
+    blocks:
+      - type: text
+        text:
+          de:
+            In diesem Kapitel geht es um das Jahr 1848. Damals erhoben sich viele Menschen in Deutschland, weil sie Einheit
+            (einen gemeinsamen Staat) und Freiheit (Grundrechte und Mitbestimmung) wollten.
+          en:
+            This chapter is about the year 1848. Back then many people in Germany rose up because they wanted unity (one shared
+            state) and freedom (basic rights and a say in politics).
+      - type: text
+        text:
+          de: "**Leitfrage: Warum scheiterte die Revolution von 1848/49, und was blieb von ihr?**"
+          en: "**Key question: Why did the revolution of 1848/49 fail, and what remained of it?**"
+      - type: text
+        text:
+          de: Wann war diese Revolution, und was geschah davor? Das zeigt der Zeitstrahl.
+          en: When was this revolution, and what happened before it? The timeline shows you.
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt:
+            von: 1848
+            bis: 1849
+            name:
+              de: 1848/49
+              en: 1848/49
+          frueher:
+            - name:
+                de: Napoleon
+                en: Napoleon
+              jahr: 1804
+            - name:
+                de: Hambacher Fest
+                en: Hambach Festival
+              jahr: 1832
+          ereignisse:
+            - name:
+                de: Märzrevolution
+                en: March revolution
+              jahr: 1848
+            - name:
+                de: Paulskirche
+                en: St Paul's Church
+              jahr: 1848
+            - name:
+                de: Reichsverfassung
+                en: Imperial constitution
+              jahr: 1849
+          texte:
+            ur:
+              de: Ur­ge­schich­te
+              en: Pre­his­tory
+            antike:
+              de: Antike
+              en: Ancient times
+            mittelalter:
+              de: Mittel­alter
+              en: Middle Ages
+            neuzeit:
+              de: Neuzeit
+              en: Modern times
+            schrift:
+              de: ca. 3000 v. Chr.
+              en: about 3000 BC
+            christi:
+              de: Christi Geburt
+              en: Birth of Christ
+            heute:
+              de: heute
+              en: today
+            vChr:
+              de: v. Chr.
+              en: BC
+            ereignisse:
+              de: "Eingetragen:"
+              en: "Marked:"
+            davor:
+              de: "Davor schon eingetragen:"
+              en: "Already marked before:"
+            massstab:
+              de: "Maßstab: große Zeitleiste"
+              en: "Scale: big timeline"
+            kaestchen:
+              de: Ein Kästchen ist ein Jahrzehnt.
+              en: One box is one decade.
+            satz:
+              de: "Zeitstrahl: die Revolution von 1848 und 1849, nach Napoleon und dem Hambacher Fest."
+              en: "Timeline: the revolution of 1848 and 1849, after Napoleon and the Hambach Festival."
+            ausschnitt:
+              de: Ausschnitt
+              en: Close-up
+        nojs:
+          de:
+            "Zeitstrahl der Neuzeit mit dem Abschnitt 1848 bis 1849: Märzrevolution, Paulskirche, Reichsverfassung. Früher:
+            Napoleon 1804, Hambacher Fest 1832."
+          en:
+            "Timeline of modern times with the part 1848 to 1849: March revolution, St Paul's Church, imperial constitution.
+            Earlier: Napoleon 1804, Hambach Festival 1832."
+  - type: section
+    id: wiederholung
+    title:
+      de: Das solltest du schon können
+      en: What you should already know
+    blocks:
+      - type: text
+        text:
+          de:
+            "**Was ist eine Revolution?** Eine Revolution stürzt eine Ordnung oder verändert sie grundlegend, oft mit Gewalt.
+            Du kannst bei einer Revolution schon Ursachen, Anlass und Folgen unterscheiden."
+          en:
+            "**What is a revolution?** A revolution overthrows an order or changes it fundamentally, often with violence. You
+            can already tell apart the causes, the trigger and the consequences of a revolution."
+      - type: single-choice
+        id: k2-start-anlass
+        text:
+          de: Was ist der **Anlass** einer Revolution?
+          en: What is the **trigger** of a revolution?
+        options:
+          - text:
+              de: Die tieferen Gründe, die lange vorher entstanden sind
+              en: the deeper reasons that arose long before
+            correct: false
+            info:
+              de: Das sind die Ursachen.
+              en: Those are the causes.
+          - text:
+              de: Die Veränderungen, die nach dem Aufstand bleiben
+              en: the changes that remain after the uprising
+            correct: false
+            info:
+              de: Das sind die Folgen.
+              en: Those are the consequences.
+          - text:
+              de: Das Ereignis, das den Aufstand unmittelbar auslöst
+              en: the event that directly sets off the uprising
+            correct: true
+            info:
+              de: "Der Anlass ist wie ein Funke: Er setzt den Aufstand in Gang."
+              en: "The trigger is like a spark: it starts the uprising."
+          - text:
+              de: Die Menschen, die den Aufstand anführen und planen
+              en: the people who lead and plan the uprising
+            correct: false
+            info:
+              de: Anführer sind weder Ursache noch Anlass noch Folge.
+              en: Leaders are neither a cause nor a trigger nor a consequence.
+        explanation:
+          de: Der Anlass ist wie ein Funke. Die Ursachen sind dagegen schon lange vorher da.
+          en: The trigger is like a spark. The causes, by contrast, are there long before.
+scope:
+  de:
+    "Die Startseite wiederholt, was eine Revolution ist: Sie stürzt eine Ordnung oder verändert sie grundlegend, oft mit
+    Gewalt. Die Ursachen sind die tieferen Gründe, der Anlass ist das Ereignis, das den Aufstand unmittelbar auslöst, die
+    Folgen sind die Veränderungen danach. Die Leitfrage des Kapitels lautet: Warum scheiterte die Revolution von 1848/49,
+    und was blieb von ihr? Ein Zeitstrahl ordnet die Revolution nach Napoleon (1804) und dem Hambacher Fest (1832) ein."
+  en:
+    "The start page recalls what a revolution is: it overthrows an order or changes it fundamentally, often with violence.
+    Causes are the deeper reasons, the trigger is the event that directly sets off the uprising, consequences are the changes
+    afterwards. The key question of the chapter is: why did the revolution of 1848/49 fail, and what remained of it? A timeline
+    places the revolution after Napoleon (1804) and the Hambach Festival (1832)."
