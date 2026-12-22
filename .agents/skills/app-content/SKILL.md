@@ -6,8 +6,8 @@ description: Use for any content work in this app - researching, writing, extend
 # Content guide of this app
 
 Explainer "Einheit und Freiheit: Von 1815 bis zum Kaiserreich" (Epic Geschichte, Issue lernapps/apps#517). Strang
-`geschichte/revolutionen`, Sprachen Deutsch (Ausgangssprache) und Englisch (vollständige Übersetzung). Kapitel 1–3 sind
-gebaut; Kapitel 4 „Gleiche Rechte für alle?“ (Frauenbewegung, Juden im 19. Jahrhundert) fehlt und kommt als Inkrement.
+`geschichte/revolutionen`, Sprachen Deutsch (Ausgangssprache) und Englisch (vollständige Übersetzung). Kapitel 1–4 sind
+gebaut (Kapitel 4 „Gleiche Rechte für alle?“: Frauenbewegung, Juden im 19. Jahrhundert).
 
 ## Curriculum
 
@@ -28,8 +28,10 @@ Je Kompetenz eine Seite (`src/<kapitel>/<seite>.yaml`, Kompetenz-ID in `competen
 - **Kapitel `kaiserreich`:** `reichsgruendung-1871`, `verfassung-des-kaiserreichs`, `obrigkeitsstaat-und-militarismus`,
   `bismarcks-sozialpolitik`. Startseite `start` (Wiederholung `geschichte/konstitutionelle-monarchie`,
   `geschichte/antworten-auf-die-soziale-frage`, `geschichte/sozialismus-und-kommunismus`).
+- **Kapitel `gleiche-rechte`:** `frauenbewegung`, `juden-im-19-jahrhundert`. Startseite `start` (Wiederholung
+  `geschichte/menschenrechte-1789`, `geschichte/juden-im-mittelalter`; Leitfrage „Freiheit für wen?“).
 - Die „Ich kann …“-Sätze stehen in der Lernlandkarte; die Startseiten nennen sie. Übungs-IDs beginnen mit `k1-`,
-  `k2-`, `k3-` und dem Seitenkürzel (zum Beispiel `k1-hf-urteil`).
+  `k2-`, `k3-`, `k4-` und dem Seitenkürzel (zum Beispiel `k1-hf-urteil`).
 - Nicht hier: Napoleon (#515), Soziale Frage (#516); dort geübt, hier wiederholt.
 
 ## Content structure
@@ -39,7 +41,8 @@ Je Kompetenz eine Seite (`src/<kapitel>/<seite>.yaml`, Kompetenz-ID in `competen
   `scheitern-1848`, `bismarcks-sozialpolitik` haben `uebung` mit Urteil zur Leitfrage; `hambacher-fest` zusätzlich
   `folgen` (Gegenwartsbezug: Fahne, Hymne), `reichsgruendung-1871` zusätzlich `quelle`.
 - Jedes Kapitel beginnt auf `start` mit der Leitfrage (Text, fett) und dem Zeitstrahl (`ZeitstrahlAnzeige`); höchstens
-  zwei Übungen, kein neuer Stoff. Das Urteil am Kapitelende beantwortet die Leitfrage.
+  zwei Übungen, kein neuer Stoff. In Kapitel 4 ist eine davon eine Ordnen-Aufgabe zum Zeitstrahl, und ein Satz weist
+  darauf hin, dass das Kapitel von Judenhass handelt. Das Urteil am Kapitelende beantwortet die Leitfrage.
 - Am Ende jeder Erklärung steht eine Box `note` „Merke“. Text je Seite möglichst um 400 Wörter (ohne Übungen); wird eine Seite deutlich länger, woanders kürzen oder Absätze klarer teilen.
 
 ## Terminology
@@ -86,7 +89,13 @@ Blöcke der Plattform, keine eigene Übungskomponente.
   `kaiserreich/verfassung-des-kaiserreichs.yaml`.
 - **Waage „Einheit – Freiheit“:** `labelled-figure` mit `images/waage-1.svg`, `waage-2.svg`, `waage-3.svg` (eigene
   Zeichnung, CC0-1.0), Text nur in den Labels. Kapitel 1 und 2 beide Schalen leer (gestrichelt), Kapitel 3 Einheit
-  schwer, Freiheit leicht. Kapitel 4 bekommt eine dritte Frage „Freiheit für wen?“.
+  schwer, Freiheit leicht. Kapitel 4 (`waage-4.svg`, am Ende von `juden-im-19-jahrhundert`) stellt die
+  dritte Frage „Freiheit für wen?“; zwei gestrichelte Kreise stehen für Frauen und Juden.
+- **Kapitel 4, Originale:** Porträts Louise Otto-Peters, Hedwig Dohm, Gabriel Riesser; Titelseite der „Frauen-Zeitung“
+  (CC BY-SA 4.0, Urheber nennen); Neue Synagoge Berlin 1878; Titelblatt von Nadyrs offenem Brief. Wortlaute nur aus
+  `bilder/geschichte-einheit-und-freiheit/texte.yaml` (Branch `vorgaben`), Englisch als eigene Übersetzung im `work`
+  gekennzeichnet. Judenfeindliche Quellen (Treitschke) mit Einordnung davor, Quellenkärtchen und direkt daneben einer
+  jüdischen Stimme. Keine Rollenspiel-Übungen. Riesser war Jurist, als Anwalt wurde er nicht zugelassen.
 - **Fahne** `images/fahne-schwarz-rot-gold.svg` (eigene Zeichnung). **Historische Personen und Ereignisse nur im Original** (Nachtrag 4):
   Hambacher Fest, Paulskirche, Werner-Fassungen der Kaiserproklamation, Bismarck, Hauptmann von Köpenick kommen als `figure`
   mit Nachweis aus `vorgaben/bilder/` (Bilder-Session); bis zur Lieferung stehen dort nur Text und Kärtchen. Gezeichnete
@@ -108,10 +117,10 @@ Blöcke der Plattform, keine eigene Übungskomponente.
 2. Ordner `src/<kapitel>/` mit `chapter.yaml` (`pages`) anlegen, Kapitel in `chapters` von `src/app.yaml` eintragen.
 3. `start.yaml` mit Wiederholung (`recap`), Leitfrage und `ZeitstrahlAnzeige`; je Kompetenz eine Seite mit
    `competencies`.
-4. Übungen nach den Mustern oben; Waage um die dritte Frage erweitern (neues SVG `images/waage-4.svg`, Labels).
-5. Für Kapitel 4: Karte nutzt dieselbe Grundkarte; Quellen von Frauen und jüdischen Familien als Quelle mit
-   Kärtchen, Menschen sprechen nur mit Worten aus Quellen, erfundene Figuren mit Marke „erfunden“.
-6. `npx vp check --fix`, `npx vp build`, `npx --no -- lernapps check`, Commit auf `work`, Vorschau-PR.
+4. Übungen nach den Mustern oben; am Kapitelende Urteil und offene Aufgabe zu Lage und Motiven, mit der zweiten
+   Frage „Was hätte sich von außen ändern müssen …?“.
+5. Menschen sprechen nur mit Worten aus Quellen, erfundene Figuren mit Marke „erfunden“.
+6. `npx vp check --fix`, `npx vp build`, `npx --no -- lernapps check`, Commit auf dem Branch des Plans, Vorschau-PR.
 
 ## Rules learned from mistakes
 

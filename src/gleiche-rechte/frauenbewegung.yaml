@@ -1,0 +1,638 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+{
+  "title": { "de": "Die Frauenbewegung im Kaiserreich", "en": "The women's movement in the empire" },
+  "description":
+    {
+      "de": "Wofür Frauen im 19. Jahrhundert kämpften und wie weit sie kamen.",
+      "en": "What women fought for in the 19th century and how far they got.",
+    },
+  "competencies": ["frauenbewegung"],
+  "scope":
+    {
+      "de": "Frauenbewegung: Lage der Frauen (1871 wählen nur Männer den Reichstag; Ehemann entscheidet laut BGB § 1354; in Preußen bis 1908 keine Mitgliedschaft in politischen Vereinen; Tagelöhnerinnen verdienten weniger als Männer; Studium erst nach 1900 in den meisten Ländern regulär); Gegner: Frauen gehörten ins Haus, Politik sei Männersache; Louise Otto-Peters (Frauen-Zeitung 1849, Sachsen verbot 1850 Frauen die Leitung von Zeitungen, Allgemeiner Deutscher Frauenverein 1865); Hedwig Dohm fordert 1873 das Wahlrecht für Frauen, 1876: Menschenrechte haben kein Geschlecht; Reichsvereinsgesetz 1908; Frauenwahlrecht November 1918.",
+      "en": "Women's movement: situation of women (in 1871 only men elect the Reichstag; the husband decides under § 1354 of the Civil Code; in Prussia no membership in political associations until 1908; female day labourers earned less than men; regular university study in most states only after 1900); opponents: women belonged at home, politics was men's business; Louise Otto-Peters (Frauen-Zeitung 1849, Saxony banned women from running newspapers in 1850, General German Women's Association 1865); Hedwig Dohm demands votes for women in 1873, in 1876: human rights have no sex; Imperial Associations Act 1908; votes for women November 1918.",
+    },
+  "blocks":
+    [
+      {
+        "type": "section",
+        "id": "einstieg",
+        "title": { "de": "Ziel und Einstieg", "en": "Goal and start" },
+        "blocks":
+          [
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Das kannst du danach:** erklären, wofür die Frauenbewegung im Kaiserreich kämpfte. Dabei hilft dir, was du über die Menschenrechte von 1789 weißt.",
+                  "en": "**After this page you can:** explain what the women's movement in the empire fought for. What you know about the human rights of 1789 will help you.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Die Lage.** Im Kaiserreich (ab 1871) durften nur Männer den Reichstag wählen. Gute Schulen und die Universitäten blieben Mädchen und Frauen lange verschlossen.",
+                  "en": "**The situation.** In the empire (from 1871) only men could elect the Reichstag. Good schools and universities stayed closed to girls and women for a long time.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Die Gegner.** Viele Männer meinten: Frauen gehören ins Haus und zur Familie, Politik ist Männersache. Die Gesetze machten Männer, und viele wollten ihren Vorrang behalten.",
+                  "en": "**The opponents.** Many men thought that women belonged at home with the family and that politics was men's business. Men made the laws, and many wanted to keep their advantage.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Die Frauenbewegung.** Manche Frauen wollten das nicht hinnehmen. Sie schlossen sich zusammen und forderten gleiche Rechte. Das nennt man die **Frauenbewegung**.",
+                  "en": "**The women's movement.** Some women would not accept this. They joined together and demanded equal rights. This is called the **women's movement**.",
+                },
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "erklaerung",
+        "title": { "de": "Louise Otto-Peters", "en": "Louise Otto-Peters" },
+        "blocks":
+          [
+            {
+              "type": "figure",
+              "image": "images/louise-otto-peters-portraet.jpg",
+              "alt":
+                {
+                  "de": "Braunes Atelierfoto einer älteren Frau mit Haube und dunklem Kleid mit Brosche.",
+                  "en": "Brown studio photograph of an older woman wearing a cap and a dark dress with a brooch.",
+                },
+              "caption":
+                {
+                  "de": "Louise Otto-Peters. Sie gilt als Gründerin der deutschen Frauenbewegung.",
+                  "en": "Louise Otto-Peters. She is regarded as the founder of the German women's movement.",
+                },
+              "source": "https://meta-katalog.eu/Record/6253addf",
+              "licence": "gemeinfrei",
+              "author":
+                {
+                  "de": "Ernst Schroeter (laut Katalog); Archiv der deutschen Frauenbewegung, Kassel",
+                  "en": "Ernst Schroeter (according to the catalogue); Archive of the German Women's Movement, Kassel",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Louise Otto-Peters** (1819 bis 1895) kam aus Meißen in Sachsen und schrieb Bücher und Zeitungsartikel. In der Revolution von 1848/49 forderten viele Menschen Freiheit. Louise Otto fürchtete, dass dabei niemand an die Frauen denkt, wenn diese nicht selbst reden. Deshalb gründete sie 1849 die „Frauen-Zeitung“.",
+                  "en": '**Louise Otto-Peters** (1819 to 1895) came from Meissen in Saxony and wrote books and newspaper articles. In the revolution of 1848/49 many people demanded freedom. Louise Otto feared that nobody would think of women if they did not speak up themselves. That is why she founded the "Frauen-Zeitung" (women''s newspaper) in 1849.',
+                },
+            },
+            {
+              "type": "figure",
+              "image": "images/frauen-zeitung-1849-titelseite.jpg",
+              "alt":
+                {
+                  "de": "Schwarz-weiße Zeitungsseite mit dem großen Titel „Frauen-Zeitung“, darunter der Name Louise Otto, das Datum und ein langer Text mit der Überschrift „Programm“.",
+                  "en": 'Black-and-white newspaper page with the large title "Frauen-Zeitung", below it the name Louise Otto, the date and a long text headed "Programm" (programme).',
+                },
+              "caption":
+                {
+                  "de": "Die erste Nummer der „Frauen-Zeitung“ (eine Probenummer). Unter dem Namen steht das Motto, darunter das Programm. Foto: Deutsche Fotothek / Daniel Scholz, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), Weitergabe unter gleichen Bedingungen.",
+                  "en": 'The first issue of the "Frauen-Zeitung" (a sample issue). Below the name is the motto, below that the programme. Photo: Deutsche Fotothek / Daniel Scholz, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en), share alike.',
+                },
+              "source": "http://www.deutschefotothek.de/documents/obj/72051267",
+              "licence": "CC-BY-SA-4.0",
+              "author": "Deutsche Fotothek / Daniel Scholz (SLUB Dresden)",
+            },
+            {
+              "type": "quote",
+              "text":
+                {
+                  "de": "Motto: Dem Reich der Freiheit werb' ich Bürgerinnen.",
+                  "en": "Motto: To the realm of freedom I recruit women citizens.",
+                },
+              "origin":
+                {
+                  "author": { "de": "Louise Otto", "en": "Louise Otto" },
+                  "work":
+                    {
+                      "de": "Motto der Frauen-Zeitung, Nr. 1 (eigene Übersetzung ins Englische)",
+                      "en": "Motto of the Frauen-Zeitung, no. 1 (own translation)",
+                    },
+                  "year": 1849,
+                },
+              "source":
+                {
+                  "de": "Frauen-Zeitung 1849, nach germanhistorydocs.org, Dok. 459",
+                  "en": "Frauen-Zeitung 1849, after germanhistorydocs.org, doc. 459",
+                },
+              "licence": "gemeinfrei",
+            },
+            {
+              "type": "quote",
+              "text":
+                {
+                  "de": "Wir wollen unser Teil fordern:\ndas Recht, das Rein-Menschliche in uns in freier Entwicklung aller unserer Kräfte auszubilden, und das Recht der Mündigkeit und Selbständigkeit im Staat.",
+                  "en": "We want to claim our share:\nthe right to develop what is purely human in us by freely developing all our powers, and the right to maturity and independence in the state.",
+                },
+              "origin":
+                {
+                  "author": { "de": "Louise Otto", "en": "Louise Otto" },
+                  "work":
+                    {
+                      "de": "Programm, in: Frauen-Zeitung, Nr. 1",
+                      "en": "Programme, in: Frauen-Zeitung, no. 1 (own translation)",
+                    },
+                  "year": 1849,
+                },
+              "source":
+                {
+                  "de": "Frauen-Zeitung 1849, nach germanhistorydocs.org, Dok. 459",
+                  "en": "Frauen-Zeitung 1849, after germanhistorydocs.org, doc. 459",
+                },
+              "licence": "gemeinfrei",
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Eine „Bürgerin“ ist eine Frau mit vollen Rechten im Staat. Das „Rein-Menschliche“ meint alles, was in einem Menschen steckt. „Mündig“ ist, wer selbst entscheiden darf.",
+                  "en": 'A "Bürgerin" is a woman with full rights in the state. What is "purely human" means everything a person has in them. To have "maturity" means being allowed to decide for yourself.',
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Im Quellenkärtchen steht „Überrest“ oder „Tradition“: Ein Überrest ist in der Zeit selbst entstanden. Eine Tradition will Späteren davon berichten.",
+                  "en": 'The source card says "remains" or "tradition": remains come from the time itself. A tradition is meant to tell later people about it.',
+                },
+            },
+            {
+              "type": "table",
+              "caption": { "de": "Quellenkärtchen", "en": "Source card" },
+              "rows":
+                [
+                  [
+                    { "de": "Was?", "en": "What?" },
+                    {
+                      "de": "Titelseite der „Frauen-Zeitung“ mit Motto und Programm",
+                      "en": 'Front page of the "Frauen-Zeitung" with motto and programme',
+                    },
+                  ],
+                  [
+                    { "de": "Wer?", "en": "Who?" },
+                    { "de": "Louise Otto, Schriftstellerin", "en": "Louise Otto, writer" },
+                  ],
+                  [
+                    { "de": "Wann?", "en": "When?" },
+                    {
+                      "de": "21. April 1849, mitten in der Revolution",
+                      "en": "21 April 1849, in the middle of the revolution",
+                    },
+                  ],
+                  [
+                    { "de": "Für wen?", "en": "For whom?" },
+                    { "de": "Vor allem für Leserinnen", "en": "Mainly for women readers" },
+                  ],
+                  [
+                    { "de": "Warum?", "en": "Why?" },
+                    {
+                      "de": "Frauen sollten für ihre Rechte gewonnen werden",
+                      "en": "Women were to be won over to stand up for their rights",
+                    },
+                  ],
+                  [
+                    { "de": "Überrest oder Tradition?", "en": "Remains or tradition?" },
+                    {
+                      "de": "Überrest: Die Zeitung entstand damals selbst",
+                      "en": "Remains: the newspaper itself comes from that time",
+                    },
+                  ],
+                ],
+              "header": [{ "de": "Frage", "en": "Question" }, { "de": "Antwort", "en": "Answer" }],
+              "rowHeaders": true,
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Der Staat wollte solche Stimmen nicht. 1850 verbot Sachsen Frauen, eine Zeitung zu leiten. Louise Otto gab trotzdem nicht auf. 1865 gründete sie in Leipzig mit anderen den **Allgemeinen Deutschen Frauenverein**. Er setzte sich für Bildung und bezahlte Arbeit ein, damit Frauen auf eigenen Beinen stehen konnten.",
+                  "en": "The state did not want such voices. In 1850 Saxony banned women from running a newspaper. Louise Otto still did not give up. In 1865 she and others founded the **General German Women's Association** in Leipzig. It campaigned for education and paid work, so that women could stand on their own feet.",
+                },
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "widerstand",
+        "title": { "de": "Was Frauen verwehrt blieb", "en": "What women were denied" },
+        "blocks":
+          [
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Arme Frauen traf es besonders: 1866 schrieb Louise Otto-Peters, dass Tagelöhnerinnen weniger Lohn bekamen als Männer.",
+                  "en": "Poor women were hit especially hard: in 1866 Louise Otto-Peters wrote that female day labourers were paid less than men.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Auch in der Ehe hatten Frauen weniger Rechte, wie das Bürgerliche Gesetzbuch von 1900 zeigt:",
+                  "en": "Women had fewer rights in marriage too, as the Civil Code of 1900 shows:",
+                },
+            },
+            {
+              "type": "quote",
+              "text":
+                {
+                  "de": "§ 1354. Dem Manne steht die Entscheidung in allen das gemeinschaftliche eheliche Leben betreffenden Angelegenheiten zu; er bestimmt insbesondere Wohnort und Wohnung.\nDie Frau ist nicht verpflichtet, der Entscheidung des Mannes Folge zu leisten, wenn sich die Entscheidung als Mißbrauch seines Rechtes darstellt.",
+                  "en": "§ 1354. The husband has the decision in all matters of married life together; in particular he determines the place of residence and the home.\nThe wife is not obliged to follow the husband's decision if it proves to be an abuse of his right.",
+                },
+              "origin":
+                {
+                  "author": { "de": "Deutsches Reich", "en": "German Empire" },
+                  "work":
+                    {
+                      "de": "Bürgerliches Gesetzbuch, § 1354 (alte Fassung)",
+                      "en": "Civil Code, § 1354, old version (own translation)",
+                    },
+                  "year": { "de": "1896, in Kraft 1900", "en": "1896, in force 1900" },
+                },
+              "source":
+                {
+                  "de": "Reichsgesetzblatt 1896, Wortlaut nach Wikisource",
+                  "en": "Reichsgesetzblatt 1896, wording after Wikisource",
+                },
+              "licence": "gemeinfrei",
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Ein „Missbrauch seines Rechtes“ heißt: Der Mann nutzt sein Recht so aus, dass es der Frau unzumutbar schadet.",
+                  "en": 'An "abuse of his right" means that the husband uses his right in a way that harms his wife unreasonably.',
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Ändern konnten Frauen diese Gesetze schwer, denn sie durften nicht wählen. In Preußen durften sie bis 1908 nicht einmal in politische Vereine. Die Schriftstellerin **Hedwig Dohm** forderte deshalb schon 1873 das Wahlrecht für Frauen. 1876 schrieb sie:",
+                  "en": "Women could hardly change these laws, because they could not vote. In Prussia they were not even allowed to join political associations until 1908. That is why the writer **Hedwig Dohm** demanded votes for women as early as 1873. In 1876 she wrote:",
+                },
+            },
+            {
+              "type": "figure",
+              "image": "images/hedwig-dohm-portraet.jpg",
+              "alt":
+                {
+                  "de": "Gedrucktes Schwarz-weiß-Porträt einer Frau mit lockigem Haar im Profil, darunter ihr Name.",
+                  "en": "Printed black-and-white portrait of a woman with curly hair in profile, with her name below.",
+                },
+              "caption":
+                {
+                  "de": "Hedwig Dohm, Schriftstellerin. Sie forderte früh das Wahlrecht für Frauen.",
+                  "en": "Hedwig Dohm, writer. She was an early advocate of votes for women.",
+                },
+              "source": "https://meta-katalog.eu/Record/49719addf",
+              "licence": "gemeinfrei",
+              "author":
+                {
+                  "de": "Atelier Elvira; Archiv der deutschen Frauenbewegung, Kassel",
+                  "en": "Elvira studio; Archive of the German Women's Movement, Kassel",
+                },
+            },
+            {
+              "type": "quote",
+              "text":
+                {
+                  "de": "So sind auch die Frauen frei, weil in einem Staate freier Menschen es keine Unfreien geben kann. Die Menschenrechte haben kein Geschlecht.",
+                  "en": "So women are free too, because in a state of free people there can be no unfree ones. Human rights have no sex.",
+                },
+              "origin":
+                {
+                  "author": { "de": "Hedwig Dohm", "en": "Hedwig Dohm" },
+                  "work":
+                    {
+                      "de": "Der Frauen Natur und Recht (eigene Übersetzung ins Englische)",
+                      "en": "Der Frauen Natur und Recht (own translation)",
+                    },
+                  "year": 1876,
+                },
+              "source":
+                {
+                  "de": "Berlin 1876, Wortlaut nach Projekt Gutenberg-DE",
+                  "en": "Berlin 1876, wording after Projekt Gutenberg-DE",
+                },
+              "licence": "gemeinfrei",
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Seit 1908 durften Frauen im ganzen Reich politischen Vereinen und Parteien beitreten. Das Wahlrecht bekamen sie erst im November 1918. Damals, nach dem Ersten Weltkrieg, stürzte eine Revolution die Monarchie, und die neue Regierung führte das gleiche Wahlrecht für Männer und Frauen ein. Männer hatten den Reichstag schon seit 1871 wählen dürfen.",
+                  "en": "From 1908 women across the empire could join political associations and parties. They only got the vote in November 1918. At that time, after the First World War, a revolution overthrew the monarchy, and the new government introduced equal voting rights for men and women. Men had been able to elect the Reichstag since 1871.",
+                },
+            },
+            {
+              "type": "note",
+              "title": { "de": "Merke", "en": "Remember" },
+              "blocks":
+                [
+                  {
+                    "type": "text",
+                    "text":
+                      {
+                        "de": "Die Frauenbewegung forderte **Bildung, bezahlte Arbeit und Mitbestimmung**. Viele Männer wollten die Politik für sich behalten. Das Wahlrecht für Frauen kam erst 1918.",
+                        "en": "The women's movement demanded **education, paid work and a say**. Many men wanted to keep politics to themselves. Votes for women came only in 1918.",
+                      },
+                  },
+                ],
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "uebung",
+        "title": { "de": "Übung", "en": "Practice" },
+        "blocks":
+          [
+            {
+              "type": "single-choice",
+              "id": "k4-fb-motto",
+              "text":
+                {
+                  "de": "Das Motto der „Frauen-Zeitung“ lautet „Dem Reich der Freiheit werb' ich Bürgerinnen“. Was will Louise Otto damit sagen?",
+                  "en": 'The motto of the "Frauen-Zeitung" is "To the realm of freedom I recruit women citizens". What does Louise Otto mean?',
+                },
+              "options":
+                [
+                  {
+                    "text":
+                      {
+                        "de": "Frauen sollen einen eigenen Staat gründen und dort allein regieren.",
+                        "en": "Women should found their own state and rule it alone.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Otto wollte mitbestimmen, nicht sich trennen.",
+                        "en": "Otto wanted a say, not separation.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Frauen sollen im freien Staat mitreden und eigene Rechte bekommen.",
+                        "en": "Women should have a say in the free state and rights of their own.",
+                      },
+                    "correct": true,
+                    "info":
+                      {
+                        "de": "Sie will Frauen für die Freiheit gewinnen, um die 1848/49 gekämpft wurde.",
+                        "en": "She wants to win women over to the freedom that was fought for in 1848/49.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Frauen sollen für die Männer werben, damit diese mehr Rechte bekommen.",
+                        "en": "Women should campaign for men so that men get more rights.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "„Bürgerinnen“ sind Frauen. Um sie geht es.",
+                        "en": '"Bürgerinnen" are women. It is about them.',
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Frauen sollen bessere Schulen erhalten und die Politik den Männern lassen.",
+                        "en": "Women should get better schools and leave politics to men.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Ihr Programm verlangt auch Selbständigkeit im Staat.",
+                        "en": "Her programme also demands independence in the state.",
+                      },
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Eine Bürgerin hat Rechte im Staat. Das Motto verlangt deshalb mehr als bessere Schulen.",
+                  "en": "A woman citizen has rights in the state. So the motto demands more than better schools.",
+                },
+            },
+            {
+              "type": "matching",
+              "id": "k4-fb-quellen",
+              "text": { "de": "Welche Quelle passt zu welchem Gedanken?", "en": "Which source fits which idea?" },
+              "pairs":
+                [
+                  {
+                    "left":
+                      {
+                        "de": "Eine Frau soll im Staat selbst entscheiden können.",
+                        "en": "A woman should be able to decide for herself in the state.",
+                      },
+                    "right": { "de": "Louise Otto, 1849", "en": "Louise Otto, 1849" },
+                  },
+                  {
+                    "left":
+                      {
+                        "de": "Eine Frau soll dieselben Menschenrechte haben wie ein Mann.",
+                        "en": "A woman should have the same human rights as a man.",
+                      },
+                    "right": { "de": "Hedwig Dohm, 1876", "en": "Hedwig Dohm, 1876" },
+                  },
+                  {
+                    "left":
+                      {
+                        "de": "Eine Frau muss beim Wohnort in der Regel dem Mann folgen.",
+                        "en": "As a rule a woman must follow her husband on where to live.",
+                      },
+                    "right": { "de": "Gesetzbuch, ab 1900", "en": "Civil Code, from 1900" },
+                  },
+                ],
+              "distractors": [{ "de": "Vereinsgesetz, 1908", "en": "Associations Act, 1908" }],
+              "explanation":
+                {
+                  "de": "Otto und Dohm fordern etwas. Das Gesetzbuch zeigt, wogegen sich Frauen wehrten.",
+                  "en": "Otto and Dohm demand something. The Civil Code shows what women fought against.",
+                },
+            },
+            {
+              "type": "ordering",
+              "id": "k4-fb-folge",
+              "text":
+                {
+                  "de": "Ordne die Schritte der Frauenbewegung.",
+                  "en": "Put the steps of the women's movement in order.",
+                },
+              "items":
+                [
+                  {
+                    "de": "Die erste Frauen-Zeitung von Louise Otto erscheint",
+                    "en": "Louise Otto's first women's newspaper appears",
+                  },
+                  {
+                    "de": "Der Allgemeine Deutsche Frauenverein entsteht",
+                    "en": "the General German Women's Association is founded",
+                  },
+                  { "de": "Hedwig Dohm fordert das Wahlrecht für Frauen", "en": "Hedwig Dohm demands votes for women" },
+                  {
+                    "de": "Frauen dürfen überall politischen Vereinen beitreten",
+                    "en": "women may join political associations everywhere",
+                  },
+                  { "de": "Frauen bekommen das Wahlrecht", "en": "women get the vote" },
+                ],
+              "explanation":
+                {
+                  "de": "Die Jahre dazu: 1849, 1865, 1873, 1908 und 1918.",
+                  "en": "The years: 1849, 1865, 1873, 1908 and 1918.",
+                },
+            },
+            {
+              "type": "multiple-choice",
+              "id": "k4-fb-bgb",
+              "text":
+                {
+                  "de": "Ein Ehepaar ist sich 1905 nicht einig, in welcher Stadt es wohnen soll. Was gilt nach § 1354? Wähle zwei Antworten.",
+                  "en": "In 1905 a married couple cannot agree which town to live in. What applies under § 1354? Choose two answers.",
+                },
+              "options":
+                [
+                  {
+                    "text":
+                      {
+                        "de": "Grundsätzlich entscheidet die Frau, wo das Ehepaar wohnt.",
+                        "en": "As a rule the wife decides where the couple lives.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Das Gesetz gibt die Entscheidung dem Mann.",
+                        "en": "The law gives the decision to the husband.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Grundsätzlich entscheidet der Mann, wo das Ehepaar wohnt.",
+                        "en": "As a rule the husband decides where the couple lives.",
+                      },
+                    "correct": true,
+                    "info":
+                      {
+                        "de": "Er „bestimmt insbesondere Wohnort und Wohnung“.",
+                        "en": 'He "determines the place of residence and the home".',
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Widerspricht die Frau, muss der Mann auf sein Recht verzichten.",
+                        "en": "If the wife objects, the husband must give up his right.",
+                      },
+                    "correct": false,
+                    "info": { "de": "Ein bloßer Widerspruch reicht nicht.", "en": "A mere objection is not enough." },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Missbraucht der Mann sein Recht, muss die Frau nicht folgen.",
+                        "en": "If the husband abuses his right, the wife need not follow.",
+                      },
+                    "correct": true,
+                    "info":
+                      {
+                        "de": "Diese Ausnahme nennt der zweite Satz.",
+                        "en": "The second sentence names this exception.",
+                      },
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Der Mann hatte das letzte Wort. Nur wenn er dieses Recht missbrauchte, durfte die Frau sich weigern.",
+                  "en": "The husband had the last word. Only if he abused this right could the wife refuse.",
+                },
+            },
+            {
+              "type": "single-choice",
+              "id": "k4-fb-dohm",
+              "text":
+                {
+                  "de": "Womit begründet Hedwig Dohm das Wahlrecht der Frauen?",
+                  "en": "How does Hedwig Dohm justify votes for women?",
+                },
+              "options":
+                [
+                  {
+                    "text":
+                      {
+                        "de": "Frauen zahlen Steuern, deshalb sollen sie über das Geld mitreden.",
+                        "en": "Women pay taxes, so they should have a say about the money.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Von Steuern schreibt sie an dieser Stelle nicht.",
+                        "en": "She does not mention taxes here.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Frauen sind friedlicher als Männer und würden deshalb besser regieren.",
+                        "en": "Women are more peaceful than men and would therefore govern better.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Sie sagt nicht, dass Frauen besser sind. Sie sagt, dass sie dieselben Rechte haben.",
+                        "en": "She does not say that women are better. She says they have the same rights.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Menschenrechte gelten für jeden Menschen, ob Mann oder Frau.",
+                        "en": "Human rights apply to every human being, man or woman.",
+                      },
+                    "correct": true,
+                    "info":
+                      { "de": "„Die Menschenrechte haben kein Geschlecht.“", "en": '"Human rights have no sex."' },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Andere Länder erlauben es schon, deshalb soll das Reich folgen.",
+                        "en": "Other countries already allow it, so the empire should follow.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Sie verweist auf die Menschenrechte, nicht auf andere Länder.",
+                        "en": "She refers to human rights, not to other countries.",
+                      },
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Dohm beruft sich auf die Menschenrechte. Wer frei ist, darf auch mitbestimmen.",
+                  "en": "Dohm relies on human rights. Whoever is free may also have a say.",
+                },
+            },
+          ],
+      },
+    ],
+}

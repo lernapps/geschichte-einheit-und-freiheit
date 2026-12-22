@@ -119,13 +119,13 @@ Lernende beschreiben, wie Frauen im Kaiserreich für ihre Rechte kämpften und w
 - [x] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
 - [x] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
       findings before any content. The update replaces the `lernapps-*` skills: read again those you use.
-- [ ] Load skill `lernapps-explainer` and the content guide.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer` and the content guide.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Slice frauenbewegung: Kapitel gleiche-rechte mit start und Seite frauenbewegung aus dem Vorbau, nach Nachträgen 6 und 7 (Musterseite). Ein Subagent für dieses Kapitel.
-- [ ] Slice juden-im-19-jahrhundert: zweite Seite, offene Aufgabe am Kapitelende, Waage. Derselbe Kapitel-Subagent, nacheinander.
+- [x] Slice frauenbewegung: Kapitel gleiche-rechte mit start und Seite frauenbewegung aus dem Vorbau, nach Nachträgen 6 und 7 (Musterseite). Ein Subagent für dieses Kapitel.
+- [x] Slice juden-im-19-jahrhundert: zweite Seite, offene Aufgabe am Kapitelende, Waage. Derselbe Kapitel-Subagent, nacheinander.
 <!-- tasks: slices (2 added): one per competency, as written in Plan -->
 - [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
 - [ ] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.

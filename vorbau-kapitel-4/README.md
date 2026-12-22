@@ -1,1 +1,0 @@
-Vorbau Kapitel 4 (nicht Teil der App): `k4.py` erzeugt `src/gleiche-rechte/*.yaml` (Aufruf vom Repo-Wurzelordner: `python3 vorbau-kapitel-4/k4.py`, braucht `lib.py` und Wortlaute aus `vorgaben/bilder/geschichte-einheit-und-freiheit/texte.yaml`). `waage-4.svg` kommt nach `src/images/`. Wird nach dem Einspielen gelöscht.
