@@ -12,6 +12,11 @@
       "geschichte/antworten-auf-die-soziale-frage",
       "geschichte/sozialismus-und-kommunismus",
     ],
+  "scope":
+    {
+      "de": "Wiederholung: konstitutionelle Monarchie (Frankreich 1791), Antworten auf die Soziale Frage, Sozialismus und Kommunismus. Leitfrage des Kapitels: Wie wurde das Kaiserreich gegründet, und wie viel Freiheit gab es darin? Zeitstrahl: Königgrätz 1866, Reichsgründung 1871, Sozialistengesetz 1878.",
+      "en": "Recap: constitutional monarchy (France 1791), answers to the social question, socialism and communism. Key question of the chapter: how was the empire founded, and how much freedom was there in it? Timeline: Königgrätz 1866, founding of the empire 1871, Anti-Socialist Law 1878.",
+    },
   "blocks":
     [
       {
@@ -24,8 +29,24 @@
               "type": "text",
               "text":
                 {
+                  "de": "In diesem Kapitel geht es darum, wie aus vielen deutschen Staaten 1871 ein Kaiserreich wurde. 1848 hatten viele Menschen Einheit und Freiheit zugleich gefordert, doch die Revolution war gescheitert. Nun nahm Otto von Bismarck, der Chef der preußischen Regierung, die Einheit in die Hand.",
+                  "en": "This chapter is about how many German states became one empire in 1871. In 1848 many people had demanded both unity and freedom, but the revolution had failed. Now Otto von Bismarck, the head of the Prussian government, took unity into his own hands.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
                   "de": "**Leitfrage: Wie wurde das Kaiserreich gegründet, und wie viel Freiheit gab es darin?**",
                   "en": "**Key question: How was the empire founded, and how much freedom was there in it?**",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Wann spielt dieses Kapitel? Das zeigt der Zeitstrahl.",
+                  "en": "When does this chapter take place? The timeline shows it.",
                 },
             },
             {
@@ -60,6 +81,7 @@
                       "davor": { "de": "Davor schon eingetragen:", "en": "Already marked before:" },
                       "massstab": { "de": "Maßstab: große Zeitleiste", "en": "Scale: big timeline" },
                       "kaestchen": { "de": "Ein Kästchen ist ein Jahrzehnt.", "en": "One box is one decade." },
+                      "ausschnitt": { "de": "Ausschnitt", "en": "Close-up" },
                       "satz":
                         {
                           "de": "Zeitstrahl: Bismarck und das Kaiserreich von 1862 bis 1890, nach Napoleon und der Revolution von 1848.",
@@ -118,6 +140,32 @@
                   {
                     "text":
                       {
+                        "de": "Der König regiert allein, das Parlament darf nur beraten.",
+                        "en": "The king rules alone; parliament may only advise.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Dann begrenzt nichts die Macht des Königs. Das beschreibt den Absolutismus.",
+                        "en": "Then nothing limits the king's power. That describes absolutism.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Ein gewählter Präsident führt den Staat mit dem Parlament.",
+                        "en": "An elected president leads the state with parliament.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Ohne König ist der Staat keine Monarchie, sondern eine Republik.",
+                        "en": "Without a king the state is not a monarchy but a republic.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
                         "de": "Ein König regiert, aber eine Verfassung begrenzt seine Macht.",
                         "en": "A king rules, but a constitution limits his power.",
                       },
@@ -127,32 +175,22 @@
                   {
                     "text":
                       {
-                        "de": "Der König regiert allein, das Parlament darf nur beraten.",
-                        "en": "The king rules alone; parliament may only advise.",
-                      },
-                    "correct": false,
-                    "info": { "de": "Das beschreibt den Absolutismus.", "en": "That describes absolutism." },
-                  },
-                  {
-                    "text":
-                      {
-                        "de": "Ein gewählter Präsident führt den Staat mit dem Parlament.",
-                        "en": "An elected president leads the state with parliament.",
-                      },
-                    "correct": false,
-                    "info": { "de": "Das ist eine Republik.", "en": "That is a republic." },
-                  },
-                  {
-                    "text":
-                      {
                         "de": "Der Adel wählt den König und kontrolliert ihn.",
                         "en": "The nobles elect the king and control him.",
                       },
                     "correct": false,
-                    "info": { "de": "Das wäre eine Wahlmonarchie.", "en": "That would be an elective monarchy." },
+                    "info":
+                      {
+                        "de": "Das wäre eine Wahlmonarchie. Entscheidend ist hier die Verfassung.",
+                        "en": "That would be an elective monarchy. What matters here is the constitution.",
+                      },
                   },
                 ],
-              "explanation": { "de": "So war es 1791 in Frankreich.", "en": "That is how it was in France in 1791." },
+              "explanation":
+                {
+                  "de": "In einer konstitutionellen Monarchie gilt eine Verfassung auch für den König. So war es 1791 in Frankreich.",
+                  "en": "In a constitutional monarchy a constitution binds the king too. That is how it was in France in 1791.",
+                },
             },
           ],
       },

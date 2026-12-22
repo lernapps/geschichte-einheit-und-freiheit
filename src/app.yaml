@@ -8,3 +8,10 @@ intro:
     en: "After Napoleon many Germans wanted unity and freedom. In 1848 the attempt from below failed; in 1871 unity came from above, in an empire with little freedom.",
   }
 chapters: [ordnung-oder-freiheit, revolution-1848, kaiserreich]
+scope:
+  text:
+    de: "Die App erklärt den Weg zur deutschen Einheit von 1815 bis zum Kaiserreich: Wiener Kongress, Nationalbewegung und Restauration, die Revolution von 1848/49 sowie Reichsgründung, Verfassung und Gesellschaft des Kaiserreichs."
+    en: "The app explains the road to German unity from 1815 to the empire: the Congress of Vienna, the national movement and restoration, the revolution of 1848/49, and the founding, constitution and society of the German Empire."
+  out:
+    - { de: "Der Erste Weltkrieg und die Zeit danach", en: "The First World War and the time after it" }
+    - { de: "Die Weltanschauungen und Parteien von heute", en: "The political views and parties of today" }

@@ -7,6 +7,11 @@
       "en": "A recap of Napoleon and the end of the Old Empire, plus a timeline and the key question.",
     },
   "recap": ["geschichte/napoleon", "geschichte/ende-des-reiches-1806"],
+  "scope":
+    {
+      "de": "Startseite des Kapitels „Ordnung oder Freiheit?“. Wiederholung: Napoleon kam an die Macht, krönte sich zum Kaiser und beherrschte große Teile Europas. 1806 legte Franz II. die Krone nieder, das Heilige Römische Reich endete, es gab viele einzelne Länder und keinen gemeinsamen Staat. Leitfrage: Wollten die Deutschen nach 1815 lieber Ordnung oder Freiheit, und wer setzte sich durch? Zeitstrahl: Wiener Kongress 1815, Karlsbader Beschlüsse 1819, Hambacher Fest 1832.",
+      "en": 'Start page of the chapter "Order or freedom?". Recap: Napoleon came to power, crowned himself emperor and ruled large parts of Europe. In 1806 Francis II gave up the crown, the Holy Roman Empire ended, there were many separate countries and no shared state. Key question: after 1815, did Germans want order or freedom, and who won out? Timeline: Congress of Vienna 1815, Carlsbad Decrees 1819, Hambach Festival 1832.',
+    },
   "blocks":
     [
       {
@@ -19,8 +24,24 @@
               "type": "text",
               "text":
                 {
+                  "de": "In diesem Kapitel geht es um die Jahre nach Napoleon. Die Fürsten wollten **Ordnung**: Alles sollte ruhig bleiben, und sie wollten weiter bestimmen. Viele Bürger und Studenten wollten dagegen mehr **Freiheit**. Deshalb gerieten beide Seiten in Streit.",
+                  "en": "This chapter is about the years after Napoleon. The princes wanted **order**: everything was to stay calm, and they wanted to remain in charge. Many citizens and students, however, wanted more **freedom**. That is why the two sides came into conflict.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
                   "de": "**Leitfrage: Wollten die Deutschen nach 1815 lieber Ordnung oder Freiheit, und wer setzte sich durch?**",
                   "en": "**Key question: After 1815, did Germans want order or freedom, and who won out?**",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Wann geschah was? Der Zeitstrahl zeigt es dir.",
+                  "en": "When did what happen? The timeline shows you.",
                 },
             },
             {
@@ -60,6 +81,7 @@
                           "de": "Zeitstrahl: Ordnung oder Freiheit von 1815 bis 1848, nach der Französischen Revolution und Napoleon.",
                           "en": "Timeline: order or freedom from 1815 to 1848, after the French Revolution and Napoleon.",
                         },
+                      "ausschnitt": { "de": "Ausschnitt", "en": "Close-up" },
                     },
                 },
               "nojs":
@@ -101,60 +123,60 @@
                   {
                     "text":
                       {
-                        "de": "Es gab keinen Kaiser des Reiches mehr, die Länder blieben einzeln bestehen.",
-                        "en": "There was no emperor of the empire any more; the countries remained separate.",
+                        "de": "Napoleon wurde selbst Kaiser des Reiches und regierte alle deutschen Länder.",
+                        "en": "Napoleon became emperor of the empire himself and ruled all German lands.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Napoleon war Kaiser der Franzosen. Kaiser des Heiligen Römischen Reiches wurde er nicht.",
+                        "en": "Napoleon was Emperor of the French. He did not become emperor of the Holy Roman Empire.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Das Reich blieb bestehen, aber sein Kaiser regierte nun nur noch Österreich.",
+                        "en": "The empire went on, but its emperor now ruled only Austria.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Franz blieb Kaiser von Österreich. Das Heilige Römische Reich aber endete.",
+                        "en": "Francis remained Emperor of Austria. The Holy Roman Empire, however, ended.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Das Reich und sein Kaiser verschwanden, die Länder blieben einzeln.",
+                        "en": "The empire and emperor were gone; the countries stayed separate.",
                       },
                     "correct": true,
                     "info":
                       {
-                        "de": "Franz II. legte die Krone nieder, einen gemeinsamen Staat gab es nicht mehr.",
-                        "en": "Francis II gave up the crown; there was no shared state any more.",
+                        "de": "Franz II. legte die Krone des Reiches nieder. Seitdem gab es keinen gemeinsamen Staat mehr.",
+                        "en": "Francis II gave up the crown of the empire. From then on there was no shared state.",
                       },
                   },
                   {
                     "text":
                       {
-                        "de": "Napoleon vereinte alle deutschen Länder zu einem Staat unter seiner Krone.",
-                        "en": "Napoleon united all German lands into one state under his crown.",
+                        "de": "Die deutschen Länder wurden im Rheinbund zu einem einzigen Staat vereint.",
+                        "en": "The German lands were united into one single state in the Confederation of the Rhine.",
                       },
                     "correct": false,
                     "info":
                       {
-                        "de": "Er baute den Rheinbund, aber keinen einheitlichen Staat.",
-                        "en": "He built the Confederation of the Rhine, but not a single state.",
-                      },
-                  },
-                  {
-                    "text":
-                      {
-                        "de": "Österreich wurde zum Kaiserreich aller deutschen Länder erklärt.",
-                        "en": "Austria was declared the empire of all German lands.",
-                      },
-                    "correct": false,
-                    "info":
-                      {
-                        "de": "Österreich wurde ein eigenes Kaisertum, nicht das aller Deutschen.",
-                        "en": "Austria became an empire of its own, not of all Germans.",
-                      },
-                  },
-                  {
-                    "text":
-                      {
-                        "de": "Preußen übernahm die Führung eines neuen deutschen Reiches.",
-                        "en": "Prussia took over the lead of a new German empire.",
-                      },
-                    "correct": false,
-                    "info":
-                      {
-                        "de": "Ein Reich unter Preußen kam erst 1871.",
-                        "en": "An empire under Prussia only came in 1871.",
+                        "de": "Der Rheinbund war ein Bündnis mehrerer Länder, kein einzelner Staat.",
+                        "en": "The Confederation of the Rhine was an alliance of several countries, not one state.",
                       },
                   },
                 ],
               "explanation":
                 {
-                  "de": "Franz II. legte die Krone nieder, einen gemeinsamen Staat gab es nicht mehr.",
-                  "en": "Francis II gave up the crown; there was no shared state any more.",
+                  "de": "1806 endete das Heilige Römische Reich, weil Franz II. die Krone niederlegte. Übrig blieben viele einzelne Länder.",
+                  "en": "In 1806 the Holy Roman Empire ended because Francis II gave up the crown. Many separate countries remained.",
                 },
             },
           ],

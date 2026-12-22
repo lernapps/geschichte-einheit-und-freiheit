@@ -3,10 +3,15 @@
   "title": { "de": "Der Wiener Kongress", "en": "The Congress of Vienna" },
   "description":
     {
-      "de": "Wie die Fürsten Europa nach Napoleon ordneten und den Deutschen Bund schufen.",
-      "en": "How princes reorganised Europe after Napoleon and created the German Confederation.",
+      "de": "Wie die Fürsten Europa nach Napoleon neu ordneten und den Deutschen Bund schufen.",
+      "en": "How the princes reorganised Europe after Napoleon and created the German Confederation.",
     },
   "competencies": ["wiener-kongress"],
+  "scope":
+    {
+      "de": "Wiener Kongress 1814/15: Nach Napoleons Niederlage ordneten Fürsten und Minister Europa neu, Metternich leitete die Gespräche. Die Fürsten fürchteten seit der Französischen Revolution um ihre Throne und wollten Ruhe nach den Kriegen. Drei Ideen: Legitimität (alte Herrscher bekommen ihre Throne zurück), Gleichgewicht (keine Macht zu stark), Solidarität der Fürsten (Hilfe gegen Aufstände). Deutscher Bund: lockerer Zusammenschluss von bis zu 39 Staaten (39 ab 1817), weil die Fürsten selbstständig bleiben wollten; kein Kaiser, keine Regierung, kein Parlament, Gesandte in Frankfurt. Österreich und Preußen am größten, Preußen in zwei Teilen. Der Bund war kein Nationalstaat.",
+      "en": "Congress of Vienna 1814/15: after Napoleon's defeat princes and ministers reorganised Europe, Metternich led the talks. Since the French Revolution the princes had feared for their thrones and they wanted calm after the wars. Three ideas: legitimacy (old rulers get their thrones back), balance (no power too strong), solidarity of the princes (help against uprisings). German Confederation: a loose union of up to 39 states (39 from 1817) because the princes wanted to stay independent; no emperor, no government, no parliament, envoys in Frankfurt. Austria and Prussia largest, Prussia in two parts. It was not a nation state.",
+    },
   "blocks":
     [
       {
@@ -19,16 +24,16 @@
               "type": "text",
               "text":
                 {
-                  "de": "**Das kannst du danach:** erklären, wie der Wiener Kongress 1815 Europa neu ordnete und den Deutschen Bund schuf. Du kommst von Napoleon und dem Ende des Alten Reiches.",
-                  "en": "**After this page you can:** explain how the Congress of Vienna in 1815 reorganised Europe and created the German Confederation. You come from Napoleon and the end of the Old Empire.",
+                  "de": "**Das kannst du danach:** erklären, wie der Wiener Kongress 1815 Europa neu ordnete und den Deutschen Bund schuf. Dafür brauchst du dein Wissen über Napoleon und das Ende des Alten Reiches.",
+                  "en": "**After this page you can:** explain how the Congress of Vienna reorganised Europe in 1815 and created the German Confederation. For this you need what you know about Napoleon and the end of the Old Empire.",
                 },
             },
             {
               "type": "text",
               "text":
                 {
-                  "de": "Napoleon ist besiegt. Fürsten und Minister aus ganz Europa treffen sich 1814/15 in Wien. Sie fragen: Wie soll Europa jetzt aussehen? Der österreichische Minister Metternich führt die Gespräche.",
-                  "en": "Napoleon is beaten. Princes and ministers from all over Europe meet in Vienna in 1814/15. They ask: what should Europe look like now? The Austrian minister Metternich leads the talks.",
+                  "de": "Napoleon war besiegt. Er hatte Grenzen verschoben und Herrscher abgesetzt. Deshalb trafen sich Fürsten und Minister aus ganz Europa 1814/15 in Wien. Sie mussten klären: Wie soll Europa jetzt aussehen? Der österreichische Außenminister Metternich leitete die Gespräche.",
+                  "en": "Napoleon was beaten. He had moved borders and removed rulers. So princes and ministers from all over Europe met in Vienna in 1814/15. They had to settle one question: what should Europe look like now? Austria's foreign minister Metternich led the talks.",
                 },
             },
           ],
@@ -43,16 +48,32 @@
               "type": "text",
               "text":
                 {
-                  "de": "Die Fürsten wollten Ruhe nach den Kriegen. Dafür galten drei Ideen: **Legitimität** (die alten Herrscher bekommen ihre Throne zurück), **Gleichgewicht** (keine Macht soll zu stark werden) und **Solidarität der Fürsten** (sie helfen sich gegen Aufstände).",
-                  "en": "The princes wanted calm after the wars. Three ideas applied: **legitimacy** (the old rulers get their thrones back), **balance** (no power may become too strong) and **solidarity of the princes** (they help each other against uprisings).",
+                  "de": "**Die Lage der Fürsten.** Seit der Französischen Revolution hatten viele Herrscher Angst um ihren Thron, und Europa hatte lange Kriege erlebt. Nun wollten die Fürsten Ruhe und ihre Macht sichern.",
+                  "en": "**The princes' situation.** Since the French Revolution many rulers had feared for their thrones, and Europe had been through long wars. Now the princes wanted calm and wanted to secure their power.",
                 },
             },
             {
               "type": "text",
               "text":
                 {
-                  "de": "Für Deutschland entstand der **Deutsche Bund**: ein lockerer Zusammenschluss von bis zu 39 Staaten. Er hatte keinen Kaiser, keine gemeinsame Regierung und kein gemeinsames Parlament. Nur Gesandte (Vertreter der Fürsten) trafen sich in Frankfurt.",
-                  "en": "For Germany the **German Confederation** was formed: a loose union of up to 39 states. It had no emperor, no shared government and no shared parliament. Only envoys (representatives of the princes) met in Frankfurt.",
+                  "de": "**Drei Ideen.** **Legitimität**: Die alten Herrscher bekommen ihre Throne zurück, weil sie als rechtmäßig gelten. **Gleichgewicht**: Keine Macht soll zu stark werden, damit keine die anderen angreift. **Solidarität der Fürsten**: Sie helfen sich gegen Aufstände.",
+                  "en": "**Three ideas.** **Legitimacy**: the old rulers get their thrones back because they count as rightful. **Balance**: no power may become too strong, so that none attacks the others. **Solidarity of the princes**: they help each other against uprisings.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Der Deutsche Bund.** Die Fürsten der deutschen Länder wollten selbstständig bleiben. Deshalb entstand nur ein lockerer Zusammenschluss von bis zu 39 Staaten: der **Deutsche Bund**. Er hatte keinen Kaiser, keine gemeinsame Regierung und kein gemeinsames Parlament. In Frankfurt trafen sich nur Gesandte, also Vertreter der Fürsten. Ihre Versammlung hieß Bundesversammlung.",
+                  "en": "**The German Confederation.** The princes of the German countries wanted to stay independent. So only a loose union of up to 39 states was formed: the **German Confederation**. It had no emperor, no shared government and no shared parliament. Only envoys, that is, representatives of the princes, met in Frankfurt. Their meeting was called the Federal Assembly.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Welche Gebiete gehörten zum Bund, und wie groß waren sie? Die Karte zeigt es vereinfacht. Österreich und Preußen waren die größten Staaten. Preußen lag in zwei getrennten Teilen: im Westen (Rheinland) und im Osten. Namen und Farben erklärt die Legende unter der Karte.",
+                  "en": "Which areas belonged to the confederation, and how large were they? The map shows this in simplified form. Austria and Prussia were the largest states. Prussia lay in two separate parts: in the west (Rhineland) and in the east. The key under the map explains names and colours.",
                 },
             },
             {
@@ -74,7 +95,7 @@
                         "satz":
                           {
                             "de": "1815: Der Deutsche Bund besteht aus knapp 40 Staaten, darunter Österreich, Preußen und Bayern. In Frankfurt tagt die Bundesversammlung.",
-                            "en": "1815: the German Confederation has almost 40 states, among them Austria, Prussia and Bavaria. Its assembly meets in Frankfurt.",
+                            "en": "1815: the German Confederation has almost 40 states, among them Austria, Prussia and Bavaria. Its Federal Assembly meets in Frankfurt.",
                           },
                       },
                     ],
@@ -100,14 +121,6 @@
                 },
             },
             {
-              "type": "text",
-              "text":
-                {
-                  "de": "Die Karte zeigt das Gebiet des Bundes, vereinfacht. Österreich und Preußen sind die größten Staaten. Preußen liegt in zwei getrennten Teilen: im Westen (Rheinland) und im Osten. Die Namen und die Farben stehen in der Legende unter der Karte.",
-                  "en": "The map shows the area of the confederation, simplified. Austria and Prussia are the largest states. Prussia lies in two separate parts: in the west (Rhineland) and in the east. Names and colours are in the key under the map.",
-                },
-            },
-            {
               "type": "note",
               "title": { "de": "Merke", "en": "Remember" },
               "blocks":
@@ -116,8 +129,8 @@
                     "type": "text",
                     "text":
                       {
-                        "de": "Der Deutsche Bund war **kein Nationalstaat** (ein Staat, in dem eine Nation zusammenlebt). Er sicherte die Macht der Fürsten. Wer sich einen gemeinsamen Staat wünschte, wurde enttäuscht.",
-                        "en": "The German Confederation was **not a nation state** (a state in which a nation lives together). It secured the power of the princes. People who wished for a shared state were disappointed.",
+                        "de": "Der Deutsche Bund war **kein Nationalstaat**, also kein gemeinsamer Staat für die Menschen einer Nation. Er sicherte die Macht der Fürsten.",
+                        "en": "The German Confederation was **not a nation state**, that is, not one shared state for the people of a nation. It secured the power of the princes.",
                       },
                   },
                 ],
@@ -143,27 +156,27 @@
                   {
                     "text":
                       {
+                        "de": "Frankreich unter den Siegern aufteilen, damit es nie wieder angreifen kann",
+                        "en": "divide France among the victors so that it can never attack again",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Frankreich blieb als Staat bestehen und bekam wieder einen König. Die Fürsten wollten ein Gleichgewicht.",
+                        "en": "France remained a state and got a king again. The princes wanted a balance.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
                         "de": "Die alte Ordnung der Fürsten sichern und neue Kriege verhindern",
                         "en": "secure the princes' old order and prevent new wars",
                       },
                     "correct": true,
                     "info":
                       {
-                        "de": "Nach den Kriegen sollte Europa stabil werden.",
-                        "en": "After the wars Europe was to become stable.",
-                      },
-                  },
-                  {
-                    "text":
-                      {
-                        "de": "Die Ideen der Französischen Revolution in Europa verbreiten",
-                        "en": "spread the ideas of the French Revolution across Europe",
-                      },
-                    "correct": false,
-                    "info":
-                      {
-                        "de": "Die Fürsten wollten diese Ideen gerade zurückdrängen.",
-                        "en": "The princes wanted to push these ideas back.",
+                        "de": "Nach Revolution und Krieg wollten die Fürsten Ruhe und ihre Throne behalten.",
+                        "en": "After revolution and war the princes wanted calm and wanted to keep their thrones.",
                       },
                   },
                   {
@@ -174,26 +187,29 @@
                       },
                     "correct": false,
                     "info":
-                      { "de": "Nationen spielten für sie keine Rolle.", "en": "Nations played no role for them." },
+                      {
+                        "de": "Sprachen und Völker waren für die Fürsten nicht der Maßstab.",
+                        "en": "Languages and peoples were not the yardstick for the princes.",
+                      },
                   },
                   {
                     "text":
                       {
-                        "de": "Ein Bündnis der Völker mit gewählten Vertretern gründen",
-                        "en": "found an alliance of peoples with elected representatives",
+                        "de": "Den Bürgern als Dank für ihren Einsatz im Krieg mehr Mitbestimmung geben",
+                        "en": "give citizens more say as thanks for their efforts in the war",
                       },
                     "correct": false,
                     "info":
                       {
-                        "de": "Es tagten Fürsten und Minister, keine Gewählten.",
-                        "en": "Princes and ministers met, not elected delegates.",
+                        "de": "Den Fürsten ging es darum, ihre Macht zu sichern, nicht darum, sie zu teilen.",
+                        "en": "The princes aimed to secure their power, not to share it.",
                       },
                   },
                 ],
               "explanation":
                 {
-                  "de": "Nach den Kriegen sollte Europa stabil werden.",
-                  "en": "After the wars Europe was to become stable.",
+                  "de": "Die Fürsten hatten Revolution und Kriege erlebt. Deshalb wollten sie die alte Ordnung sichern und neue Kriege verhindern.",
+                  "en": "The princes had been through revolution and wars. That is why they wanted to secure the old order and prevent new wars.",
                 },
               "hint": { "de": "Die drei Ideen der Fürsten helfen.", "en": "The three ideas of the princes help." },
             },
@@ -208,8 +224,8 @@
               "answer": false,
               "explanation":
                 {
-                  "de": "Er war ein loser Bund; es gab nur die Gesandten der Fürsten in Frankfurt.",
-                  "en": "It was a loose union; there were only the envoys of the princes in Frankfurt.",
+                  "de": "Der Deutsche Bund war nur ein lockerer Zusammenschluss. Er hatte keine eigene Regierung; in Frankfurt trafen sich die Gesandten der Fürsten.",
+                  "en": "The German Confederation was only a loose union. It had no government of its own; the princes' envoys met in Frankfurt.",
                 },
             },
             {
@@ -229,27 +245,31 @@
             {
               "type": "matching",
               "id": "k1-wk-ideen",
-              "text": { "de": "Ordne jede Idee ihrer Bedeutung zu.", "en": "Match each idea with its meaning." },
+              "text": { "de": "Welches Beispiel passt zu welcher Idee?", "en": "Which example fits which idea?" },
               "pairs":
                 [
                   {
                     "left": { "de": "Legitimität", "en": "Legitimacy" },
                     "right":
                       {
-                        "de": "Die alten Herrscher bekommen ihre Throne zurück.",
-                        "en": "The old rulers get their thrones back.",
+                        "de": "Eine Königsfamilie, die Napoleon vertrieben hatte, regiert wieder.",
+                        "en": "A royal family that Napoleon had driven out rules again.",
                       },
                   },
                   {
                     "left": { "de": "Gleichgewicht", "en": "Balance" },
-                    "right": { "de": "Keine Macht soll zu stark werden.", "en": "No power may grow too strong." },
+                    "right":
+                      {
+                        "de": "Die Mächte verhindern, dass ein Staat alle Nachbarn besiegen kann.",
+                        "en": "The powers stop any one state from being able to defeat all its neighbours.",
+                      },
                   },
                   {
                     "left": { "de": "Solidarität der Fürsten", "en": "Solidarity of the princes" },
                     "right":
                       {
-                        "de": "Fürsten helfen sich gegen Aufstände.",
-                        "en": "Princes help each other against uprisings.",
+                        "de": "Bürger erheben sich, und ein fremder Herrscher schickt Soldaten zu Hilfe.",
+                        "en": "Citizens rise up, and a foreign ruler sends soldiers to help.",
                       },
                   },
                 ],
@@ -257,8 +277,8 @@
                 [{ "de": "Jedes Volk bekommt einen eigenen Staat.", "en": "Every people gets a state of its own." }],
               "explanation":
                 {
-                  "de": "Alle drei dienen der Ruhe und der alten Ordnung.",
-                  "en": "All three serve calm and the old order.",
+                  "de": "Alle drei Ideen sollten für Ruhe sorgen und die alte Ordnung schützen.",
+                  "en": "All three ideas were meant to keep the peace and protect the old order.",
                 },
             },
           ],
