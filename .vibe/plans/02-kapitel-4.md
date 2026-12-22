@@ -4,7 +4,7 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: explore
+phase: plan
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -34,7 +34,8 @@ Lernende beschreiben, wie Frauen im Kaiserreich für ihre Rechte kämpften und w
 - Kapitel `gleiche-rechte` mit drei Seiten: `start` (Wiederholung `menschenrechte-1789`, `juden-im-mittelalter`, Leitfrage, Zeitstrahl, Hinweis zu Judenhass), `frauenbewegung`, `juden-im-19-jahrhundert`. Grund: eine Seite je Kompetenz, Wiederholung statt Nachbau.
 - Historische Personen und Wortlaute nur im Original aus `vorgaben/bilder` und `texte.yaml` (Nachtrag 4+5, Bilder-Session). Grund: keine Zitate aus dem Gedächtnis.
 - Waage bekommt die dritte Frage „Freiheit für wen?“ (`images/waage-4.svg`, eigene Zeichnung).
-- Kein `scope`, keine Selbsteinschätzung in dieser Runde (wie im ersten Plan).
+- `scope` auf jeder neuen Seite und Kapitel 4 im app-weiten `scope`, weil Kapitel 1–3 es seit Nachtrag 6 haben. Keine Selbsteinschätzung (wie im ersten Plan).
+- Sprache nach Nachtrag 6, ein Subagent baut das Kapitel, frische Prüfer (Nachtrag 7).
 - Rückfragen: Der Auftrag kommt vom Orchestrator; Checkpoints gehen an den Menschen.
 
 ## Notes
@@ -66,8 +67,9 @@ Lernende beschreiben, wie Frauen im Kaiserreich für ihre Rechte kämpften und w
 - [x] Write under "Notes" the didactic approach per competency and the scope (in, out, data range).
 - [x] (skipped: Kapitel 4 nutzt die Muster des Leitfadens (Quellenkärtchen, Zuordnen, Ordnen, Urteil mit Waage); nichts Neues) The increment needs a kind of content the guide does not cover (a new page structure, screen, component or kind
       of exercise): load skills `lernapps-explainer-design` and `lernapps-exercise-patterns`. Else skip this task.
-- [ ] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
+- [x] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
       scope, every "(guess)", the sources and what is unchecked. Stop and wait. Changes: change them, then ask again.
+      Creator: Ja.
 
 ### Answers
 
@@ -82,24 +84,25 @@ Lernende beschreiben, wie Frauen im Kaiserreich für ihre Rechte kämpften und w
 
 ### Tasks
 
-- [ ] Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
+- [x] Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
       order, one call each: `npx --no -- lernapps plan add --at slices "<task>"`. Say in each which sub-agent may
       write it in parallel, if any.
-- [ ] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
+- [x] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
       `lernapps-explainer-design` says, and say why the guide's patterns do not fit.
-- [ ] Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
+- [x] (skipped: keine neue Komponente oder Übungsform) Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
+- [x] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
       what is new. At most 2 questions.
 - [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
 
 ### Content method
 
-<!-- One line each: the guide's patterns, figures and components used, and where; anything new, what it does and
-cannot. Something new goes into the guide in the slice that adds it. -->
-<!-- An explainer: per figure, model and component its learning action in two to four sentences
-(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
-page, which a link. -->
+- `start`: Wiederholung (`menschenrechte-1789`, `juden-im-mittelalter`, höchstens zwei Übungen), Leitfrage „Freiheit für wen?“, `ZeitstrahlAnzeige` 1849–1918 mit Ausschnitt, ein Satz Hinweis zu Judenfeindschaft. Lernhandlung am Zeitstrahl: die Ereignisse beider Gruppen zeitlich einordnen.
+- `frauenbewegung`: Erklärung mit Lage, Zielen und Antrieb (Frauen, Gegner); Quellenkärtchen und Originalbilder (Otto-Peters, Dohm, Frauen-Zeitung); mindestens vier steigende Übungen.
+- `juden-im-19-jahrhundert`: Weg zur Gleichstellung und neuer Judenhass, Stimme eines Betroffenen neben der als Täterquelle eingeordneten; Bilder (Riesser, Neue Synagoge, Nadyr-Flugschrift); Übungen ohne Rollenspiel.
+- Kapitelende: Urteil mit der Waage (`images/waage-4.svg`) und offene Aufgabe zu Lage und Motiven, mit der zweiten Frage „Was hätte sich von außen ändern müssen …?“, Musterantwort und Quellverweisen.
+- Keine neue Komponente und keine neue Übungsform, darum keine Skizze.
+- Vorkenntnisse: `menschenrechte-1789` und `juden-im-mittelalter` bekommen die Wiederholung auf `start`; `reichsgruendung-1871` wird verlinkt (Kapitel 3).
 
 ## Code
 
@@ -120,7 +123,9 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: slices: one per competency, as written in Plan -->
+- [ ] Slice frauenbewegung: Kapitel gleiche-rechte mit start und Seite frauenbewegung aus dem Vorbau, nach Nachträgen 6 und 7 (Musterseite). Ein Subagent für dieses Kapitel.
+- [ ] Slice juden-im-19-jahrhundert: zweite Seite, offene Aufgabe am Kapitelende, Waage. Derselbe Kapitel-Subagent, nacheinander.
+<!-- tasks: slices (2 added): one per competency, as written in Plan -->
 - [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
 - [ ] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
