@@ -72,8 +72,8 @@
               "type": "text",
               "text":
                 {
-                  "de": "Welche Gebiete gehörten zum Bund, und wie groß waren sie? Die Karte zeigt es vereinfacht. Österreich und Preußen waren die größten Staaten. Preußen lag in zwei getrennten Teilen: im Westen (Rheinland) und im Osten. Namen und Farben erklärt die Legende unter der Karte.",
-                  "en": "Which areas belonged to the confederation, and how large were they? The map shows this in simplified form. Austria and Prussia were the largest states. Prussia lay in two separate parts: in the west (Rhineland) and in the east. The key under the map explains names and colours.",
+                  "de": "Welche Gebiete gehörten zum Bund, und wie groß waren sie? Die Karte zeigt es vereinfacht: Jedes Gebiet hat eine Farbe und ein Muster, Punkte stehen für Städte. Die Liste darunter sagt, welches Gebiet wie aussieht. Auf schmalen Bildschirmen stehen in der Karte nur Buchstaben, die Namen in der Liste. Anklicken musst du hier nichts. Österreich und Preußen waren die größten Staaten. Preußen lag in zwei getrennten Teilen: im Westen (Rheinland) und im Osten.",
+                  "en": "Which areas belonged to the confederation, and how large were they? The map shows this in simplified form: each area has a colour and a pattern, dots stand for towns. The list below tells you which area looks how. On narrow screens the map shows only letters and the list gives the names. There is nothing to click here. Austria and Prussia were the largest states. Prussia lay in two separate parts: in the west (Rhineland) and in the east.",
                 },
             },
             {
@@ -91,7 +91,7 @@
                         "id": "bund1815",
                         "name": { "de": "Deutscher Bund 1815", "en": "German Confederation 1815" },
                         "gebiete": ["bund", "preussen-o", "preussen-w", "oesterreich", "bayern"],
-                        "orte": ["wien", "berlin", "frankfurt", "muenchen"],
+                        "orte": ["wien", "frankfurt"],
                         "satz":
                           {
                             "de": "1815: Der Deutsche Bund besteht aus knapp 40 Staaten, darunter Österreich, Preußen und Bayern. In Frankfurt tagt die Bundesversammlung.",
@@ -105,7 +105,7 @@
                       "gebiete": { "de": "Gebiete:", "en": "Areas:" },
                       "orte": { "de": "Orte:", "en": "Places:" },
                       "neu": { "de": "neu", "en": "new" },
-                      "neuLegende": { "de": "Neu:", "en": "New:" },
+                      "neuLegende": { "de": "neu dabei", "en": "newly added" },
                       "schmal":
                         {
                           "de": "Die Kürzel stehen in der Karte, die Namen in der Liste.",

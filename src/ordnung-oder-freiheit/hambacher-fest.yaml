@@ -55,7 +55,10 @@
             {
               "type": "text",
               "text":
-                { "de": "Wo lag das Schloss? Die Karte zeigt es.", "en": "Where was the castle? The map shows it." },
+                {
+                  "de": "Such auf der Karte den Punkt: Dort steht das Hambacher Schloss, in der Pfalz.",
+                  "en": "Find the dot on the map: that is where Hambach Castle stands, in the Palatinate.",
+                },
             },
             {
               "type": "vue-component",
@@ -72,7 +75,7 @@
                         "id": "hambach",
                         "name": { "de": "Hambacher Fest 1832", "en": "Hambach Festival 1832" },
                         "gebiete": ["bund", "bayern"],
-                        "orte": ["hambach", "frankfurt", "muenchen"],
+                        "orte": ["hambach"],
                         "satz":
                           {
                             "de": "1832: Das Hambacher Schloss liegt in der Pfalz, im Westen des Deutschen Bundes.",
@@ -86,7 +89,7 @@
                       "gebiete": { "de": "Gebiete:", "en": "Areas:" },
                       "orte": { "de": "Orte:", "en": "Places:" },
                       "neu": { "de": "neu", "en": "new" },
-                      "neuLegende": { "de": "Neu:", "en": "New:" },
+                      "neuLegende": { "de": "neu dabei", "en": "newly added" },
                       "schmal":
                         {
                           "de": "Die Kürzel stehen in der Karte, die Namen in der Liste.",
@@ -154,8 +157,8 @@
               "type": "text",
               "text":
                 {
-                  "de": "Ein bekanntes Lied fasst ähnliche Ziele in Worte. Taugt es als Quelle für das Fest? Das Quellenkärtchen hilft dir beim Prüfen.",
-                  "en": "A well-known song puts similar aims into words. Is it a good source for the festival? The source card helps you check.",
+                  "de": "Ein bekanntes Lied fasst ähnliche Ziele in Worte. Taugt es als Quelle für das Fest? Das Quellenkärtchen hilft dir beim Prüfen: eine kleine Tabelle mit Fragen an die Quelle und den Antworten daneben. Ein „Überrest“ ist in der Zeit selbst entstanden. Eine „Tradition“ will Späteren davon berichten.",
+                  "en": "A well-known song puts similar aims into words. Is it a good source for the festival? The source card helps you check. It is a small table with questions about the source and the answers next to them. “Remains” come from the time itself. A “tradition” is meant to tell later people about it.",
                 },
             },
             {
@@ -199,10 +202,10 @@
                     },
                   ],
                   [
-                    { "de": "Gleichzeitig zum Fest?", "en": "At the same time as the festival?" },
+                    { "de": "Überrest oder Tradition?", "en": "Remains or tradition?" },
                     {
-                      "de": "Nein, neun Jahre später entstanden; es zeigt die Ziele der Bewegung, ist aber kein Zeugnis des Festes",
-                      "en": "No, written nine years later; it shows the movement's aims but is no witness of the festival",
+                      "de": "Überrest von 1841: Das Lied zeigt Ziele der Bewegung, berichtet aber nicht vom Fest",
+                      "en": "Remains from 1841: the song shows the movement's aims but does not report on the festival",
                     },
                   ],
                 ],
@@ -258,8 +261,8 @@
               "type": "text",
               "text":
                 {
-                  "de": "Wie viel war 1832 von Einheit und Freiheit erreicht? Das zeigt die Waage.",
-                  "en": "How much unity and freedom had been achieved by 1832? The scales show it.",
+                  "de": "Wie viel war 1832 von Einheit und Freiheit erreicht? Das zeigt die Waage. Links hängt die Schale E für Einheit, rechts die Schale F für Freiheit. Was erreicht ist, liegt als Stein in der Schale, und die schwerere Schale hängt tiefer. Unter dem Bild erklären zwei Zeilen E und F. Anklicken musst du nichts.",
+                  "en": "How much unity and freedom had been achieved by 1832? The scales show it. The left pan E stands for unity, the right pan F for freedom. What has been achieved lies in a pan as a stone, and the heavier pan hangs lower. Two lines below the picture explain E and F. There is nothing to click.",
                 },
             },
             {

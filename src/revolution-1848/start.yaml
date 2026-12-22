@@ -27,8 +27,8 @@ blocks:
           en: "**Key question: Why did the revolution of 1848/49 fail, and what remained of it?**"
       - type: text
         text:
-          de: Wann war diese Revolution, und was geschah davor? Das zeigt der Zeitstrahl.
-          en: When was this revolution, and what happened before it? The timeline shows you.
+          de: Suche auf dem Zeitstrahl, was vor dieser Revolution geschah.
+          en: Find on the timeline what happened before this revolution.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -93,7 +93,7 @@ blocks:
               de: "Davor schon eingetragen:"
               en: "Already marked before:"
             massstab:
-              de: "Maßstab: große Zeitleiste"
+              de: "Maßstab: großer Zeitstrahl"
               en: "Scale: big timeline"
             kaestchen:
               de: Ein Kästchen ist ein Jahrzehnt.
@@ -121,10 +121,10 @@ blocks:
         text:
           de:
             "**Was ist eine Revolution?** Eine Revolution stürzt eine Ordnung oder verändert sie grundlegend, oft mit Gewalt.
-            Du kannst bei einer Revolution schon Ursachen, Anlass und Folgen unterscheiden."
+            Du kannst bei einer Revolution schon Ursachen, Anlass und Folgen unterscheiden. Ursachen wirken schon lange vorher, der Anlass löst den Aufstand aus, Folgen sind das, was danach kommt."
           en:
             "**What is a revolution?** A revolution overthrows an order or changes it fundamentally, often with violence. You
-            can already tell apart the causes, the trigger and the consequences of a revolution."
+            can already tell apart the causes, the trigger and the consequences of a revolution. Causes are at work long before, the trigger sets off the uprising, consequences are what comes afterwards."
       - type: single-choice
         id: k2-start-anlass
         text:

@@ -88,8 +88,8 @@ Blöcke der Plattform, keine eigene Übungskomponente.
 - **Schaubild** `SchaubildAnzeige` (G-03, Kopie aus geschichte-absolutismus, Commit 7d5f5a6) für die Verfassung 1871 in
   `kaiserreich/verfassung-des-kaiserreichs.yaml`.
 - **Waage „Einheit – Freiheit“:** `labelled-figure` mit `images/waage-1.svg`, `waage-2.svg`, `waage-3.svg` (eigene
-  Zeichnung, CC0-1.0), Text nur in den Labels. Kapitel 1 und 2 beide Schalen leer (gestrichelt), Kapitel 3 Einheit
-  schwer, Freiheit leicht. Kapitel 4 (`waage-4.svg`, am Ende von `juden-im-19-jahrhundert`) stellt die
+  Zeichnung, CC0-1.0), Text nur in den Labels. Kapitel 1 beide Schalen leer, Kapitel 2 nur gestrichelte Umrisse
+  (Pläne, aus denen nichts wurde), Kapitel 3 Einheit schwer, Freiheit leicht. Kapitel 4 (`waage-4.svg`, am Ende von `juden-im-19-jahrhundert`) stellt die
   dritte Frage „Freiheit für wen?“; zwei gestrichelte Kreise stehen für Frauen und Juden.
 - **Kapitel 4, Originale:** Porträts Louise Otto-Peters, Hedwig Dohm, Gabriel Riesser; Titelseite der „Frauen-Zeitung“
   (CC BY-SA 4.0, Urheber nennen); Neue Synagoge Berlin 1878; Titelblatt von Nadyrs offenem Brief. Wortlaute nur aus
@@ -101,6 +101,24 @@ Blöcke der Plattform, keine eigene Übungskomponente.
   mit Nachweis aus `vorgaben/bilder/` (Bilder-Session); bis zur Lieferung stehen dort nur Text und Kärtchen. Gezeichnete
   Figuren als historische Personen sind nicht erlaubt; eigene SVG nur für Waage, Schaubild, Karte, Zeitstrahl, erfundene Figuren.
 - Jedes Bild: `alt` beschreibt, `caption` sagt, worauf man achtet; `source` und `licence` (CC0-1.0, eigene Zeichnung).
+
+## Komponenten
+
+Die Seite, auf der eine Komponente zum ersten Mal vorkommt, hat eine kleine Szene: was man sieht, was man bedienen
+kann. Spätere Seiten nennen nur die Aufgabe. Ein neues Element (Knöpfe, Randmarke, gestrichelter Umriss) wird dort
+erklärt, wo es zuerst erscheint. Nichts zeigen, was die Seite nicht braucht (Orte, Verben, Legendeneinträge).
+
+| Name | Einführung | Bedienung | Begriffe | Beschriftungen |
+|---|---|---|---|---|
+| Zeitstrahl (`ZeitstrahlAnzeige`) | `ordnung-oder-freiheit/start` | keine, nur ansehen | Balken, Ausschnitt, Ereignis | „Maßstab: großer Zeitstrahl“, „Ausschnitt“, „Eingetragen:“, „Davor schon eingetragen:“; Ereignisnamen ohne unerklärte Fachwörter |
+| Karte (`KarteAnzeige`) | `ordnung-oder-freiheit/wiener-kongress`; Knöpfe auf `revolution-1848/paulskirche`, Randmarke auf `kaiserreich/reichsgruendung-1871` | zwei Stände: Knopf über der Karte antippen (Pfeiltasten) | Gebiet, Farbe und Muster, Punkt = Ort, Liste, Stand | „Stand der Karte“, „Gebiete:“, „Orte:“, „neu dabei“ (dicker Rand, nur bei zeitlicher Folge) |
+| Schaubild (`SchaubildAnzeige`) | `kaiserreich/verfassung-des-kaiserreichs` | keine, nur ansehen | Kasten, Pfeil, Legende | „Schaubild: …“, „Die Pfeile als Sätze:“, „Volk“, „Amt“, „Versammlung“, „Herrscher“ |
+| Waage (`labelled-figure`, `waage-*.svg`) | `ordnung-oder-freiheit/hambacher-fest`; gestrichelte Umrisse auf `revolution-1848/scheitern-1848`, Kreise auf `gleiche-rechte/juden-im-19-jahrhundert` | keine, nur ansehen | Schale, Stein | „Die Waage „Einheit – Freiheit“ …“, E = Einheit, F = Freiheit |
+| Quellenkärtchen (`table`) | `ordnung-oder-freiheit/hambacher-fest` | keine, nur lesen | Quelle, Überrest, Tradition (auf jeder Seite erklärt) | „Was?“, „Wer?“, „Wann?“, „Für wen?“, „Warum?“, „Überrest oder Tradition?“ |
+
+- Karte: Stehen zwei Lösungen nebeneinander (keine Zeitfolge), steht der größere Stand zuerst, damit nichts als „neu“
+  markiert wird. Am Handy stehen keine Ortsnamen in der Karte: höchstens die Orte eintragen, die der Text braucht.
+- Schaubild: Kastenzeilen höchstens etwa 25 Zeichen, sonst laufen sie am Desktop über; Pfeile nicht kreuzen.
 
 ## Sources
 
@@ -133,3 +151,4 @@ Blöcke der Plattform, keine eigene Übungskomponente.
 - In `matching` müssen die rechten Einträge verschieden sein (der Build lehnt doppelte ab).
 - Fahnen im Kaiserreich sind Schwarz-Weiß-Rot, nicht Schwarz-Rot-Gold (Gold gehört zur Nationalbewegung und zu 1848/49).
 - Falsche Optionen gleich lang und als typische Fehlvorstellungen schreiben; Wahr/Falsch ohne Signalwörter wie „ganz“, „völlig“.
+- Eine Übung zielt nur auf einen Fehler, den die Seite (oder ihre Wiederholung) vorher erklärt hat.

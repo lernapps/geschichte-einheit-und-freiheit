@@ -420,8 +420,8 @@
                 },
               "caption":
                 {
-                  "de": "Die Waage „Einheit – Freiheit“ mit der Frage „Freiheit für wen?“",
-                  "en": 'The scales "unity – freedom" with the question "freedom for whom?"',
+                  "de": "Die Waage „Einheit – Freiheit“ für das Kaiserreich mit der Frage „Freiheit für wen?“",
+                  "en": 'The scales "unity – freedom" for the empire with the question "freedom for whom?"',
                 },
               "legend": true,
               "source": { "de": "eigene Zeichnung", "en": "own drawing" },
@@ -431,13 +431,13 @@
                   {
                     "marker": "E",
                     "x": 22,
-                    "y": 82,
+                    "y": 91,
                     "text": { "de": "Einheit: ein gemeinsames Reich", "en": "Unity: one shared empire" },
                   },
                   {
                     "marker": "F",
                     "x": 78,
-                    "y": 71,
+                    "y": 68,
                     "text":
                       {
                         "de": "Freiheit: begrenzt und nicht für alle gleich",
@@ -446,13 +446,13 @@
                   },
                   {
                     "marker": "1",
-                    "x": 39,
+                    "x": 40,
                     "y": 95,
                     "text": { "de": "Frauen: kein Wahlrecht bis 1918", "en": "Women: no vote until 1918" },
                   },
                   {
                     "marker": "2",
-                    "x": 61,
+                    "x": 60,
                     "y": 95,
                     "text":
                       {
@@ -496,9 +496,9 @@
                   },
                   {
                     "de": "Der Norddeutsche Bund hebt die Beschränkungen auf",
-                    "en": "the North German Confederation abolishes the restrictions",
+                    "en": "The North German Confederation abolishes the restrictions",
                   },
-                  { "de": "Das Gesetz gilt im ganzen Kaiserreich", "en": "the law applies in the whole empire" },
+                  { "de": "Das Gesetz gilt im ganzen Kaiserreich", "en": "The law applies in the whole empire" },
                 ],
               "explanation":
                 {

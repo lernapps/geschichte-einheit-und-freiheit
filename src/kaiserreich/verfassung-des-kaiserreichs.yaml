@@ -56,8 +56,8 @@
               "type": "text",
               "text":
                 {
-                  "de": "Wer bestimmte über wen? Das Schaubild zeigt, wer wen ernennt oder wählt und wer Gesetze macht. Darunter stehen die Erklärungen.",
-                  "en": "Who had power over whom? The diagram shows who appoints or elects whom and who makes laws. The explanations follow below.",
+                  "de": "Wer bestimmte über wen? Das Schaubild zeigt es: Jeder Kasten ist eine Person, ein Amt, eine Versammlung oder eine Gruppe. Farbe und Rand zeigen die Art, die Legende darunter nennt sie. Die Pfeile sagen, wer mit wem was tut. Unter „Die Pfeile als Sätze“ steht jeder Pfeil noch einmal ausgeschrieben. Auf schmalen Bildschirmen stehen die Kästen ohne Pfeile untereinander, dann liest du die Sätze. Anklicken musst du nichts.",
+                  "en": "Who had power over whom? The diagram shows it: each box is a person, an office, an assembly or a group. Colour and border show the kind, and the key below names it. The arrows say who does what to whom. Under “The arrows as sentences” each arrow is written out again. On narrow screens the boxes are stacked without arrows, so read the sentences. There is nothing to click.",
                 },
             },
             {
@@ -72,11 +72,7 @@
                         "art": "herrscher",
                         "platz": "oben",
                         "name": { "de": "Kaiser", "en": "Emperor" },
-                        "zeile":
-                          {
-                            "de": "König von Preußen, Oberbefehl über das Heer",
-                            "en": "King of Prussia, commands the army",
-                          },
+                        "zeile": { "de": "König von Preußen, Heer", "en": "King of Prussia, army" },
                         "satzVon": { "de": "Der Kaiser", "en": "The emperor" },
                         "satzNach": { "de": "den Kaiser", "en": "the emperor" },
                       },
@@ -85,36 +81,32 @@
                         "art": "amt",
                         "platz": "mitte",
                         "name": { "de": "Reichskanzler", "en": "Chancellor" },
-                        "zeile": { "de": "nur dem Kaiser verantwortlich", "en": "answerable only to the emperor" },
+                        "zeile": { "de": "dem Kaiser verantwortlich", "en": "answers to the emperor" },
                         "satzVon": { "de": "Der Reichskanzler", "en": "The chancellor" },
                         "satzNach": { "de": "den Reichskanzler", "en": "the chancellor" },
                       },
                       {
                         "id": "bundesrat",
                         "art": "versammlung",
-                        "platz": "links",
+                        "platz": "unten-links",
                         "name": { "de": "Bundesrat", "en": "Federal Council" },
-                        "zeile": { "de": "Vertreter der Fürsten", "en": "representatives of the princes" },
+                        "zeile": { "de": "Vertreter der Fürsten", "en": "delegates of princes" },
                         "satzVon": { "de": "Der Bundesrat", "en": "The Federal Council" },
                         "satzNach": { "de": "den Bundesrat", "en": "the Federal Council" },
                       },
                       {
                         "id": "reichstag",
                         "art": "versammlung",
-                        "platz": "rechts",
+                        "platz": "unten-rechts",
                         "name": { "de": "Reichstag", "en": "Reichstag" },
-                        "zeile":
-                          {
-                            "de": "vom Volk gewählt (fast alle Männer ab 25)",
-                            "en": "elected by the people (almost all men from 25)",
-                          },
+                        "zeile": { "de": "vom Volk gewählt", "en": "elected by the people" },
                         "satzVon": { "de": "Der Reichstag", "en": "The Reichstag" },
                         "satzNach": { "de": "den Reichstag", "en": "the Reichstag" },
                       },
                       {
                         "id": "volk",
                         "art": "volk",
-                        "platz": "unten",
+                        "platz": "rechts",
                         "name": { "de": "Wähler", "en": "Voters" },
                         "zeile": { "de": "fast alle Männer ab 25", "en": "almost all men from 25" },
                         "satzVon": { "de": "Die Wähler", "en": "The voters" },
@@ -145,11 +137,6 @@
                         "id": "waehlt",
                         "text": { "de": "wählt", "en": "elects" },
                         "mehr": { "de": "wählen", "en": "elect" },
-                      },
-                      {
-                        "id": "beraet",
-                        "text": { "de": "berät", "en": "advises" },
-                        "mehr": { "de": "beraten", "en": "advise" },
                       },
                       {
                         "id": "beschliesst",

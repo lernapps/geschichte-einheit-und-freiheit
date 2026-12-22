@@ -114,8 +114,8 @@ blocks:
             and **black-red-gold** remained as a symbol. Many democrats fled for fear of persecution, for example to America."
       - type: text
         text:
-          de: Was hatte die Revolution 1849 bei Einheit und Freiheit erreicht? Das zeigt die Waage.
-          en: What had the revolution achieved for unity and freedom by 1849? The scales show it.
+          de: Was hatte die Revolution 1849 bei Einheit und Freiheit erreicht? Lies es an der Waage ab. Gestrichelte Umrisse sind Pläne, aus denen nichts wurde.
+          en: What had the revolution achieved for unity and freedom by 1849? Read it from the scales. Dashed outlines are plans that came to nothing.
       - type: labelled-figure
         image: images/waage-2.svg
         alt:
@@ -124,8 +124,8 @@ blocks:
             Freiheit."
           en: "A balance with two pans at the same height. Both hold only dashed outlines: unity on the left, freedom on the right."
         caption:
-          de: "Die Waage „Einheit – Freiheit“: Das Reich kam nicht zustande, und die Grundrechte wurden 1851 aufgehoben."
-          en: 'The scales "unity – freedom": the empire never came into being, and the basic rights were abolished in 1851.'
+          de: "Die Waage „Einheit – Freiheit“ 1849: Das Reich kam nicht zustande, und die Grundrechte wurden 1851 aufgehoben."
+          en: 'The scales "unity – freedom" in 1849: the empire never came into being, and the basic rights were abolished in 1851.'
         legend: true
         source:
           de: eigene Zeichnung
@@ -279,8 +279,8 @@ blocks:
         distractors:
           - de: Seit 1849 überall dauerhaft geltendes Recht
             en: permanent law everywhere from 1849
-          - de: Die Farben des Kaiserreichs von 1871
-            en: the colours of the empire of 1871
+          - de: Die Fahne eines gemeinsamen Reiches seit 1849
+            en: the flag of a shared empire from 1849
           - de: Ministerämter in der preußischen Regierung
             en: ministerial posts in the Prussian government
         explanation:

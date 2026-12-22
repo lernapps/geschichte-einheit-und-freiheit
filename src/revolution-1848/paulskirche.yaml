@@ -95,11 +95,11 @@ blocks:
           de:
             "**Streit um die Grenzen:** Zu Österreich gehörten auch viele Gebiete, in denen kaum Deutsche lebten, zum Beispiel
             Ungarn. Wer sollte also zum Reich gehören? Die Abgeordneten stritten über eine „großdeutsche“ und eine „kleindeutsche“
-            Lösung. Die Karte zeigt, welche Gebiete jeweils dazugehört hätten."
+            Lösung. Die Karte zeigt, welche Gebiete jeweils dazugehört hätten. Tippe über der Karte auf „Großdeutsch“ oder „Kleindeutsch“ und vergleiche."
           en:
             '**Dispute over borders:** Austria also included many areas where hardly any Germans lived, for example Hungary.
             So who was to belong to the empire? The delegates argued about a "greater German" and a "Lesser German" (kleindeutsch)
-            solution. The map shows which areas each would have included.'
+            solution. The map shows which areas each would have included. Tap "Greater German" or "Lesser German" above the map and compare.'
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -111,18 +111,6 @@ blocks:
             data: deutschland-orte
           start: klein
           staende:
-            - id: klein
-              name:
-                de: Kleindeutsch
-                en: Lesser German (kleindeutsch)
-              gebiete:
-                - reich-klein
-              orte:
-                - frankfurt
-                - berlin
-              satz:
-                de: "Kleindeutsche Lösung: ein Reich ohne Österreich, mit Preußen an der Spitze."
-                en: "Lesser German (kleindeutsch) solution: an empire without Austria, led by Prussia."
             - id: gross
               name:
                 de: Großdeutsch
@@ -136,6 +124,18 @@ blocks:
               satz:
                 de: "Großdeutsche Lösung: ein Reich mit den Gebieten Österreichs, die zum Deutschen Bund gehörten."
                 en: "Greater German solution: an empire with the Austrian lands that belonged to the German Confederation."
+            - id: klein
+              name:
+                de: Kleindeutsch
+                en: Lesser German (kleindeutsch)
+              gebiete:
+                - reich-klein
+              orte:
+                - frankfurt
+                - berlin
+              satz:
+                de: "Kleindeutsche Lösung: ein Reich ohne Österreich, mit Preußen an der Spitze."
+                en: "Lesser German (kleindeutsch) solution: an empire without Austria, led by Prussia."
           texte:
             staende:
               de: Stand der Karte
@@ -150,8 +150,8 @@ blocks:
               de: neu
               en: new
             neuLegende:
-              de: "Neu:"
-              en: "New:"
+              de: neu dabei
+              en: newly added
             schmal:
               de: Die Kürzel stehen in der Karte, die Namen in der Liste.
               en: The letters are in the map, the names in the list.

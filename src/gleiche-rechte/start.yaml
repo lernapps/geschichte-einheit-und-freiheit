@@ -9,8 +9,8 @@
   "recap": ["geschichte/menschenrechte-1789", "geschichte/juden-im-mittelalter"],
   "scope":
     {
-      "de": "Wiederholung: Erklärung der Menschen- und Bürgerrechte 1789 (versprach Freiheit und Gleichheit, politische Rechte vor allem für Männer); Juden im Mittelalter (lebten oft in eigenen Vierteln, wurden ausgegrenzt und verfolgt). Leitfrage des Kapitels: Freiheit für wen? Zeitstrahl: Frauen-Zeitung 1849, gleiche Rechte für Menschen jeder Religion 1869, Antisemitismus-Streit 1879, Frauenwahlrecht 1918. Hinweis: Das Kapitel handelt auch von Judenhass.",
-      "en": "Recap: Declaration of the Rights of Man and of the Citizen 1789 (promised freedom and equality, political rights mainly for men); Jews in the Middle Ages (often lived in their own quarters, were excluded and persecuted). Key question of the chapter: freedom for whom? Timeline: women's paper 1849, equal rights for people of every religion 1869, antisemitism dispute 1879, votes for women 1918. Note: the chapter also deals with hatred of Jews.",
+      "de": "Wiederholung: Erklärung der Menschen- und Bürgerrechte 1789 (versprach Freiheit und Gleichheit, politische Rechte vor allem für Männer); Juden im Mittelalter (lebten oft in eigenen Vierteln, wurden ausgegrenzt und verfolgt). Leitfrage des Kapitels: Freiheit für wen? Zeitstrahl: Frauen-Zeitung 1849, gleiche Rechte für Menschen jeder Religion 1869, Streit um Judenhass 1879, Frauenwahlrecht 1918. Hinweis: Das Kapitel handelt auch von Judenhass.",
+      "en": "Recap: Declaration of the Rights of Man and of the Citizen 1789 (promised freedom and equality, political rights mainly for men); Jews in the Middle Ages (often lived in their own quarters, were excluded and persecuted). Key question of the chapter: freedom for whom? Timeline: women's paper 1849, equal rights for people of every religion 1869, dispute over hatred of Jews 1879, votes for women 1918. Note: the chapter also deals with hatred of Jews.",
     },
   "blocks":
     [
@@ -63,8 +63,11 @@
                   "ereignisse":
                     [
                       { "name": { "de": "Frauen-Zeitung", "en": "Women's paper" }, "jahr": 1849 },
-                      { "name": { "de": "Gleiches Recht", "en": "Equal rights" }, "jahr": 1869 },
-                      { "name": { "de": "Antisemitismus-Streit", "en": "Antisemitism dispute" }, "jahr": 1879 },
+                      {
+                        "name": { "de": "Religionen gleichberechtigt", "en": "Equal rights for religions" },
+                        "jahr": 1869,
+                      },
+                      { "name": { "de": "Streit um Judenhass", "en": "Dispute over hatred of Jews" }, "jahr": 1879 },
                       { "name": { "de": "Frauenwahlrecht", "en": "Women's vote" }, "jahr": 1918 },
                     ],
                   "texte":
@@ -79,7 +82,7 @@
                       "vChr": { "de": "v. Chr.", "en": "BC" },
                       "ereignisse": { "de": "Eingetragen:", "en": "Marked:" },
                       "davor": { "de": "Davor schon eingetragen:", "en": "Already marked before:" },
-                      "massstab": { "de": "Maßstab: große Zeitleiste", "en": "Scale: big timeline" },
+                      "massstab": { "de": "Maßstab: großer Zeitstrahl", "en": "Scale: big timeline" },
                       "kaestchen": { "de": "Ein Kästchen ist ein Jahrzehnt.", "en": "One box is one decade." },
                       "satz":
                         {
@@ -91,8 +94,8 @@
                 },
               "nojs":
                 {
-                  "de": "Zeitstrahl der Neuzeit mit dem Abschnitt 1849 bis 1918: Frauen-Zeitung 1849, gleiche Rechte für Menschen jeder Religion 1869, Antisemitismus-Streit 1879, Frauen bekommen das Wahlrecht 1918. Davor: Menschenrechte 1789, Revolution 1848.",
-                  "en": "Timeline of modern times with the part 1849 to 1918: women's paper 1849, equal rights for people of every religion 1869, antisemitism dispute 1879, women get the vote 1918. Before that: human rights 1789, revolution of 1848.",
+                  "de": "Zeitstrahl der Neuzeit mit dem Abschnitt 1849 bis 1918: Frauen-Zeitung 1849, gleiche Rechte für Menschen jeder Religion 1869, Streit um Judenhass 1879, Frauen bekommen das Wahlrecht 1918. Davor: Menschenrechte 1789, Revolution 1848.",
+                  "en": "Timeline of modern times with the part 1849 to 1918: women's paper 1849, equal rights for people of every religion 1869, dispute over hatred of Jews 1879, women get the vote 1918. Before that: human rights 1789, revolution of 1848.",
                 },
             },
             {
@@ -137,16 +140,16 @@
               "type": "text",
               "text":
                 {
-                  "de": "**Menschenrechte 1789.** Ich kann erklären, was die Erklärung der Menschen- und Bürgerrechte von 1789 versprach und für wen sie damals galt.",
-                  "en": "**Human rights of 1789.** I can explain what the Declaration of the Rights of Man and of the Citizen of 1789 promised and for whom it applied at the time.",
+                  "de": "**Menschenrechte 1789.** Ich kann erklären, was die Erklärung der Menschen- und Bürgerrechte von 1789 versprach und für wen sie damals galt. Die Erklärung versprach Freiheit und Gleichheit. Wählen durften aber nur Männer.",
+                  "en": "**Human rights of 1789.** I can explain what the Declaration of the Rights of Man and of the Citizen of 1789 promised and for whom it applied at the time. The declaration promised freedom and equality. But only men were allowed to vote.",
                 },
             },
             {
               "type": "text",
               "text":
                 {
-                  "de": "**Juden im Mittelalter.** Ich kann beschreiben, wie Juden in mittelalterlichen Städten lebten und wie sie ausgegrenzt und verfolgt wurden.",
-                  "en": "**Jews in the Middle Ages.** I can describe how Jews lived in medieval towns and how they were excluded and persecuted.",
+                  "de": "**Juden im Mittelalter.** Ich kann beschreiben, wie Juden in mittelalterlichen Städten lebten und wie sie ausgegrenzt und verfolgt wurden. Für Juden galten eigene Regeln und viele Verbote. In Notzeiten wurden sie oft verfolgt.",
+                  "en": "**Jews in the Middle Ages.** I can describe how Jews lived in medieval towns and how they were excluded and persecuted. Special rules and many bans applied to Jews. In times of hardship they were often persecuted.",
                 },
             },
             {

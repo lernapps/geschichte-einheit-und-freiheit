@@ -101,7 +101,10 @@
                   [{ "de": "1884", "en": "1884" }, { "de": "Unfallversicherung", "en": "accident insurance" }],
                   [
                     { "de": "1889", "en": "1889" },
-                    { "de": "Invaliditäts- und Altersversicherung", "en": "disability and old-age insurance" },
+                    {
+                      "de": "Invaliditäts- und Altersversicherung (Invalidität: man kann dauerhaft nicht mehr arbeiten)",
+                      "en": "disability and old-age insurance (disability: being permanently unable to work)",
+                    },
                   ],
                 ],
               "header": [{ "de": "Jahr", "en": "Year" }, { "de": "Versicherung", "en": "Insurance" }],
@@ -135,7 +138,7 @@
                   {
                     "marker": "E",
                     "x": 22,
-                    "y": 82,
+                    "y": 91,
                     "text":
                       {
                         "de": "Einheit: ein Reich mit einer gemeinsamen Verfassung",
@@ -145,7 +148,7 @@
                   {
                     "marker": "F",
                     "x": 78,
-                    "y": 64,
+                    "y": 68,
                     "text":
                       {
                         "de": "Freiheit: Reichstagswahl für Männer, aber Verbote und das Sozialistengesetz",

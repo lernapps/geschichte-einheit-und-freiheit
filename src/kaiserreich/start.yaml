@@ -14,8 +14,8 @@
     ],
   "scope":
     {
-      "de": "Wiederholung: konstitutionelle Monarchie (Frankreich 1791), Antworten auf die Soziale Frage, Sozialismus und Kommunismus. Leitfrage des Kapitels: Wie wurde das Kaiserreich gegründet, und wie viel Freiheit gab es darin? Zeitstrahl: Königgrätz 1866, Reichsgründung 1871, Sozialistengesetz 1878.",
-      "en": "Recap: constitutional monarchy (France 1791), answers to the social question, socialism and communism. Key question of the chapter: how was the empire founded, and how much freedom was there in it? Timeline: Königgrätz 1866, founding of the empire 1871, Anti-Socialist Law 1878.",
+      "de": "Wiederholung: konstitutionelle Monarchie (Frankreich 1791), Antworten auf die Soziale Frage, Sozialismus und Kommunismus. Leitfrage des Kapitels: Wie wurde das Kaiserreich gegründet, und wie viel Freiheit gab es darin? Zeitstrahl: Sieg über Österreich 1866, Reichsgründung 1871, Sozialistengesetz 1878.",
+      "en": "Recap: constitutional monarchy (France 1791), answers to the social question, socialism and communism. Key question of the chapter: how was the empire founded, and how much freedom was there in it? Timeline: victory over Austria 1866, founding of the empire 1871, Anti-Socialist Law 1878.",
     },
   "blocks":
     [
@@ -45,8 +45,8 @@
               "type": "text",
               "text":
                 {
-                  "de": "Wann spielt dieses Kapitel? Das zeigt der Zeitstrahl.",
-                  "en": "When does this chapter take place? The timeline shows it.",
+                  "de": "Suche auf dem Zeitstrahl das Jahr der Reichsgründung.",
+                  "en": "Find on the timeline the year the empire was founded.",
                 },
             },
             {
@@ -63,7 +63,7 @@
                     ],
                   "ereignisse":
                     [
-                      { "name": { "de": "Königgrätz", "en": "Königgrätz" }, "jahr": 1866 },
+                      { "name": { "de": "Sieg über Österreich", "en": "Victory over Austria" }, "jahr": 1866 },
                       { "name": { "de": "Reichsgründung", "en": "Founding of the empire" }, "jahr": 1871 },
                       { "name": { "de": "Sozialistengesetz", "en": "Anti-Socialist Law" }, "jahr": 1878 },
                     ],
@@ -79,7 +79,7 @@
                       "vChr": { "de": "v. Chr.", "en": "BC" },
                       "ereignisse": { "de": "Eingetragen:", "en": "Marked:" },
                       "davor": { "de": "Davor schon eingetragen:", "en": "Already marked before:" },
-                      "massstab": { "de": "Maßstab: große Zeitleiste", "en": "Scale: big timeline" },
+                      "massstab": { "de": "Maßstab: großer Zeitstrahl", "en": "Scale: big timeline" },
                       "kaestchen": { "de": "Ein Kästchen ist ein Jahrzehnt.", "en": "One box is one decade." },
                       "ausschnitt": { "de": "Ausschnitt", "en": "Close-up" },
                       "satz":
@@ -91,8 +91,8 @@
                 },
               "nojs":
                 {
-                  "de": "Zeitstrahl der Neuzeit mit dem Abschnitt 1862 bis 1890: Königgrätz 1866, Reichsgründung 1871, Sozialistengesetz 1878. Früher: Napoleon 1804, Revolution 1848.",
-                  "en": "Timeline of modern times with the part 1862 to 1890: Königgrätz 1866, founding of the empire 1871, Anti-Socialist Law 1878. Earlier: Napoleon 1804, revolution of 1848.",
+                  "de": "Zeitstrahl der Neuzeit mit dem Abschnitt 1862 bis 1890: Sieg über Österreich 1866, Reichsgründung 1871, Sozialistengesetz 1878. Früher: Napoleon 1804, Revolution 1848.",
+                  "en": "Timeline of modern times with the part 1862 to 1890: victory over Austria 1866, founding of the empire 1871, Anti-Socialist Law 1878. Earlier: Napoleon 1804, revolution of 1848.",
                 },
             },
           ],
@@ -146,8 +146,8 @@
                     "correct": false,
                     "info":
                       {
-                        "de": "Dann begrenzt nichts die Macht des Königs. Das beschreibt den Absolutismus.",
-                        "en": "Then nothing limits the king's power. That describes absolutism.",
+                        "de": "Dann begrenzt nichts die Macht des Königs.",
+                        "en": "Then nothing limits the king's power.",
                       },
                   },
                   {
@@ -181,8 +181,8 @@
                     "correct": false,
                     "info":
                       {
-                        "de": "Das wäre eine Wahlmonarchie. Entscheidend ist hier die Verfassung.",
-                        "en": "That would be an elective monarchy. What matters here is the constitution.",
+                        "de": "Entscheidend ist nicht, wer den König wählt, sondern ob eine Verfassung seine Macht begrenzt.",
+                        "en": "What matters is not who chooses the king but whether a constitution limits his power.",
                       },
                   },
                 ],

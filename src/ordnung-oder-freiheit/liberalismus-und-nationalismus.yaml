@@ -271,12 +271,12 @@
                       },
                   },
                   {
-                    "text": { "de": "Höhere Löhne durch Gewerkschaften", "en": "higher wages through trade unions" },
+                    "text": { "de": "Einen Fürsten, der allein entscheidet", "en": "a prince who decides alone" },
                     "correct": false,
                     "info":
                       {
-                        "de": "Gewerkschaften und Löhne gehören zur Sozialen Frage, nicht zum Liberalismus dieser Zeit.",
-                        "en": "Trade unions and wages belong to the social question, not to the liberalism of this time.",
+                        "de": "Das Gegenteil ist richtig: Liberale wollten die Macht des Herrschers begrenzen.",
+                        "en": "The opposite is true: Liberals wanted to limit the ruler's power.",
                       },
                   },
                   {
@@ -347,8 +347,8 @@
                   {
                     "text":
                       {
-                        "de": "Weder Einheit noch Freiheit: er stützt die Restauration",
-                        "en": "neither unity nor freedom: he supports the Restoration",
+                        "de": "Weder Einheit noch Freiheit: alles soll bleiben, wie es ist",
+                        "en": "neither unity nor freedom: everything is to stay as it is",
                       },
                     "correct": false,
                     "info":

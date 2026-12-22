@@ -40,8 +40,8 @@
               "type": "text",
               "text":
                 {
-                  "de": "Wann geschah was? Der Zeitstrahl zeigt es dir.",
-                  "en": "When did what happen? The timeline shows you.",
+                  "de": "Wann geschah was? Das zeigt der Zeitstrahl. Oben siehst du die ganze Geschichte in vier großen Abschnitten. Der Balken darunter markiert die Zeit dieses Kapitels. Der „Ausschnitt“ vergrößert sie: Jede Zahl darin steht für ein Ereignis aus der Liste darunter. Anklicken musst du nichts.",
+                  "en": "When did what happen? The timeline shows you. At the top you see the whole of history in four large periods. The bar below marks the time of this chapter. The “close-up” enlarges it: each number in it stands for an event in the list below. There is nothing to click.",
                 },
             },
             {
@@ -74,7 +74,7 @@
                       "vChr": { "de": "v. Chr.", "en": "BC" },
                       "ereignisse": { "de": "Eingetragen:", "en": "Marked:" },
                       "davor": { "de": "Davor schon eingetragen:", "en": "Already marked before:" },
-                      "massstab": { "de": "Maßstab: große Zeitleiste", "en": "Scale: big timeline" },
+                      "massstab": { "de": "Maßstab: großer Zeitstrahl", "en": "Scale: big timeline" },
                       "kaestchen": { "de": "Ein Kästchen ist ein Jahrzehnt.", "en": "One box is one decade." },
                       "satz":
                         {
@@ -162,14 +162,14 @@
                   {
                     "text":
                       {
-                        "de": "Die deutschen Länder wurden im Rheinbund zu einem einzigen Staat vereint.",
-                        "en": "The German lands were united into one single state in the Confederation of the Rhine.",
+                        "de": "Die deutschen Länder wurden zu einem einzigen neuen Staat vereint.",
+                        "en": "The German lands were united into one single new state.",
                       },
                     "correct": false,
                     "info":
                       {
-                        "de": "Der Rheinbund war ein Bündnis mehrerer Länder, kein einzelner Staat.",
-                        "en": "The Confederation of the Rhine was an alliance of several countries, not one state.",
+                        "de": "Es blieben viele einzelne Länder. Einen gemeinsamen Staat gab es nicht.",
+                        "en": "Many separate countries remained. There was no shared state.",
                       },
                   },
                 ],

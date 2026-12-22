@@ -191,8 +191,8 @@
               "type": "text",
               "text":
                 {
-                  "de": "Welche Länder gehörten 1867 dazu, und welche kamen 1871 hinzu? Das zeigt die Karte.",
-                  "en": "Which states belonged in 1867, and which joined in 1871? The map shows it.",
+                  "de": "Welche Länder gehörten 1867 dazu, und welche kamen 1871 hinzu? Wechsle zwischen den beiden Ständen der Karte und vergleiche. Was 1871 hinzukam, hat einen dicken Rand und in der Liste den Zusatz „neu dabei“.",
+                  "en": "Which states belonged in 1867, and which joined in 1871? Switch between the two stages of the map and compare. What was added in 1871 has a thick border and the note “newly added” in the list.",
                 },
             },
             {
@@ -221,7 +221,7 @@
                         "id": "reich",
                         "name": { "de": "Kaiserreich 1871", "en": "Empire 1871" },
                         "gebiete": ["nordbund", "sued", "elsass"],
-                        "orte": ["berlin", "muenchen", "strassburg"],
+                        "orte": ["berlin"],
                         "satz":
                           {
                             "de": "1871: Die Südstaaten kommen dazu, außerdem das eroberte Elsass-Lothringen als „Reichsland“.",
@@ -235,7 +235,7 @@
                       "gebiete": { "de": "Gebiete:", "en": "Areas:" },
                       "orte": { "de": "Orte:", "en": "Places:" },
                       "neu": { "de": "neu", "en": "new" },
-                      "neuLegende": { "de": "Neu:", "en": "New:" },
+                      "neuLegende": { "de": "neu dabei", "en": "newly added" },
                       "schmal":
                         {
                           "de": "Die Kürzel stehen in der Karte, die Namen in der Liste.",
@@ -484,8 +484,8 @@
               "type": "text",
               "text":
                 {
-                  "de": "Wer hat das Bild wann und wozu gemalt? Das Quellenkärtchen beantwortet diese Fragen.",
-                  "en": "Who painted the picture, when and why? The source card answers these questions.",
+                  "de": "Wer hat das Bild wann und wozu gemalt? Das Quellenkärtchen beantwortet diese Fragen. Ein „Überrest“ ist in der Zeit selbst entstanden. Eine „Tradition“ will Späteren davon berichten.",
+                  "en": "Who painted the picture, when and why? The source card answers these questions. “Remains” come from the time itself. A “tradition” is meant to tell later people about it.",
                 },
             },
             {
@@ -526,10 +526,10 @@
                     },
                   ],
                   [
-                    { "de": "Gleichzeitig zum Ereignis?", "en": "At the same time as the event?" },
+                    { "de": "Überrest oder Tradition?", "en": "Remains or tradition?" },
                     {
-                      "de": "Nein, Jahre später gemalt und bewusst inszeniert",
-                      "en": "No, painted years later and deliberately staged",
+                      "de": "Tradition: Jahre später gemalt, um Späteren den Tag zu zeigen, und bewusst inszeniert",
+                      "en": "Tradition: painted years later to show later people the day, and deliberately staged",
                     },
                   ],
                 ],
