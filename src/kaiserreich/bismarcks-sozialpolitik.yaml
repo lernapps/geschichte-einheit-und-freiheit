@@ -1,0 +1,447 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+{
+  "title": { "de": "Bismarcks Sozialpolitik", "en": "Bismarck's social policy" },
+  "description":
+    {
+      "de": "Wie Bismarck die Sozialdemokratie bekämpfte und zugleich Sozialversicherungen einführte.",
+      "en": "How Bismarck fought the Social Democrats and at the same time introduced social insurance.",
+    },
+  "competencies": ["bismarcks-sozialpolitik"],
+  "scope":
+    {
+      "de": "Bismarcks Sozialpolitik: Lage der Arbeiter; Ziele der Sozialdemokraten; Bismarcks Furcht vor einem Umsturz; Attentate 1878 und Sozialistengesetz (Verbot von Vereinen, Versammlungen, Zeitungen; Wahl in den Reichstag blieb möglich; Gesetz bis 1890, Partei wuchs); Kranken- 1883, Unfall- 1884, Invaliditäts- und Altersversicherung 1889, um die Arbeiter an den Staat zu binden; Waage Einheit und Freiheit; Bezug zu heute (Arbeitslosen- und Pflegeversicherung kamen später); Urteil: Einheit und Reichstag, aber begrenzte Freiheit.",
+      "en": "Bismarck's social policy: the workers' situation; the aims of the Social Democrats; Bismarck's fear of an overthrow; the attempts of 1878 and the Anti-Socialist Law (ban on clubs, meetings, newspapers; election to the Reichstag still possible; law until 1890, the party grew); health 1883, accident 1884, disability and old-age insurance 1889, to bind workers to the state; scales of unity and freedom; link to today (unemployment and care insurance came later); judgement: unity and a Reichstag, but limited freedom.",
+    },
+  "blocks":
+    [
+      {
+        "type": "section",
+        "id": "einstieg",
+        "title": { "de": "Ziel und Einstieg", "en": "Goal and start" },
+        "blocks":
+          [
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Das kannst du danach:** erklären, warum Bismarck die Sozialdemokraten verfolgte und zugleich Sozialversicherungen einführte. Dabei hilft dir, was du über die Soziale Frage und den Sozialismus weißt.",
+                  "en": "**After this page you can:** explain why Bismarck persecuted the Social Democrats and at the same time introduced social insurance. What you know about the social question and socialism will help you.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Die Arbeiter** arbeiteten oft lange für wenig Lohn. Wurden sie krank, verletzten sie sich oder wurden sie alt, fehlte schnell das Geld zum Leben.",
+                  "en": "**The workers** often worked long hours for little pay. If they fell ill, were injured or grew old, they soon had no money to live on.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Die Sozialdemokraten** (ihre Partei heißt heute SPD) wollten das ändern. Sie forderten bessere Bedingungen und mehr Mitbestimmung. Deshalb bekamen sie immer mehr Anhänger.",
+                  "en": "**The Social Democrats** (today their party is called the SPD) wanted to change this. They demanded better conditions and more say. That is why they gained more and more supporters.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Bismarck** fürchtete, sie wollten Monarchie und Staat stürzen. Er wollte ihnen die Anhänger nehmen und nutzte dafür zwei Mittel: Verbot und Hilfe.",
+                  "en": "**Bismarck** feared they wanted to overthrow the monarchy and the state. He wanted to take their supporters away and used two means: ban and help.",
+                },
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "erklaerung",
+        "title": { "de": "Verbot und Hilfe zugleich", "en": "Ban and help at once" },
+        "blocks":
+          [
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Das Verbot.** 1878 gab es zwei Attentate auf den Kaiser. Bismarck gab den Sozialdemokraten die Schuld, obwohl ihre Partei nicht dahintersteckte. Viele Abgeordnete fürchteten einen Umsturz, und der Reichstag beschloss das **Sozialistengesetz**. Es verbot sozialdemokratische Vereine, Versammlungen und Zeitungen.",
+                  "en": "**The ban.** In 1878 there were two attempts on the emperor's life. Bismarck blamed the Social Democrats, although their party was not behind them. Many delegates feared an overthrow, and the Reichstag passed the **Anti-Socialist Law**. It banned social-democratic clubs, meetings and newspapers.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Die Partei hält zusammen.** Sozialdemokraten durften trotzdem in den Reichstag gewählt werden. Viele Arbeiter hielten zu ihnen, weil sie sich weiter eine Stimme im Staat wünschten. Das Gesetz endete 1890, und bis dahin war die Partei kräftig gewachsen.",
+                  "en": "**The party holds together.** Social Democrats could still be elected to the Reichstag. Many workers stayed loyal to them because they still wanted a voice in the state. The law ended in 1890, and by then the party had grown strongly.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Die Hilfe.** Zugleich führte Bismarck die ersten **Sozialversicherungen** der Welt ein. Die Arbeiter sollten im Staat einen Helfer sehen und sich deshalb von den Sozialdemokraten abwenden.",
+                  "en": "**The help.** At the same time Bismarck introduced the world's first **social insurance**. The workers were to see the state as a helper and therefore turn away from the Social Democrats.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Wogegen waren Arbeiter nun versichert, und seit wann? Die Tabelle zeigt es.",
+                  "en": "What were workers now insured against, and since when? The table shows it.",
+                },
+            },
+            {
+              "type": "table",
+              "caption": { "de": "Die Sozialversicherungen", "en": "The social insurance schemes" },
+              "rows":
+                [
+                  [{ "de": "1883", "en": "1883" }, { "de": "Krankenversicherung", "en": "health insurance" }],
+                  [{ "de": "1884", "en": "1884" }, { "de": "Unfallversicherung", "en": "accident insurance" }],
+                  [
+                    { "de": "1889", "en": "1889" },
+                    {
+                      "de": "Invaliditäts- und Altersversicherung (Invalidität: man kann dauerhaft nicht mehr arbeiten)",
+                      "en": "disability and old-age insurance (disability: being permanently unable to work)",
+                    },
+                  ],
+                ],
+              "header": [{ "de": "Jahr", "en": "Year" }, { "de": "Versicherung", "en": "Insurance" }],
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Wie viel Einheit und wie viel Freiheit gab es im Kaiserreich? Darauf antwortet die Waage.",
+                  "en": "How much unity and how much freedom were there in the empire? The scales give an answer.",
+                },
+            },
+            {
+              "type": "labelled-figure",
+              "image": "images/waage-3.svg",
+              "alt":
+                {
+                  "de": "Eine Waage: Die linke Schale mit drei schweren Steinen hängt tief, die rechte Schale mit einem kleinen Stein steht hoch.",
+                  "en": "A balance: the left pan with three heavy stones hangs low, the right pan with one small stone stands high.",
+                },
+              "caption":
+                {
+                  "de": "Die Waage „Einheit – Freiheit“ für das Kaiserreich: Einheit wiegt schwer, Freiheit nur wenig.",
+                  "en": 'The scales "unity – freedom" for the empire: unity weighs heavy, freedom only little.',
+                },
+              "legend": true,
+              "source": { "de": "eigene Zeichnung", "en": "own drawing" },
+              "licence": "CC0-1.0",
+              "labels":
+                [
+                  {
+                    "marker": "E",
+                    "x": 22,
+                    "y": 91,
+                    "text":
+                      {
+                        "de": "Einheit: ein Reich mit einer gemeinsamen Verfassung",
+                        "en": "Unity: one empire with a shared constitution",
+                      },
+                  },
+                  {
+                    "marker": "F",
+                    "x": 78,
+                    "y": 68,
+                    "text":
+                      {
+                        "de": "Freiheit: Reichstagswahl für Männer, aber Verbote und das Sozialistengesetz",
+                        "en": "Freedom: Reichstag vote for men, but bans and the Anti-Socialist Law",
+                      },
+                  },
+                ],
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Und heute?** Die Kranken-, Unfall- und Rentenversicherung gehen auf Bismarcks Zeit zurück. Die Versicherungen für Arbeitslose und für Pflege kamen erst später. Viele Beiträge stehen auf dem Lohnzettel. Den Bundestag wählen heute Frauen und Männer ab 18, in geheimer Wahl.",
+                  "en": "**And today?** Health, accident and pension insurance go back to Bismarck's time. Insurance for unemployment and for care came only later. Many contributions appear on the pay slip. Today women and men from 18 elect the Bundestag, in a secret ballot.",
+                },
+            },
+            {
+              "type": "note",
+              "title": { "de": "Merke", "en": "Remember" },
+              "blocks":
+                [
+                  {
+                    "type": "text",
+                    "text":
+                      {
+                        "de": "Bismarck wollte die Sozialdemokraten **bekämpfen** und die Arbeiter an den Staat **binden**: mit Verbot und mit Versicherung.",
+                        "en": "Bismarck wanted to **fight** the Social Democrats and **bind** the workers to the state: with a ban and with insurance.",
+                      },
+                  },
+                ],
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "uebung",
+        "title": { "de": "Übung und Urteil", "en": "Practice and judgement" },
+        "blocks":
+          [
+            {
+              "type": "ordering",
+              "id": "k3-sp-folge",
+              "text":
+                {
+                  "de": "Was kam zuerst? Ordne die Gesetze nach der Zeit.",
+                  "en": "What came first? Put the laws in order of time.",
+                },
+              "items":
+                [
+                  {
+                    "de": "Sozialistengesetz gegen die Sozialdemokraten",
+                    "en": "Anti-Socialist Law against the Social Democrats",
+                  },
+                  { "de": "Krankenversicherung für Arbeiter", "en": "health insurance for workers" },
+                  { "de": "Unfallversicherung", "en": "accident insurance" },
+                  { "de": "Invaliditäts- und Altersversicherung", "en": "disability and old-age insurance" },
+                ],
+              "explanation":
+                {
+                  "de": "Gesetz 1878, danach die Versicherungen 1883, 1884, 1889.",
+                  "en": "The law in 1878, then the insurance schemes in 1883, 1884, 1889.",
+                },
+            },
+            {
+              "type": "single-choice",
+              "id": "k3-sp-ziel",
+              "text":
+                {
+                  "de": "Warum führte Bismarck Sozialversicherungen ein?",
+                  "en": "Why did Bismarck introduce social insurance?",
+                },
+              "options":
+                [
+                  {
+                    "text":
+                      {
+                        "de": "Die Arbeiter sollten zum Staat halten statt zu den Sozialdemokraten.",
+                        "en": "The workers were to side with the state instead of the Social Democrats.",
+                      },
+                    "correct": true,
+                    "info":
+                      {
+                        "de": "Hilfe vom Staat sollte die Arbeiter an ihn binden.",
+                        "en": "Help from the state was to bind the workers to it.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Er teilte die Ziele der Sozialdemokraten und wollte ihnen dabei helfen.",
+                        "en": "He shared the aims of the Social Democrats and wanted to help them.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Er bekämpfte die Partei mit dem Sozialistengesetz.",
+                        "en": "He fought the party with the Anti-Socialist Law.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Die Fabrikanten insgesamt hatten eine solche Versicherung von ihm verlangt.",
+                        "en": "The factory owners as a whole had demanded such insurance from him.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Einzelne Fabrikanten machten Vorschläge, doch die Fabrikanten insgesamt hatten das nicht verlangt.",
+                        "en": "Some factory owners made proposals, but factory owners as a whole had not demanded it.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Der Reichstag hatte ihn gegen seinen Willen zu diesen Gesetzen gedrängt.",
+                        "en": "The Reichstag had pushed him into these laws against his will.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Der Anstoß für die Versicherungen kam von Bismarck.",
+                        "en": "The push for the insurance came from Bismarck.",
+                      },
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Bismarck verband Hilfe mit Verbot, um den Sozialdemokraten die Anhänger zu nehmen.",
+                  "en": "Bismarck combined help with a ban to take supporters away from the Social Democrats.",
+                },
+            },
+            {
+              "type": "matching",
+              "id": "k3-sp-zuordnung",
+              "text": { "de": "Ordne Jahr und Maßnahme zu.", "en": "Match year and measure." },
+              "pairs":
+                [
+                  {
+                    "left": { "de": "1878", "en": "1878" },
+                    "right": { "de": "Sozialistengesetz", "en": "Anti-Socialist Law" },
+                  },
+                  {
+                    "left": { "de": "1883", "en": "1883" },
+                    "right": { "de": "Krankenversicherung", "en": "health insurance" },
+                  },
+                  {
+                    "left": { "de": "1889", "en": "1889" },
+                    "right": { "de": "Invaliditäts- und Altersversicherung", "en": "disability and old-age insurance" },
+                  },
+                ],
+              "distractors": [{ "de": "Wahlrecht für Frauen", "en": "Votes for women" }],
+              "explanation": { "de": "Verbot und Hilfe liefen nebeneinander.", "en": "Ban and help ran side by side." },
+            },
+            {
+              "type": "true-false",
+              "id": "k3-sp-ende",
+              "text":
+                {
+                  "de": "Nach dem Sozialistengesetz von 1878 bekamen die Sozialdemokraten bis 1890 viel weniger Stimmen.",
+                  "en": "After the Anti-Socialist Law of 1878 the Social Democrats got far fewer votes by 1890.",
+                },
+              "answer": false,
+              "explanation":
+                {
+                  "de": "Die Partei bekam trotz des Verbots mehr Stimmen.",
+                  "en": "The party won more votes despite the ban.",
+                },
+            },
+            {
+              "type": "single-choice",
+              "id": "k3-sp-urteil",
+              "text":
+                {
+                  "de": "Urteil zur Leitfrage: Wie viel Freiheit gab es im Kaiserreich?",
+                  "en": "Judgement on the key question: how much freedom was there in the empire?",
+                },
+              "options":
+                [
+                  {
+                    "text":
+                      {
+                        "de": "Der Kaiser war mächtig, aber der gewählte Reichstag konnte den Kanzler stürzen.",
+                        "en": "The emperor was powerful, but the elected Reichstag could bring down the chancellor.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Nur der Kaiser konnte den Kanzler entlassen.",
+                        "en": "Only the emperor could dismiss the chancellor.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Es gab Verbote, aber die Grundrechte von 1849 schützten alle Parteien davor.",
+                        "en": "There were bans, but the basic rights of 1849 protected all parties from them.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Die Grundrechte wurden in Kraft gesetzt, aber 1851 wieder aufgehoben.",
+                        "en": "The basic rights came into force but were repealed in 1851.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Es gab Wahlen, aber Sozialdemokraten durften nicht mehr in den Reichstag.",
+                        "en": "There were elections, but Social Democrats could no longer enter the Reichstag.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Sie durften weiter gewählt werden. Verboten waren Vereine, Versammlungen und Zeitungen.",
+                        "en": "They could still be elected. What was banned were clubs, meetings and newspapers.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Es gab Wahlen, aber die Macht des Kaisers und Verbote begrenzten die Freiheit.",
+                        "en": "There were elections, but the emperor's power and bans limited freedom.",
+                      },
+                    "correct": true,
+                    "info":
+                      {
+                        "de": "Deshalb hängt die Waage zur Einheit.",
+                        "en": "That is why the scales tip towards unity.",
+                      },
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Es gab einen Staat und Wahlen. Doch der Kaiser hatte viel Macht, und Verbote trafen die Sozialdemokraten.",
+                  "en": "There was one state and there were elections. But the emperor had much power, and bans hit the Social Democrats.",
+                },
+            },
+            {
+              "type": "open-task",
+              "id": "k3-sp-lage",
+              "task":
+                {
+                  "de": "Beschreibe in eigenen Worten, wie die Lage im Kaiserreich ab 1878 war und was Bismarck, die Sozialdemokraten und die Arbeiter dazu brachte, so zu handeln.",
+                  "en": "Describe in your own words what the situation in the empire was from 1878 on and what led Bismarck, the Social Democrats and the workers to act as they did.",
+                },
+              "points":
+                [
+                  {
+                    "text":
+                      {
+                        "de": "Arbeiter: wenig Lohn und wenig Schutz bei Krankheit, Unfall und im Alter",
+                        "en": "Workers: little pay and little protection in case of illness, accident and old age",
+                      },
+                    "source": "/kaiserreich/bismarcks-sozialpolitik/#einstieg",
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Sozialdemokraten: wollten bessere Bedingungen und mehr Mitbestimmung",
+                        "en": "Social Democrats: wanted better conditions and more say",
+                      },
+                    "source": "/kaiserreich/bismarcks-sozialpolitik/#einstieg",
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Bismarck: fürchtete einen Umsturz, deshalb Verbot und Versicherungen",
+                        "en": "Bismarck: feared an overthrow, hence the ban and the insurance",
+                      },
+                    "source": "/kaiserreich/bismarcks-sozialpolitik/#erklaerung",
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Du verbindest Lage und Handeln mit „weil“ oder „deshalb“.",
+                        "en": "You connect situation and action with “because” or “therefore”.",
+                      },
+                    "kind": "form",
+                  },
+                ],
+              "solution":
+                {
+                  "de": "Viele Arbeiter verdienten wenig und waren bei Krankheit, Unfall oder im Alter kaum geschützt. Deshalb unterstützten immer mehr von ihnen die Sozialdemokraten, die bessere Bedingungen und mehr Mitbestimmung forderten.\n\nBismarck fürchtete, die Sozialdemokraten könnten Monarchie und Staat stürzen. Deshalb verbot das Sozialistengesetz ihre Vereine, Versammlungen und Zeitungen. Weil er die Arbeiter zugleich für den Staat gewinnen wollte, führte er Sozialversicherungen ein.\n\nDie Sozialdemokraten gaben trotzdem nicht auf. Viele Arbeiter hielten zu ihnen, weil sie weiter mitbestimmen wollten.",
+                  "en": "Many workers earned little and had hardly any protection in case of illness, accident or old age. That is why more and more of them supported the Social Democrats, who demanded better conditions and more say.\n\nBismarck feared that the Social Democrats might overthrow the monarchy and the state. So the Anti-Socialist Law banned their clubs, meetings and newspapers. Because he also wanted to win the workers over to the state, he introduced social insurance.\n\nThe Social Democrats still did not give up. Many workers stayed loyal to them because they still wanted a say.",
+                },
+              "hint":
+                {
+                  "de": "Geh die drei Gruppen nacheinander durch: Wie war ihre Lage, was wollten sie?",
+                  "en": "Go through the three groups one by one: what was their situation, what did they want?",
+                },
+            },
+          ],
+      },
+    ],
+}

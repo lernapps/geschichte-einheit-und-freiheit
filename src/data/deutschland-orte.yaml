@@ -1,0 +1,25 @@
+# Orte der Karte Deutschland (x = (Länge - 4.5) * 50, y = (56.5 - Breite) * 78.607)
+- id: "berlin"
+  name: { "de": "Berlin", "en": "Berlin" }
+  x: 445.0
+  y: 312.9
+- id: "wien"
+  name: { "de": "Wien", "en": "Vienna" }
+  x: 593.5
+  y: 651.7
+- id: "frankfurt"
+  name: { "de": "Frankfurt", "en": "Frankfurt" }
+  x: 209.0
+  y: 502.3
+- id: "muenchen"
+  name: { "de": "München", "en": "Munich" }
+  x: 354.0
+  y: 657.2
+- id: "hambach"
+  name: { "de": "Hambacher Schloss", "en": "Hambach Castle" }
+  x: 182.0
+  y: 563.6
+- id: "strassburg"
+  name: { "de": "Straßburg", "en": "Strasbourg" }
+  x: 162.5
+  y: 622.6

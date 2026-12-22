@@ -1,0 +1,17 @@
+format: 2
+strand: geschichte/revolutionen
+languages: [de, en]
+title: { de: "Einheit und Freiheit: Von 1815 bis zum Kaiserreich", en: "Unity and freedom: From 1815 to the empire" }
+intro:
+  {
+    de: "Nach Napoleon wollten viele Deutsche Einheit und Freiheit. 1848 scheiterte der Versuch von unten, 1871 kam die Einheit von oben, in einem Kaiserreich mit wenig Freiheit.",
+    en: "After Napoleon many Germans wanted unity and freedom. In 1848 the attempt from below failed; in 1871 unity came from above, in an empire with little freedom.",
+  }
+chapters: [ordnung-oder-freiheit, revolution-1848, kaiserreich, gleiche-rechte]
+scope:
+  text:
+    de: "Die App erklärt den Weg zur deutschen Einheit von 1815 bis zum Kaiserreich: Wiener Kongress, Nationalbewegung und Restauration, die Revolution von 1848/49 Reichsgründung, Verfassung und Gesellschaft des Kaiserreichs sowie den Kampf von Frauen und Juden um gleiche Rechte."
+    en: "The app explains the road to German unity from 1815 to the empire: the Congress of Vienna, the national movement and restoration, the revolution of 1848/49, the founding, constitution and society of the German Empire, and the struggle of women and Jews for equal rights."
+  out:
+    - { de: "Der Erste Weltkrieg und die Zeit danach", en: "The First World War and the time after it" }
+    - { de: "Die Weltanschauungen und Parteien von heute", en: "The political views and parties of today" }

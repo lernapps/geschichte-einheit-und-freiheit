@@ -1,0 +1,616 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+{
+  "title": { "de": "Die Reichsgründung 1871", "en": "The founding of the empire in 1871" },
+  "description":
+    {
+      "de": "Wie das Kaiserreich nach drei Kriegen unter Bismarck entstand.",
+      "en": "How the empire arose under Bismarck after three wars.",
+    },
+  "competencies": ["reichsgruendung-1871"],
+  "scope":
+    {
+      "de": "Die Reichsgründung 1871: Scheitern der Paulskirche an fehlender Macht; Heeresstreit in Preußen und Berufung Bismarcks 1862; seine Ziele („Eisen und Blut“); Kriege gegen Dänemark 1864, Österreich 1866 (Streit um die Führung), Frankreich 1870/71; Auflösung des Deutschen Bundes, Norddeutscher Bund ohne Österreich; Haltung von Liberalen und süddeutschen Fürsten (Bayern und Württemberg wollten selbstständig bleiben, Baden die Einheit); Abtretung von Elsass-Lothringen; Kaiserproklamation am 18. Januar 1871 in Versailles; Einheit von oben, die Parlamente stimmten nur zu; Anton von Werners Gemälde in vier Fassungen (erhalten nur 1885) als Quelle.",
+      "en": "The founding of the empire in 1871: St Paul's Church failed for lack of power; the army conflict in Prussia and Bismarck's appointment in 1862; his aims (“iron and blood”); wars against Denmark 1864, Austria 1866 (struggle for leadership), France 1870/71; end of the German Confederation, North German Confederation without Austria; attitude of Liberals and southern princes (Bavaria and Württemberg wanted independence, Baden unity); cession of Alsace-Lorraine; proclamation on 18 January 1871 at Versailles; unity from above, parliaments only agreed; Anton von Werner's painting in four versions (only 1885 survives) as a source.",
+    },
+  "blocks":
+    [
+      {
+        "type": "section",
+        "id": "einstieg",
+        "title": { "de": "Ziel und Einstieg", "en": "Goal and start" },
+        "blocks":
+          [
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Das kannst du danach:** erklären, wie Bismarck nach drei Kriegen 1871 das Deutsche Kaiserreich gründete. Du weißt auch, warum die Einheit 1849 gescheitert war.",
+                  "en": "**After this page you can:** explain how Bismarck founded the German Empire in 1871 after three wars. You also know why unity had failed in 1849.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Rückblick.** Die Abgeordneten in der Paulskirche wollten ein einiges Deutschland. Sie scheiterten, weil ihnen die Macht fehlte, es durchzusetzen.",
+                  "en": "**Looking back.** The delegates in St Paul's Church wanted a united Germany. They failed because they lacked the power to carry it through.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Streit in Preußen.** 1862 wollte der König von Preußen ein stärkeres Heer. Die Mehrheit im Parlament, vor allem Liberale, bewilligte das Geld dafür nicht. Deshalb machte der König Otto von Bismarck zum Ministerpräsidenten.",
+                  "en": "**Conflict in Prussia.** In 1862 the king of Prussia wanted a stronger army. The majority in parliament, mainly Liberals, refused to grant the money. So the king made Otto von Bismarck prime minister.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Bismarcks Ziel.** Bismarck hielt treu zum König. Er wollte, dass Preußen in Deutschland führt, und hielt dafür ein starkes Heer für nötig.",
+                  "en": "**Bismarck's aim.** Bismarck was loyal to the king. He wanted Prussia to lead in Germany, and he believed this needed a strong army.",
+                },
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "erklaerung",
+        "title": { "de": "Einheit von oben", "en": "Unity from above" },
+        "blocks":
+          [
+            {
+              "type": "figure",
+              "image": "images/bismarck-1885.jpg",
+              "alt":
+                {
+                  "de": "Schwarz-weißes Porträt eines älteren Mannes mit Schnurrbart in Uniform mit Eisernem Kreuz.",
+                  "en": "Black-and-white portrait of an older moustached man in uniform wearing an Iron Cross.",
+                },
+              "caption":
+                {
+                  "de": "Otto von Bismarck, Reichskanzler des Kaiserreichs, auf einer Fotografie von 1885.",
+                  "en": "Otto von Bismarck, chancellor of the German Empire, in a photograph of 1885.",
+                },
+              "source": "https://commons.wikimedia.org/wiki/File:Otto_von_Bismarck_1885_(cropped).jpg",
+              "licence": "gemeinfrei",
+              "author": { "de": "unbekannt", "en": "unknown" },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Wie wollte Bismarck entscheiden, was aus Preußen und Deutschland wird? Das sagte er 1862 Abgeordneten, die über das Geld für das Heer berieten.",
+                  "en": "How did Bismarck want to decide the future of Prussia and Germany? In 1862 he told delegates who were discussing the money for the army.",
+                },
+            },
+            {
+              "type": "quote",
+              "text":
+                {
+                  "de": "Nicht durch Reden und Majoritätsbeschlüsse werden die großen Fragen der Zeit entschieden [...], sondern durch Eisen und Blut.",
+                  "en": "The great questions of the time are not decided by speeches and majority votes [...] but by iron and blood. (English: own translation)",
+                },
+              "origin":
+                {
+                  "author": { "de": "Otto von Bismarck", "en": "Otto von Bismarck" },
+                  "work":
+                    {
+                      "de": "Rede in der Budgetkommission des preußischen Abgeordnetenhauses, 30. September 1862 (Wortlaut nach Horst Kohl, Die politischen Reden)",
+                      "en": "Speech to the budget committee of the Prussian House of Representatives, 30 September 1862 (wording after Horst Kohl, Die politischen Reden)",
+                    },
+                  "year": 1862,
+                },
+              "source":
+                {
+                  "de": "gemeinfrei; Horst Kohl (Hg.), Die politischen Reden des Fürsten Bismarck",
+                  "en": "public domain; Horst Kohl (ed.), Die politischen Reden des Fürsten Bismarck",
+                },
+              "licence": "gemeinfrei",
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Mit „Eisen und Blut“ meinte er Waffen und Krieg: Reden und Abstimmungen im Parlament reichten ihm nicht.",
+                  "en": "By “iron and blood” he meant weapons and war: speeches and votes in parliament were not enough for him.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Welcher Krieg brachte was? Die Tabelle zeigt die drei Schritte zur Einheit.",
+                  "en": "What did each war bring? The table shows the three steps to unity.",
+                },
+            },
+            {
+              "type": "table",
+              "caption": { "de": "Drei Kriege", "en": "Three wars" },
+              "rows":
+                [
+                  [
+                    { "de": "1864: gegen Dänemark", "en": "1864: against Denmark" },
+                    {
+                      "de": "Preußen und Österreich erobern Schleswig und Holstein.",
+                      "en": "Prussia and Austria conquer Schleswig and Holstein.",
+                    },
+                  ],
+                  [
+                    { "de": "1866: gegen Österreich", "en": "1866: against Austria" },
+                    {
+                      "de": "Beide wollten in Deutschland führen. Preußen siegt bei Königgrätz, Österreich scheidet aus Deutschland aus.",
+                      "en": "Both wanted to lead in Germany. Prussia wins at Königgrätz, Austria leaves Germany.",
+                    },
+                  ],
+                  [
+                    { "de": "1870/71: gegen Frankreich", "en": "1870/71: against France" },
+                    {
+                      "de": "Frankreich wollte kein stärkeres Preußen und erklärte nach einem Streit den Krieg. Die Südstaaten helfen Preußen. Frankreich verliert und muss Elsass-Lothringen abtreten.",
+                      "en": "France did not want a stronger Prussia and declared war after a quarrel. The southern states help Prussia. France loses and has to give up Alsace-Lorraine.",
+                    },
+                  ],
+                ],
+              "header": [{ "de": "Krieg", "en": "War" }, { "de": "Ergebnis", "en": "Result" }],
+              "rowHeaders": true,
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Österreich bleibt draußen.** Nach dem Sieg von 1866 wurde der Deutsche Bund aufgelöst. An seine Stelle trat im Norden der **Norddeutsche Bund**. Österreich gehörte nicht dazu, weil Preußen ihn allein führen wollte.",
+                  "en": "**Austria stays outside.** After the victory of 1866 the German Confederation was dissolved. In the north the **North German Confederation** took its place. Austria was not part of it because Prussia wanted to lead it alone.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Die Liberalen lenken ein.** Viele Liberale hatten Bismarck bekämpft. Nach 1866 unterstützten ihn dennoch viele, weil er die ersehnte Einheit näher brachte. Dafür nahmen sie weniger Freiheit in Kauf.",
+                  "en": "**The Liberals give way.** Many Liberals had fought against Bismarck. Still, after 1866 many supported him because he brought the longed-for unity closer. In return they accepted less freedom.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Der Süden kommt dazu.** Südlich davon lagen Bayern, Württemberg, Baden und Hessen-Darmstadt. Vor allem die Könige von Bayern und Württemberg wollten möglichst selbstständig bleiben. Der Großherzog von Baden wollte dagegen die Einheit. Im Krieg gegen Frankreich kämpften die Südstaaten an Preußens Seite, und viele Menschen begeisterten sich für eine gemeinsame Nation. Deshalb traten die Südstaaten dem Reich bei. Ihre Fürsten behielten ihre Throne.",
+                  "en": "**The south joins.** South of it lay Bavaria, Württemberg, Baden and Hesse-Darmstadt. Above all the kings of Bavaria and Württemberg wanted to stay as independent as possible. The Grand Duke of Baden, however, wanted unity. In the war against France the southern states fought at Prussia's side, and many people became enthusiastic about one shared nation. So the southern states joined the empire. Their princes kept their thrones.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Die Gründung.** Am 18. Januar 1871 riefen die Fürsten im Spiegelsaal des Schlosses von Versailles bei Paris den preußischen König Wilhelm I. zum **Deutschen Kaiser** aus. Das Reich entstand also **von oben**: Es schufen vor allem Fürsten, Regierung und Krieg. Die Parlamente durften nur noch zustimmen.",
+                  "en": "**The founding.** On 18 January 1871 the princes proclaimed the Prussian king William I **German Emperor** in the Hall of Mirrors at Versailles near Paris. So the empire was founded **from above**: it was created mainly by princes, government and war. The parliaments could only agree.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Welche Länder gehörten 1867 dazu, und welche kamen 1871 hinzu? Wechsle zwischen den beiden Ständen der Karte und vergleiche. Was 1871 hinzukam, hat einen dicken Rand und in der Liste den Zusatz „neu dabei“.",
+                  "en": "Which states belonged in 1867, and which joined in 1871? Switch between the two stages of the map and compare. What was added in 1871 has a thick border and the note “newly added” in the list.",
+                },
+            },
+            {
+              "type": "vue-component",
+              "component": "KarteAnzeige",
+              "props":
+                {
+                  "grundkarte": { "data": "deutschland-grundkarte" },
+                  "gebiete": { "data": "deutschland-gebiete" },
+                  "orte": { "data": "deutschland-orte" },
+                  "start": "nord",
+                  "staende":
+                    [
+                      {
+                        "id": "nord",
+                        "name": { "de": "Norddeutscher Bund 1867", "en": "North German Confederation 1867" },
+                        "gebiete": ["nordbund"],
+                        "orte": ["berlin"],
+                        "satz":
+                          {
+                            "de": "1867: Preußen führt den Norddeutschen Bund, ohne Österreich und ohne die Südstaaten.",
+                            "en": "1867: Prussia leads the North German Confederation, without Austria and without the southern states.",
+                          },
+                      },
+                      {
+                        "id": "reich",
+                        "name": { "de": "Kaiserreich 1871", "en": "Empire 1871" },
+                        "gebiete": ["nordbund", "sued", "elsass"],
+                        "orte": ["berlin"],
+                        "satz":
+                          {
+                            "de": "1871: Die Südstaaten kommen dazu, außerdem das eroberte Elsass-Lothringen als „Reichsland“.",
+                            "en": '1871: the southern states join, and so does the conquered Alsace-Lorraine as a "Reichsland".',
+                          },
+                      },
+                    ],
+                  "texte":
+                    {
+                      "staende": { "de": "Stand der Karte", "en": "Stage of the map" },
+                      "gebiete": { "de": "Gebiete:", "en": "Areas:" },
+                      "orte": { "de": "Orte:", "en": "Places:" },
+                      "neu": { "de": "neu", "en": "new" },
+                      "neuLegende": { "de": "neu dabei", "en": "newly added" },
+                      "schmal":
+                        {
+                          "de": "Die Kürzel stehen in der Karte, die Namen in der Liste.",
+                          "en": "The letters are in the map, the names in the list.",
+                        },
+                      "karte": { "de": "Karte von Deutschland (vereinfacht).", "en": "Map of Germany (simplified)." },
+                    },
+                },
+              "nojs":
+                {
+                  "de": "Zwei Karten: der Norddeutsche Bund 1867 und das Kaiserreich 1871 mit Süddeutschland und Elsass-Lothringen.",
+                  "en": "Two maps: the North German Confederation of 1867 and the empire of 1871 with southern Germany and Alsace-Lorraine.",
+                },
+            },
+            {
+              "type": "note",
+              "title": { "de": "Merke", "en": "Remember" },
+              "blocks":
+                [
+                  {
+                    "type": "text",
+                    "text":
+                      {
+                        "de": "1848/49 scheiterte die Einheit **von unten**, weil Bürger und Parlament zu wenig Macht hatten. 1871 kam sie **von oben**: Das Reich schufen vor allem Fürsten, Regierung und Krieg. Die Parlamente durften nur noch zustimmen. Österreich blieb draußen („kleindeutsch“).",
+                        "en": 'In 1848/49 unity from **below** failed because citizens and parliament had too little power. In 1871 it came from **above**: the empire was created mainly by princes, government and war. The parliaments could only agree. Austria stayed outside ("small German").',
+                      },
+                  },
+                ],
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "uebung",
+        "title": { "de": "Übung", "en": "Practice" },
+        "blocks":
+          [
+            {
+              "type": "ordering",
+              "id": "k3-rg-folge",
+              "text":
+                {
+                  "de": "Ordne den Weg zur Reichsgründung.",
+                  "en": "Put the road to the founding of the empire in order.",
+                },
+              "items":
+                [
+                  {
+                    "de": "Bismarck wird preußischer Ministerpräsident",
+                    "en": "Bismarck becomes Prussian prime minister",
+                  },
+                  { "de": "Preußen besiegt Österreich", "en": "Prussia defeats Austria" },
+                  { "de": "Der Norddeutsche Bund entsteht", "en": "The North German Confederation arises" },
+                  {
+                    "de": "Der König von Preußen wird in Versailles zum Kaiser ausgerufen",
+                    "en": "The king of Prussia is proclaimed emperor at Versailles",
+                  },
+                ],
+              "explanation":
+                { "de": "Die Daten sind 1862, 1866, 1867 und 1871.", "en": "The dates are 1862, 1866, 1867 and 1871." },
+            },
+            {
+              "type": "single-choice",
+              "id": "k3-rg-von-oben",
+              "text": { "de": "Was bedeutet „Einheit von oben“?", "en": 'What does "unity from above" mean?' },
+              "options":
+                [
+                  {
+                    "text":
+                      {
+                        "de": "Ein gewähltes Parlament in Frankfurt beschloss das Reich und rief den Kaiser selbst aus.",
+                        "en": "An elected parliament in Frankfurt decided on the empire and proclaimed the emperor itself.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Die Fürsten riefen den Kaiser aus, und zwar in Versailles.",
+                        "en": "The princes proclaimed the emperor, and they did so at Versailles.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Vor allem Fürsten, Regierung und Krieg schufen das Reich; Parlamente stimmten nur zu.",
+                        "en": "Mainly princes, government and war created the empire; parliaments only agreed.",
+                      },
+                    "correct": true,
+                    "info":
+                      {
+                        "de": "Reichstag und süddeutsche Landtage stimmten zu, entschieden hatten aber andere.",
+                        "en": "The Reichstag and the southern state parliaments agreed, but others had decided.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Die Bürger erkämpften das Reich in einer zweiten Revolution und setzten den Kaiser ein.",
+                        "en": "The citizens won the empire in a second revolution and installed the emperor.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Eine Revolution gab es 1848, und die Einheit scheiterte damals.",
+                        "en": "There was a revolution in 1848, and unity failed then.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Österreich und Preußen gründeten das Reich gemeinsam und teilten sich danach die Macht.",
+                        "en": "Austria and Prussia founded the empire together and then shared power.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Preußen besiegte Österreich 1866, und Österreich blieb draußen.",
+                        "en": "Prussia beat Austria in 1866, and Austria stayed outside.",
+                      },
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Das Reich schufen vor allem Fürsten, Regierung und Krieg. Die Parlamente durften nur noch zustimmen.",
+                  "en": "The empire was created mainly by princes, government and war. The parliaments could only agree.",
+                },
+            },
+            {
+              "type": "matching",
+              "id": "k3-rg-krieg",
+              "text": { "de": "Ordne jedem Krieg sein Ergebnis zu.", "en": "Match each war with its result." },
+              "pairs":
+                [
+                  {
+                    "left": { "de": "Gegen Dänemark", "en": "Against Denmark" },
+                    "right":
+                      { "de": "Schleswig und Holstein werden erobert", "en": "Schleswig and Holstein are conquered" },
+                  },
+                  {
+                    "left": { "de": "Gegen Österreich", "en": "Against Austria" },
+                    "right":
+                      {
+                        "de": "Der Deutsche Bund endet, Preußen führt den Norden",
+                        "en": "The German Confederation ends, Prussia leads the north",
+                      },
+                  },
+                  {
+                    "left": { "de": "Gegen Frankreich", "en": "Against France" },
+                    "right":
+                      {
+                        "de": "Das Kaiserreich entsteht und erhält Elsass-Lothringen",
+                        "en": "The empire is founded and gains Alsace-Lorraine",
+                      },
+                  },
+                ],
+              "distractors":
+                [
+                  {
+                    "de": "Die Paulskirche beschließt eine Verfassung",
+                    "en": "St Paul's Church passes a constitution",
+                  },
+                ],
+              "explanation": { "de": "Jeder Krieg brachte Preußen weiter.", "en": "Each war took Prussia further." },
+            },
+            {
+              "type": "true-false",
+              "id": "k3-rg-oesterreich",
+              "text":
+                {
+                  "de": "Nach 1866 gehörte Österreich zum Norddeutschen Bund.",
+                  "en": "After 1866 Austria belonged to the North German Confederation.",
+                },
+              "answer": false,
+              "explanation": { "de": "Österreich schied aus Deutschland aus.", "en": "Austria left Germany." },
+            },
+            {
+              "type": "number",
+              "id": "k3-rg-jahr",
+              "text":
+                {
+                  "de": "In welchem Jahr wurde das Kaiserreich ausgerufen?",
+                  "en": "In which year was the empire proclaimed?",
+                },
+              "answer": 1871,
+              "tolerance": 0,
+              "explanation": { "de": "Am 18. Januar 1871.", "en": "On 18 January 1871." },
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "quelle",
+        "title": { "de": "Quelle: Die Kaiserproklamation", "en": "Source: the imperial proclamation" },
+        "blocks":
+          [
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Wie sollte man sich an diesen Tag erinnern? Der Berliner Maler **Anton von Werner** malte die Szene in **vier Fassungen** (1877, 1882, 1885 und 1913). Erhalten ist nur die von 1885. Unten siehst du die zweite und die dritte.",
+                  "en": "How was this day to be remembered? The Berlin painter **Anton von Werner** painted the scene in **four versions** (1877, 1882, 1885 and 1913). Only the one of 1885 has survived. Below you see the second and the third.",
+                },
+            },
+            {
+              "type": "figure",
+              "image": "images/werner-kaiserproklamation-1882.jpg",
+              "alt":
+                {
+                  "de": "Gemälde einer Menge uniformierter Männer im Spiegelsaal, die auf einem Podest den neuen Kaiser mit erhobenen Helmen und Waffen hochleben lassen.",
+                  "en": "Painting of a crowd of uniformed men in the Hall of Mirrors cheering the new emperor on a dais with raised helmets and weapons.",
+                },
+              "caption":
+                {
+                  "de": "Anton von Werner: Die Kaiserproklamation in Versailles, 2. Fassung von 1882. Das Gemälde selbst ist nicht erhalten.",
+                  "en": "Anton von Werner: the proclamation of the German Empire at Versailles, second version of 1882. The painting itself has not survived.",
+                },
+              "source": "https://commons.wikimedia.org/wiki/File:Anton_von_Werner-Kaiserproklamation,_zweite_Fassung_1882-1.jpg",
+              "licence": "gemeinfrei",
+              "author": "Anton von Werner",
+            },
+            {
+              "type": "figure",
+              "image": "images/werner-kaiserproklamation-1885.jpg",
+              "alt":
+                {
+                  "de": "Gemälde der Kaiserproklamation im Spiegelsaal; im Zentrum steht Bismarck in weißer Uniform vor dem Podest mit dem Kaiser.",
+                  "en": "Painting of the imperial proclamation in the Hall of Mirrors; Bismarck in a white uniform stands at the centre in front of the dais with the emperor.",
+                },
+              "caption":
+                {
+                  "de": "Dieselbe Szene in der 3. Fassung von 1885: Bismarck steht nun in weißer Uniform im Mittelpunkt.",
+                  "en": "The same scene in the third version of 1885: Bismarck now stands at the centre in a white uniform.",
+                },
+              "source": "https://commons.wikimedia.org/wiki/File:A_v_Werner_-_Kaiserproklamation_am_18_Januar_1871_(3._Fassung_1885).jpg",
+              "licence": "gemeinfrei",
+              "author": "Anton von Werner",
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Wer steht im Mittelpunkt?** In der dritten Fassung fällt Bismarck in weißer Uniform besonders auf. Zu sehen sind vor allem Fürsten und Offiziere, nicht das Volk. Die Bilder zeigen also, wie man die Reichsgründung sehen sollte.",
+                  "en": "**Who is at the centre?** In the third version Bismarck stands out in a white uniform. You see mainly princes and officers, not the people. So the pictures show how the founding was meant to be seen.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Wer hat das Bild wann und wozu gemalt? Das Quellenkärtchen beantwortet diese Fragen. Ein „Überrest“ ist in der Zeit selbst entstanden. Eine „Tradition“ will Späteren davon berichten.",
+                  "en": "Who painted the picture, when and why? The source card answers these questions. “Remains” come from the time itself. A “tradition” is meant to tell later people about it.",
+                },
+            },
+            {
+              "type": "table",
+              "caption": { "de": "Quellenkärtchen", "en": "Source card" },
+              "rows":
+                [
+                  [
+                    { "de": "Was?", "en": "What?" },
+                    {
+                      "de": "Gemälde „Die Proklamierung des Deutschen Kaiserreiches“, vier Fassungen; erhalten ist nur die von 1885",
+                      "en": 'Painting "The Proclamation of the German Empire", four versions; only the one of 1885 has survived',
+                    },
+                  ],
+                  [
+                    { "de": "Wer?", "en": "Who?" },
+                    { "de": "Anton von Werner, Maler in Berlin", "en": "Anton von Werner, painter in Berlin" },
+                  ],
+                  [
+                    { "de": "Wann?", "en": "When?" },
+                    {
+                      "de": "1877, 1882, 1885, 1913; das Ereignis war 1871",
+                      "en": "1877, 1882, 1885, 1913; the event was in 1871",
+                    },
+                  ],
+                  [
+                    { "de": "Für wen?", "en": "For whom?" },
+                    {
+                      "de": "Für Kaiser und Bismarck und das Publikum im Reich",
+                      "en": "For the emperor, Bismarck and the public in the empire",
+                    },
+                  ],
+                  [
+                    { "de": "Warum?", "en": "Why?" },
+                    {
+                      "de": "Es sollte Preußens Sieg und die Rolle der Fürsten feiern",
+                      "en": "It was meant to celebrate Prussia's victory and the princes' role",
+                    },
+                  ],
+                  [
+                    { "de": "Überrest oder Tradition?", "en": "Remains or tradition?" },
+                    {
+                      "de": "Tradition: Jahre später gemalt, um Späteren den Tag zu zeigen, und bewusst inszeniert",
+                      "en": "Tradition: painted years later to show later people the day, and deliberately staged",
+                    },
+                  ],
+                ],
+              "header": [{ "de": "Frage", "en": "Question" }, { "de": "Antwort", "en": "Answer" }],
+              "rowHeaders": true,
+            },
+            {
+              "type": "single-choice",
+              "id": "k3-rg-bild",
+              "text":
+                {
+                  "de": "Was verrät das Gemälde von Anton von Werner über die Reichsgründung?",
+                  "en": "What does Anton von Werner's painting reveal about the founding of the empire?",
+                },
+              "options":
+                [
+                  {
+                    "text":
+                      {
+                        "de": "Es zeigt den Tag genau so, wie ein Foto ihn festgehalten hätte.",
+                        "en": "It shows the day exactly as a photograph would have caught it.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Werner malte es Jahre später und veränderte Einzelheiten.",
+                        "en": "Werner painted it years later and changed details.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Es zeigt, dass der Reichstag damals den Kaiser gewählt hat.",
+                        "en": "It shows that the Reichstag elected the emperor at the time.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Den Kaiser riefen Fürsten aus. Eine Wahl gab es nicht.",
+                        "en": "Princes proclaimed the emperor. There was no election.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Es zeigt, wie das Volk in Versailles den Kaiser feierte.",
+                        "en": "It shows how the people celebrated the emperor in Versailles.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Zu sehen sind Fürsten und Offiziere, nicht das Volk.",
+                        "en": "You see princes and officers, not the people.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Es zeigt die Sicht der Fürsten und Offiziere, das Volk fehlt.",
+                        "en": "It shows the view of princes and officers; the people are missing.",
+                      },
+                    "correct": true,
+                    "info":
+                      {
+                        "de": "Das Bild ist gestaltet: Es stellt Fürsten und Offiziere in den Mittelpunkt.",
+                        "en": "The picture is staged: it puts princes and officers at the centre.",
+                      },
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Ein Gemälde zeigt eine Sicht: Hier feiern Fürsten und Offiziere, das Volk fehlt.",
+                  "en": "A painting shows a point of view: here princes and officers celebrate, and the people are missing.",
+                },
+              "hint":
+                {
+                  "de": "Frage: Wer ist auf dem Bild, wer fehlt?",
+                  "en": "Ask: who is in the picture, who is missing?",
+                },
+            },
+          ],
+      },
+    ],
+}

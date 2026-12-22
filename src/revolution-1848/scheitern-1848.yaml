@@ -1,0 +1,407 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das Scheitern der Revolution
+  en: The failure of the revolution
+description:
+  de: Warum die Revolution von 1848/49 scheiterte und was von ihr blieb.
+  en: Why the revolution of 1848/49 failed and what remained.
+competencies:
+  - scheitern-1848
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Ziel und Einstieg
+      en: Goal and start
+    blocks:
+      - type: text
+        text:
+          de:
+            "**Das kannst du danach:** erklären, warum die Revolution von 1848/49 scheiterte und was von ihr blieb. Du weißt
+            schon, was in der Verfassung der Paulskirche stand."
+          en:
+            "**After this page you can:** explain why the revolution of 1848/49 failed and what remained of it. You already
+            know what was in the constitution of St Paul's Church."
+      - type: text
+        text:
+          de:
+            Im März 1849 stand die Verfassung auf dem Papier. Nun brauchte sie einen Kaiser, der sie annahm, und Macht, um sie
+            durchzusetzen.
+          en: In March 1849 the constitution was on paper. Now it needed an emperor to accept it and the power to enforce it.
+  - type: section
+    id: erklaerung
+    title:
+      de: Warum es scheiterte
+      en: Why it failed
+    blocks:
+      - type: text
+        text:
+          de:
+            "**Die Krone:** Im April 1849 bot die Nationalversammlung dem preußischen König Friedrich Wilhelm IV. die Kaiserkrone
+            an. Er lehnte ab. Er glaubte, Gott habe ihm seine Herrschaft gegeben. Deshalb wollte er keine Krone von Abgeordneten,
+            sondern nur mit Zustimmung der Fürsten."
+          en:
+            "**The crown:** in April 1849 the National Assembly offered the Prussian king Frederick William IV the imperial
+            crown. He refused. He believed that God had given him his rule. So he did not want a crown from delegates, only one
+            with the princes' consent."
+      - type: text
+        text:
+          de:
+            "**Die Fürsten schlagen zurück:** Die mächtigsten Fürsten, vor allem in Preußen, wollten ihre Macht nicht teilen.
+            Heer und Beamte gehorchten ihnen weiterhin. Deshalb fühlten sie sich wieder stark und ließen ihre Truppen marschieren."
+          en:
+            "**The princes strike back:** the most powerful princes, above all in Prussia, did not want to share their power.
+            The army and the officials still obeyed them. So they felt strong again and sent in their troops."
+      - type: text
+        text:
+          de:
+            "**Kampf um die Verfassung:** Vor allem Demokraten und viele einfache Leute wollten die neuen Rechte nicht aufgeben.
+            Sie erhoben sich, etwa in Baden und Sachsen. Preußische Soldaten schlugen die Aufstände nieder. Die Nationalversammlung
+            wurde aufgelöst."
+          en:
+            "**The fight for the constitution:** above all Democrats and many ordinary people did not want to give up the new
+            rights. They rose up, for example in Baden and Saxony. Prussian soldiers put down the uprisings. The National Assembly
+            was dissolved."
+      - type: text
+        text:
+          de:
+            "**Uneinigkeit:** Die Liberalen wollten Reformen ohne Umsturz und fürchteten Gewalt. Viele Demokraten wollten dagegen
+            eine Republik, und Arbeiter vor allem ein Ende ihrer Not. Deshalb standen sie nicht fest zusammen."
+          en:
+            "**Disunity:** the Liberals wanted reforms without an overthrow and feared violence. Many Democrats, however, wanted
+            a republic, and workers above all an end to their hardship. So they did not stand firmly together."
+      - type: text
+        text:
+          de: Warum konnte sich die Nationalversammlung nicht durchsetzen? Die Tabelle fasst vier Gründe zusammen.
+          en: Why could the National Assembly not get its way? The table sums up four reasons.
+      - type: table
+        caption:
+          de: Gründe für das Scheitern
+          en: Reasons for the failure
+        rows:
+          - - de: Keine eigene Macht
+              en: No power of its own
+            - de: Das Parlament hatte kein Heer und keine Beamten, die ihm gehorchten.
+              en: The parliament had no army and no officials who obeyed it.
+          - - de: Streit um Österreich
+              en: Dispute over Austria
+            - de: Die Frage „großdeutsch oder kleindeutsch“ kostete viel Zeit.
+              en: The question "greater or Lesser German" cost a lot of time.
+          - - de: Die Fürsten blieben stark
+              en: The princes stayed strong
+            - de: Sie behielten ihr Heer und ihre Beamten.
+              en: They kept their army and their officials.
+          - - de: Uneinigkeit der Revolutionäre
+              en: Disunity of the revolutionaries
+            - de: Liberale, Demokraten und Arbeiter wollten Verschiedenes.
+              en: Liberals, Democrats and workers wanted different things.
+        header:
+          - de: Grund
+            en: Reason
+          - de: Erklärung
+            en: Explanation
+        rowHeaders: true
+      - type: text
+        text:
+          de:
+            "**Was blieb?** Die Grundrechte galten auf dem Papier, wurden aber vielerorts nicht beachtet und 1851 aufgehoben.
+            Trotzdem wurden die **Grundrechte** ein Vorbild für spätere Verfassungen. Die Deutschen hatten erlebt, wie ein Parlament
+            arbeitet, und **Schwarz-Rot-Gold** blieb als Zeichen. Viele Demokraten flohen aus Angst vor Verfolgung, zum Beispiel
+            nach Amerika."
+          en:
+            "**What remained?** The basic rights applied on paper, but in many places they were ignored, and in 1851 they were
+            abolished. Still, the **basic rights** became a model for later constitutions. Germans had seen how a parliament works,
+            and **black-red-gold** remained as a symbol. Many democrats fled for fear of persecution, for example to America."
+      - type: text
+        text:
+          de: Was hatte die Revolution 1849 bei Einheit und Freiheit erreicht? Lies es an der Waage ab. Gestrichelte Umrisse sind Pläne, aus denen nichts wurde.
+          en: What had the revolution achieved for unity and freedom by 1849? Read it from the scales. Dashed outlines are plans that came to nothing.
+      - type: labelled-figure
+        image: images/waage-2.svg
+        alt:
+          de:
+            "Eine Waage mit zwei Schalen auf gleicher Höhe. In beiden liegen nur gestrichelte Umrisse: links Einheit, rechts
+            Freiheit."
+          en: "A balance with two pans at the same height. Both hold only dashed outlines: unity on the left, freedom on the right."
+        caption:
+          de: "Die Waage „Einheit – Freiheit“ 1849: Das Reich kam nicht zustande, und die Grundrechte wurden 1851 aufgehoben."
+          en: 'The scales "unity – freedom" in 1849: the empire never came into being, and the basic rights were abolished in 1851.'
+        legend: true
+        source:
+          de: eigene Zeichnung
+          en: own drawing
+        licence: CC0-1.0
+        labels:
+          - marker: E
+            x: 22
+            y: 58
+            text:
+              de: "Einheit: Reichsverfassung, aber kein Reich"
+              en: "Unity: an imperial constitution but no empire"
+          - marker: F
+            x: 78
+            y: 58
+            text:
+              de: "Freiheit: Grundrechte auf dem Papier, 1851 aufgehoben"
+              en: "Freedom: basic rights on paper, abolished in 1851"
+      - type: note
+        title:
+          de: Merke
+          en: Remember
+        blocks:
+          - type: text
+            text:
+              de:
+                Das Parlament hatte Pläne für Einheit und Freiheit, aber **keine Macht**, sie durchzusetzen. Die Macht lag bei
+                den Fürsten und ihren Heeren.
+              en:
+                The parliament had plans for unity and freedom but **no power** to enforce them. Power lay with the princes and
+                their armies.
+  - type: section
+    id: uebung
+    title:
+      de: Übung und Urteil
+      en: Practice and judgement
+    blocks:
+      - type: multiple-choice
+        id: k2-sc-gruende
+        text:
+          de: Welche Gründe führten zum Scheitern?
+          en: Which reasons led to the failure?
+        options:
+          - text:
+              de: Das Parlament hatte kein eigenes Heer.
+              en: The parliament had no army of its own.
+            correct: true
+            info:
+              de: Ohne Soldaten konnte es nichts erzwingen.
+              en: Without soldiers it could enforce nothing.
+          - text:
+              de: Frankreich besiegte die Revolution militärisch.
+              en: France defeated the revolution militarily.
+            correct: false
+            info:
+              de: Preußische und andere deutsche Truppen schlugen sie nieder.
+              en: Prussian and other German troops put it down.
+          - text:
+              de: Die Fürsten behielten ihr Heer und ihre Beamten.
+              en: The princes kept their army and their officials.
+            correct: true
+            info:
+              de: Damit konnten sie zurückschlagen.
+              en: With that they could strike back.
+          - text:
+              de: Die Nationalversammlung konnte sich auf keine Verfassung einigen.
+              en: The National Assembly could not agree on any constitution.
+            correct: false
+            info:
+              de: Sie beschloss im März 1849 die Reichsverfassung.
+              en: It adopted the imperial constitution in March 1849.
+          - text:
+              de: Der Streit um Österreich kostete viel Zeit.
+              en: The dispute over Austria cost much time.
+            correct: true
+            info:
+              de: Die Revolution verlor Schwung.
+              en: The revolution lost momentum.
+        explanation:
+          de:
+            Das Parlament konnte ohne Heer nichts erzwingen. Die Fürsten dagegen konnten zurückschlagen, und der lange Streit
+            um Österreich nahm der Revolution den Schwung.
+          en:
+            Without an army the parliament could force nothing. The princes, by contrast, could strike back, and the long dispute
+            over Austria cost the revolution its momentum.
+      - type: single-choice
+        id: k2-sc-krone
+        text:
+          de: Warum lehnte der preußische König die Kaiserkrone ab?
+          en: Why did the Prussian king refuse the imperial crown?
+        options:
+          - text:
+              de: Er fürchtete einen Krieg mit Frankreich, wenn er die Kaiserkrone annahm.
+              en: He feared a war with France if he accepted the imperial crown.
+            correct: false
+            info:
+              de: "Er sorgte sich eher um Gegner in Deutschland: Österreich und andere Fürsten."
+              en: "He was more worried about opponents in Germany: Austria and other princes."
+          - text:
+              de: Er war schon Kaiser von Österreich und wollte sein Reich nicht teilen.
+              en: He was already emperor of Austria and did not want to share his realm.
+            correct: false
+            info:
+              de: Er war König von Preußen.
+              en: He was king of Prussia.
+          - text:
+              de: Er wollte keine Krone von gewählten Abgeordneten annehmen.
+              en: He did not want to accept a crown from elected delegates.
+            correct: true
+            info:
+              de: Er sah seine Herrschaft als von Gott gegeben an (Gottesgnadentum) und wollte die Fürsten nicht gegen sich haben.
+              en: He saw his rule as given by God (divine right) and did not want the princes against him.
+          - text:
+              de: Das Parlament verlangte, dass er auf den Thron in Preußen verzichtete.
+              en: The parliament demanded that he give up the throne in Prussia.
+            correct: false
+            info:
+              de: Davon stand nichts im Angebot.
+              en: Nothing of this was in the offer.
+        explanation:
+          de:
+            "Er glaubte an das Gottesgnadentum: Gott habe ihm die Herrschaft gegeben, nicht das Volk. Außerdem wollte er die
+            Fürsten nicht gegen sich haben."
+          en:
+            "He believed in divine right: God, not the people, had given him his rule. He also did not want the princes against
+            him."
+      - type: matching
+        id: k2-sc-blieb
+        text:
+          de: Was blieb von der Revolution? Ordne zu.
+          en: What remained of the revolution? Match.
+        pairs:
+          - left:
+              de: Grundrechte
+              en: Basic rights
+            right:
+              de: 1851 aufgehoben, später trotzdem ein Vorbild
+              en: abolished in 1851, yet a model later
+          - left:
+              de: Schwarz-Rot-Gold
+              en: Black-red-gold
+            right:
+              de: Zeichen für den Wunsch nach Einheit und Freiheit
+              en: sign of the wish for unity and freedom
+          - left:
+              de: Viele Demokraten
+              en: Many democrats
+            right:
+              de: Flucht vor Verfolgung, etwa nach Amerika
+              en: flight from persecution, for instance to America
+        distractors:
+          - de: Seit 1849 überall dauerhaft geltendes Recht
+            en: permanent law everywhere from 1849
+          - de: Die Fahne eines gemeinsamen Reiches seit 1849
+            en: the flag of a shared empire from 1849
+          - de: Ministerämter in der preußischen Regierung
+            en: ministerial posts in the Prussian government
+        explanation:
+          de: Obwohl die Revolution scheiterte, wirkte vieles später weiter.
+          en: Although the revolution failed, much of it had a later effect.
+      - type: true-false
+        id: k2-sc-ende
+        text:
+          de: Die Verfassung der Paulskirche trat 1849 in Kraft.
+          en: The constitution of St Paul's Church came into force in 1849.
+        answer: false
+        explanation:
+          de:
+            Der preußische König und mehrere Fürsten lehnten sie ab. Nur die Grundrechte traten auf dem Papier in Kraft, wurden
+            aber 1851 aufgehoben.
+          en:
+            The Prussian king and several princes rejected it. Only the basic rights came into force on paper, and they were
+            abolished in 1851.
+      - type: single-choice
+        id: k2-sc-urteil
+        text:
+          de: "Dein Urteil zur Leitfrage: Was war 1849 aus Einheit und Freiheit geworden?"
+          en: "Your judgement on the key question: what had become of unity and freedom in 1849?"
+        options:
+          - text:
+              de: Die Einheit scheiterte, aber die Grundrechte galten seitdem dauerhaft.
+              en: Unity failed, but the basic rights applied permanently from then on.
+            correct: false
+            info:
+              de: Die Grundrechte wurden vielerorts nicht beachtet und 1851 aufgehoben.
+              en: The basic rights were ignored in many places and abolished in 1851.
+          - text:
+              de: Das Reich entstand nicht, und die Grundrechte hielten nur kurz auf dem Papier.
+              en: No empire arose, and the basic rights lasted only briefly on paper.
+            correct: true
+            info:
+              de: Dem Parlament fehlte die Macht, beides durchzusetzen.
+              en: The parliament lacked the power to enforce either.
+          - text:
+              de: Die Freiheit scheiterte, aber ein kleindeutsches Reich entstand schon 1849.
+              en: Freedom failed, but a Lesser German empire arose as early as 1849.
+            correct: false
+            info:
+              de: Der König lehnte die Krone ab, deshalb entstand kein Reich.
+              en: The king refused the crown, so no empire arose.
+          - text:
+              de: Beides scheiterte, weil die Nationalversammlung keine Verfassung fertigstellte.
+              en: Both failed because the National Assembly never finished a constitution.
+            correct: false
+            info:
+              de: Die Verfassung war im März 1849 fertig. Es fehlte die Macht.
+              en: The constitution was finished in March 1849. What was missing was power.
+        explanation:
+          de: Die Revolution scheiterte, weil dem Parlament die Macht fehlte. Die Fürsten hatten sie.
+          en: The revolution failed because the parliament lacked power. The princes had it.
+      - type: open-task
+        id: k2-sc-lage
+        task:
+          de:
+            Beschreibe in eigenen Worten, wie die Lage in Deutschland Anfang 1848 war und was die Menschen dazu brachte, sich
+            gegen die Herrschaft der Fürsten zu erheben.
+          en:
+            Describe in your own words what the situation in Germany was like in early 1848 and what drove people to rise up
+            against the rule of the princes.
+        points:
+          - text:
+              de: "Lage: Die Fürsten herrschten, es gab Zensur und keinen gemeinsamen Staat."
+              en: "Situation: the princes ruled, there was censorship and no shared state."
+            source: /revolution-1848/revolution-1848/#erklaerung
+          - text:
+              de: "Not: Nach Missernten war Essen teuer, viele waren arm."
+              en: "Hardship: after bad harvests food was expensive and many were poor."
+            source: /revolution-1848/revolution-1848/#erklaerung
+          - text:
+              de: "Ziele: Liberale wollten Verfassung und Parlament, Demokraten mehr Mitbestimmung, Ärmere ein Ende der Not."
+              en: "Aims: Liberals wanted a constitution and a parliament, Democrats more say, poorer people an end to hardship."
+            source: /revolution-1848/revolution-1848/#erklaerung
+          - text:
+              de: "Anlass: Der Sturz des Königs in Paris machte Mut."
+              en: "Trigger: the fall of the king in Paris gave people courage."
+            source: /revolution-1848/revolution-1848/#erklaerung
+          - text:
+              de: Ganze Sätze mit Begründung (weil, deshalb).
+              en: Full sentences with reasons (because, so).
+            kind: form
+        solution:
+          de:
+            Anfang 1848 regierten in Deutschland die Fürsten, ohne das Volk zu fragen. Es gab Zensur und keinen gemeinsamen
+            Staat. Weil die Ernten schlecht gewesen waren, war Essen teuer, und viele Menschen litten Not. Deshalb waren viele
+            unzufrieden. Die Liberalen wollten eine Verfassung und ein Parlament, die Demokraten noch mehr Mitbestimmung, und
+            ärmere Menschen hofften auf ein Ende der Not. Als im Februar 1848 die Menschen in Paris ihren König stürzten, fassten
+            auch viele Deutsche Mut und erhoben sich.
+          en:
+            In early 1848 the princes ruled Germany without asking the people. There was censorship and no shared state. Because
+            the harvests had been bad, food was expensive and many people suffered hardship. So many were discontented. The Liberals
+            wanted a constitution and a parliament, the Democrats even more say, and poorer people hoped for an end to hardship.
+            When people in Paris overthrew their king in February 1848, many Germans took courage and rose up too.
+scope:
+  de:
+    "Die Seite erklärt, warum die Revolution von 1848/49 scheiterte und was von ihr blieb. Im April 1849 bot die Nationalversammlung
+    Friedrich Wilhelm IV. von Preußen die Kaiserkrone an. Er lehnte ab, weil er seine Herrschaft als von Gott gegeben ansah,
+    keine Krone von Abgeordneten wollte und die anderen Fürsten nicht gegen sich haben wollte. Die mächtigsten Fürsten, vor
+    allem in Preußen, fühlten sich wieder stark, denn Heer und Beamte gehorchten ihnen. Demokraten und andere kämpften etwa
+    in Baden und Sachsen für die Verfassung; preußische Soldaten schlugen die Aufstände nieder, die Nationalversammlung wurde
+    aufgelöst. Gründe des Scheiterns: keine eigene Macht des Parlaments, langer Streit um Österreich, starke Fürsten, Uneinigkeit
+    von Liberalen, Demokraten und Arbeitern. Die Grundrechte galten auf dem Papier, wurden vielerorts nicht beachtet und 1851
+    aufgehoben. Es blieben die Grundrechte als Vorbild, die Erfahrung eines Parlaments und die Farben Schwarz-Rot-Gold. Viele
+    Demokraten flohen. Urteil: das Reich entstand nicht, und die Grundrechte hielten nur kurz auf dem Papier. Die offene Aufgabe
+    fragt nach der Lage Anfang 1848 und den Gründen für den Aufstand: Fürstenherrschaft, Zensur, kein gemeinsamer Staat, Not
+    nach Missernten, Anlass Revolution in Paris; Liberale wollten Verfassung und Parlament, Demokraten mehr Mitbestimmung,
+    ärmere Menschen ein Ende der Not."
+  en:
+    "The page explains why the revolution of 1848/49 failed and what remained of it. In April 1849 the National Assembly
+    offered Frederick William IV of Prussia the imperial crown. He refused because he saw his rule as given by God, did not
+    want a crown from delegates and did not want the other princes against him. The most powerful princes, above all in Prussia,
+    felt strong again because the army and the officials obeyed them. Democrats and others fought for the constitution, for
+    example in Baden and Saxony; Prussian soldiers put down the uprisings and the National Assembly was dissolved. Reasons
+    for the failure: the parliament had no power of its own, a long dispute over Austria, strong princes, disagreement between
+    Liberals, Democrats and workers. The basic rights applied on paper, were ignored in many places and abolished in 1851.
+    What remained were the basic rights as a model, the experience of a parliament and the colours black-red-gold. Many democrats
+    fled. Judgement: no empire arose, and the basic rights lasted only briefly on paper. The open task asks about the situation
+    in early 1848 and the reasons for the uprising: rule by princes, censorship, no shared state, hardship after bad harvests,
+    the revolution in Paris as trigger; Liberals wanted a constitution and a parliament, Democrats more say, poorer people
+    an end to hardship."

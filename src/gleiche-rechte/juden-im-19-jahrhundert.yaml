@@ -1,0 +1,888 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+{
+  "title": { "de": "Juden im 19. Jahrhundert", "en": "Jews in the 19th century" },
+  "description":
+    {
+      "de": "Wie Juden gleiche Rechte erhielten und zugleich auf einen neuen Judenhass trafen.",
+      "en": "How Jews gained equal rights and at the same time met a new hatred of Jews.",
+    },
+  "competencies": ["juden-im-19-jahrhundert"],
+  "scope":
+    {
+      "de": "Juden im 19. Jahrhundert: Lage (ausgegrenzt, Sonderregeln); Preußisches Edikt 1812 (Staatsbürger, im Rahmen der Reformen nach der Niederlage gegen Napoleon, Staatsämter blieben offen); Hep-Hep-Unruhen 1819; Gabriel Riesser (Jurist, durfte in Hamburg nicht Anwalt werden, Paulskirche); Grundrechte 1848/49 mit Gleichheit unabhängig vom Glauben, galten nur kurz, 1851 aufgehoben, Verfassung trat nicht in Kraft; Gesetz 1869, ab 1871 im Reich; Martin Lövinson: Hoffnung und Schranken; Krise ab 1873, Sündenböcke; Treitschke 1879, Berliner Antisemitismusstreit, Wort Antisemitismus; Widerspruch (Moses Aron Nadyr, Theodor Mommsen); Waage Einheit und Freiheit; Grundgesetz Artikel 3.",
+      "en": "Jews in the 19th century: situation (excluded, special rules); Prussian edict of 1812 (citizens, part of the reforms after the defeat by Napoleon, state offices left open); Hep-Hep riots 1819; Gabriel Riesser (jurist, not allowed to become a lawyer in Hamburg, St Paul's Church); basic rights of 1848/49 with equality regardless of faith, applied only briefly, repealed in 1851, constitution never came into force; law of 1869, in the empire from 1871; Martin Lövinson: hope and barriers; crisis from 1873, scapegoats; Treitschke 1879, Berlin antisemitism dispute, the word antisemitism; opposition (Moses Aron Nadyr, Theodor Mommsen); scales of unity and freedom; Article 3 of the Basic Law.",
+    },
+  "blocks":
+    [
+      {
+        "type": "section",
+        "id": "einstieg",
+        "title": { "de": "Ziel und Einstieg", "en": "Goal and start" },
+        "blocks":
+          [
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Das kannst du danach:** beschreiben, wie Juden im 19. Jahrhundert gleiche Rechte erhielten und zugleich ein neuer Judenhass entstand. Dabei hilft dir, was du über Juden im Mittelalter und die Reichsgründung weißt.",
+                  "en": "**After this page you can:** describe how Jews gained equal rights in the 19th century while a new hatred of Jews arose. What you know about Jews in the Middle Ages and the founding of the empire will help you.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Die Lage um 1800.** In den deutschen Staaten galten für Juden eigene Regeln. Viele Berufe und alle Staatsämter waren ihnen verschlossen. Die meisten waren keine Bürger mit vollen Rechten.",
+                  "en": "**The situation around 1800.** In the German states special rules applied to Jews. Many jobs and all state offices were closed to them. Most were not citizens with full rights.",
+                },
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "erklaerung",
+        "title": { "de": "Gleiche Rechte: ein langer Weg", "en": "Equal rights: a long road" },
+        "blocks":
+          [
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Preußen, 1812.** Ein Edikt ist ein Gesetz, das ein König erlässt. Preußen hatte 1806 gegen Napoleon verloren. Danach erneuerte es seinen Staat: Mehr Menschen sollten Bürger sein und für den Staat Verantwortung tragen. Deshalb machte der König viele Juden zu Staatsbürgern. Staatsämter blieben ihnen trotzdem weitgehend verschlossen.",
+                  "en": "**Prussia, 1812.** An edict is a law issued by a king. Prussia had lost to Napoleon in 1806. Afterwards it renewed its state: more people were to be citizens and take responsibility for the state. So the king made many Jews citizens. State offices nevertheless stayed largely closed to them.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Das Edikt galt nur für Juden, die schon eine Erlaubnis zum Wohnen hatten, etwa einen „Schutzbrief“. Nicht alle Menschen waren mit mehr Rechten für Juden einverstanden. 1819 griffen Menschen in vielen Städten Juden, ihre Häuser und Läden an. Die Angreifer riefen „Hep! Hep!“, um Juden zu verspotten. Diese „Hep-Hep-Unruhen“ entstanden auch aus Neid und Not.",
+                  "en": 'The edict applied only to Jews who already had permission to live there, for example a "letter of protection". Not everyone agreed with more rights for Jews. In 1819 people in many towns attacked Jews, their houses and shops. The attackers shouted "Hep! Hep!" to mock Jews. Envy and hardship were among the reasons for these "Hep-Hep riots".',
+                },
+            },
+            {
+              "type": "figure",
+              "image": "images/gabriel-riesser-postkarte-um-1900.jpg",
+              "alt":
+                {
+                  "de": "Braunes Bildnis eines Mannes mit lockigem Haar und Halstuch, der in einem Sessel sitzt und eine Brille hält; neben ihm liegen Bücher.",
+                  "en": "Brown portrait of a curly-haired man with a cravat, sitting in an armchair holding spectacles, with books beside him.",
+                },
+              "caption":
+                {
+                  "de": "Gabriel Riesser auf einer Postkarte um 1900.",
+                  "en": "Gabriel Riesser on a postcard of about 1900.",
+                },
+              "source": "https://sammlung.jmw.at/objekt/005250",
+              "licence": "CC0-1.0",
+              "author":
+                {
+                  "de": "Deutsch-Israelitischer Gemeindebund; Verlag J. Wieland & Co.; Jüdisches Museum Wien",
+                  "en": "German-Israelite Community Association; publisher J. Wieland & Co.; Jewish Museum Vienna",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Gabriel Riesser** (1806 bis 1863) hatte Recht studiert, durfte aber in Hamburg nicht als Anwalt arbeiten, weil er Jude war. Er wollte Deutscher und Bürger sein, ohne seinen Glauben aufzugeben. Deshalb schrieb und sprach er für gleiche Rechte.",
+                  "en": "**Gabriel Riesser** (1806 to 1863) had studied law but was not allowed to work as a lawyer in Hamburg because he was a Jew. He wanted to be a German and a citizen without giving up his faith. That is why he wrote and spoke for equal rights.",
+                },
+            },
+            {
+              "type": "quote",
+              "text":
+                {
+                  "de": "Die Religion hat ihren Glauben, der Staat hat seine Gesetze; […] der Gehorsam gegen die Gesetze macht zum Bürger des Staates; […]",
+                  "en": "Religion has its faith, the state has its laws; [...] obedience to the laws makes one a citizen of the state; [...]",
+                },
+              "origin":
+                {
+                  "author": { "de": "Gabriel Riesser", "en": "Gabriel Riesser" },
+                  "work":
+                    {
+                      "de": "Verteidigung der bürgerlichen Gleichstellung der Juden",
+                      "en": "Defence of the civil equality of the Jews (own translation)",
+                    },
+                  "year": 1831,
+                },
+              "source":
+                {
+                  "de": "Altona 1831, nach germanhistorydocs.org, Dok. 341",
+                  "en": "Altona 1831, after germanhistorydocs.org, doc. 341",
+                },
+              "licence": "gemeinfrei",
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Riesser meint: Bürger ist, wer die Gesetze befolgt, egal was er glaubt.",
+                  "en": "Riesser means that whoever obeys the laws is a citizen, whatever their faith.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Revolution, 1849.** 1848/49 saß Riesser im Parlament in der Paulskirche. Die Liberalen dort schrieben in die Grundrechte: Der Glaube darf die Rechte eines Bürgers nicht beschränken. Diese Grundrechte galten aber nur kurz und wurden 1851 aufgehoben. Die Verfassung trat nicht in Kraft.",
+                  "en": "**Revolution, 1849.** In 1848/49 Riesser sat in the parliament in St Paul's Church. The liberals there wrote into the basic rights that faith must not limit a citizen's rights. But these basic rights applied only briefly and were repealed in 1851. The constitution never came into force.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Das Gesetz, 1869.** Der Norddeutsche Bund hatte ein gewähltes Parlament, den Reichstag. Er beschloss 1869, was die Liberalen lange gefordert hatten. 1871 galt es im ganzen Kaiserreich.",
+                  "en": "**The law, 1869.** The North German Confederation had an elected parliament, the Reichstag. In 1869 it passed what the liberals had long demanded. In 1871 it applied in the whole German Empire.",
+                },
+            },
+            {
+              "type": "quote",
+              "text":
+                {
+                  "de": "[…] Alle noch bestehenden, aus der Verschiedenheit des religiösen Bekenntnisses hergeleiteten Beschränkungen der bürgerlichen und staatsbürgerlichen Rechte werden hierdurch aufgehoben. […]",
+                  "en": "[...] All remaining restrictions on civil and political rights derived from differences in religious confession are hereby abolished. [...]",
+                },
+              "origin":
+                {
+                  "author": { "de": "Norddeutscher Bund", "en": "North German Confederation" },
+                  "work":
+                    {
+                      "de": "Gesetz über die Gleichberechtigung der Konfessionen",
+                      "en": "Law on the equal rights of religious denominations (own translation)",
+                    },
+                  "year": { "de": "1869", "en": "1869" },
+                },
+              "source":
+                {
+                  "de": "Bundesgesetzblatt 1869, nach germanhistorydocs.org, Dok. 598",
+                  "en": "Bundesgesetzblatt 1869, after germanhistorydocs.org, doc. 598",
+                },
+              "licence": "gemeinfrei",
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "„Konfession“ ist hier das religiöse Bekenntnis, also der Glaube.",
+                  "en": '"Confession" here means the religious faith a person belongs to.',
+                },
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "familie",
+        "title": { "de": "Was bedeutete das für eine Familie?", "en": "What did this mean for a family?" },
+        "blocks":
+          [
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Martin Lövinson** (1859 bis 1930) wuchs in einer jüdischen Familie in Berlin auf und wurde Jurist. 1924 erinnerte er sich an die Zeit um 1869.",
+                  "en": "**Martin Lövinson** (1859 to 1930) grew up in a Jewish family in Berlin and became a jurist. In 1924 he remembered the time around 1869.",
+                },
+            },
+            {
+              "type": "quote",
+              "text":
+                {
+                  "de": "[…] man konnte nicht ahnen, daß die Gesellschaft und die Praxis der Behörden noch lange diese Schranken beachten und neue aufrichten würden. […] So war denn auch in unsern Kreisen die Freude und Hoffnung eine fast unbeschreibliche. […]",
+                  "en": "[...] one could not foresee that society and the practice of the authorities would still observe these barriers for a long time and set up new ones. [...] So in our circles too the joy and hope were almost indescribable. [...]",
+                },
+              "origin":
+                {
+                  "author": { "de": "Martin Lövinson", "en": "Martin Lövinson" },
+                  "work":
+                    { "de": "Geschichte meines Lebens, Teil I", "en": "Story of my life, part I (own translation)" },
+                  "year": 1924,
+                },
+              "source":
+                {
+                  "de": "Berlin 1924; nach M. Richarz (Hg.), Jüdisches Leben in Deutschland, Bd. 1, 1976, und germanhistorydocs.org, Dok. 1795",
+                  "en": "Berlin 1924; after M. Richarz (ed.), Jüdisches Leben in Deutschland, vol. 1, 1976, and germanhistorydocs.org, doc. 1795",
+                },
+              "licence": "gemeinfrei",
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Lövinson meint: 1869 hofften die Juden sehr. Doch Behörden und Gesellschaft behandelten sie noch lange nicht als gleich.",
+                  "en": "Lövinson means that in 1869 Jews had great hopes, but authorities and society did not treat them as equals for a long time.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "1866 weihten Berliner Juden mitten in der Stadt eine große Synagoge ein.",
+                  "en": "In 1866 Berlin Jews opened a large synagogue in the middle of the city.",
+                },
+            },
+            {
+              "type": "figure",
+              "image": "images/neue-synagoge-berlin-foto-1878.jpg",
+              "alt":
+                {
+                  "de": "Sepiafarbene Fotografie einer Straße mit Häusern; darüber ragen die große Kuppel und zwei Türme der Synagoge auf.",
+                  "en": "Sepia photograph of a street with houses; above them rise the large dome and two towers of the synagogue.",
+                },
+              "caption":
+                {
+                  "de": "Die Neue Synagoge in Berlin, 1878. Ihre Kuppel war weithin zu sehen.",
+                  "en": "The New Synagogue in Berlin, 1878. Its dome could be seen from far away.",
+                },
+              "source": "https://hdl.handle.net/10934/RM0001.COLLECT.264541",
+              "licence": "gemeinfrei",
+              "author": "Johann Friedrich Stiehm; Rijksmuseum Amsterdam",
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "antisemitismus",
+        "title": { "de": "Neuer Judenhass", "en": "New hatred of Jews" },
+        "blocks":
+          [
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Die Krise.** 1873 brachen viele Firmen und Banken zusammen. Zahlreiche Menschen verloren Geld oder Arbeit. Manche Hetzer gaben den Juden die Schuld, obwohl diese die Krise nicht verursacht hatten. So wurden Juden zum **Sündenbock**: Man gab ihnen die Schuld, obwohl sie nichts dafür konnten.",
+                  "en": "**The crisis.** In 1873 many firms and banks collapsed. Numerous people lost money or work. Some agitators blamed the Jews, although they had not caused the crisis. In this way Jews became a **scapegoat**: they were blamed although they could not help it.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Ein neues Wort.** Die Feinde der Juden sprachen nun weniger von deren Religion. Sie behaupteten, Juden seien ein fremdes Volk mit schlechten Eigenschaften und gehörten nicht zur Nation. Diesen Judenhass nennt man **Antisemitismus**. Das Wort wurde um 1879 verbreitet.",
+                  "en": "**A new word.** The enemies of the Jews now spoke less about their religion. They claimed that Jews were a foreign people with bad qualities and did not belong to the nation. This hatred of Jews is called **antisemitism**. The word spread around 1879.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Treitschke.** 1879 schrieb Heinrich von Treitschke, ein angesehener Professor für Geschichte und Abgeordneter im Reichstag, einen Aufsatz. Er verlangte, dass Juden ihre Eigenart ablegen. Die folgende Quelle zeigt die Sicht eines Judenfeinds. Was er über Juden behauptet, ist nicht wahr.",
+                  "en": "**Treitschke.** In 1879 Heinrich von Treitschke, a respected professor of history and member of the Reichstag, wrote an essay. He demanded that Jews give up their own ways. The following source shows the view of an enemy of the Jews. What he claims about Jews is not true.",
+                },
+            },
+            {
+              "type": "quote",
+              "text":
+                {
+                  "de": "[…] Bis in die Kreise der höchsten Bildung hinauf, […] ertönt es heute wie aus einem Munde: die Juden sind unser Unglück!\n\nVon einer Zurücknahme oder auch nur einer Schmälerung der vollzogenen Emancipation kann unter Verständigen gar nicht die Rede sein […]",
+                  "en": "[...] Up into the circles of the highest education [...] it sounds today as from one mouth: the Jews are our misfortune!\n\nOf withdrawing or even reducing the completed emancipation there can be no question among sensible people [...]",
+                },
+              "origin":
+                {
+                  "author": { "de": "Heinrich von Treitschke", "en": "Heinrich von Treitschke" },
+                  "work":
+                    {
+                      "de": "Unsere Aussichten, in: Preußische Jahrbücher",
+                      "en": "Our prospects, in: Preußische Jahrbücher (own translation)",
+                    },
+                  "year": 1879,
+                },
+              "source":
+                {
+                  "de": "Preußische Jahrbücher 44 (1879); Auszug nach germanhistorydocs.org, Dok. 1799 (Edition Krieger)",
+                  "en": "Preußische Jahrbücher 44 (1879); excerpt after germanhistorydocs.org, doc. 1799 (Krieger edition)",
+                },
+              "licence": "gemeinfrei",
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Ein „Überrest“ ist in der Zeit selbst entstanden. Eine „Tradition“ will Späteren davon berichten.",
+                  "en": '"Remains" come from the time itself. A "tradition" is meant to tell later people about it.',
+                },
+            },
+            {
+              "type": "table",
+              "caption": { "de": "Quellenkärtchen zu Treitschkes Aufsatz", "en": "Source card for Treitschke's essay" },
+              "rows":
+                [
+                  [
+                    { "de": "Was?", "en": "What?" },
+                    {
+                      "de": "Aufsatz über die Politik, darin Angriffe gegen Juden",
+                      "en": "An essay on politics containing attacks on Jews",
+                    },
+                  ],
+                  [
+                    { "de": "Wer?", "en": "Who?" },
+                    {
+                      "de": "Heinrich von Treitschke, Professor und Abgeordneter",
+                      "en": "Heinrich von Treitschke, professor and member of parliament",
+                    },
+                  ],
+                  [{ "de": "Wann?", "en": "When?" }, { "de": "November 1879", "en": "November 1879" }],
+                  [
+                    { "de": "Für wen?", "en": "For whom?" },
+                    { "de": "Für gebildete Leser einer Zeitschrift", "en": "For educated readers of a journal" },
+                  ],
+                  [
+                    { "de": "Warum?", "en": "Why?" },
+                    { "de": "Er wollte, dass Juden sich anpassen", "en": "He wanted Jews to conform" },
+                  ],
+                  [
+                    { "de": "Überrest oder Tradition?", "en": "Remains or tradition?" },
+                    {
+                      "de": "Überrest: Der Aufsatz ist selbst Teil des Streits",
+                      "en": "Remains: the essay is itself part of the dispute",
+                    },
+                  ],
+                ],
+              "header": [{ "de": "Frage", "en": "Question" }, { "de": "Antwort", "en": "Answer" }],
+              "rowHeaders": true,
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Die „vollzogene Emancipation“ ist die Gleichberechtigung, die schon galt. „Verständige“ sind vernünftige Leute. Treitschke wollte die Rechte also nicht zurücknehmen.",
+                  "en": 'The "completed emancipation" is the equal rights already in force. "Sensible people" are reasonable people. So Treitschke did not want to take the rights back.',
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Jüdische Stimmen widersprachen sofort. Einer von ihnen war der Rabbiner Moses Aron Nadyr. Er antwortete Treitschke mit einem offenen Brief, den alle lesen konnten.",
+                  "en": "Jewish voices objected at once. One of them was Rabbi Moses Aron Nadyr. He answered Treitschke with an open letter that everyone could read.",
+                },
+            },
+            {
+              "type": "figure",
+              "image": "images/nadyr-offener-brief-treitschke-1879.jpg",
+              "alt":
+                {
+                  "de": "Gelbliches Titelblatt mit dem Text „Offener Brief eines polnischen Juden an den Redacteur Herrn Heinrich v. Treitschke von Moses Aron Nadyr, Rabbiner“.",
+                  "en": 'Yellowish title page reading "Open letter of a Polish Jew to the editor Mr Heinrich v. Treitschke by Moses Aron Nadyr, rabbi".',
+                },
+              "caption":
+                {
+                  "de": "Die Antwort des Rabbiners Nadyr vom Dezember 1879. Er nennt sich selbst im Titel und spricht Treitschke direkt an.",
+                  "en": "Rabbi Nadyr's reply of December 1879. He names himself on the title page and addresses Treitschke directly.",
+                },
+              "source": "https://gutenberg-capture.ub.uni-mainz.de/histbuch/id/727416",
+              "licence": "gemeinfrei",
+              "author":
+                {
+                  "de": "Moses Aron Nadyr; Universitätsbibliothek Mainz",
+                  "en": "Moses Aron Nadyr; Mainz University Library",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Der Satz „die Juden sind unser Unglück“ wurde danach immer wieder nachgesprochen. Weil ein angesehener Mann ihn geschrieben hatte, wurde Judenhass **salonfähig**: Man zeigte ihn nun auch in feiner Gesellschaft offen. Darüber entstand ein großer Streit, der **Berliner Antisemitismusstreit**. Auch Menschen, die keine Juden waren, widersprachen, zum Beispiel der Historiker Theodor Mommsen.",
+                  "en": 'The sentence "the Jews are our misfortune" was repeated again and again. Because a respected man had written it, hatred of Jews became **socially acceptable**: people now showed it openly even in polite society. A great dispute arose about this, the **Berlin antisemitism dispute**. People who were not Jews objected too, for example the historian Theodor Mommsen.',
+                },
+            },
+            {
+              "type": "note",
+              "title": { "de": "Merke", "en": "Remember" },
+              "blocks":
+                [
+                  {
+                    "type": "text",
+                    "text":
+                      {
+                        "de": "Seit 1869 und 1871 hatten Juden **im Gesetz** gleiche Rechte. Trotzdem wurden sie **im Alltag** ausgegrenzt, und ein neuer Judenhass entstand.",
+                        "en": "Since 1869 and 1871 Jews had equal rights **in law**. Nevertheless they were excluded **in everyday life**, and a new hatred of Jews arose.",
+                      },
+                  },
+                ],
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Wie viel Einheit und wie viel Freiheit gab es im Kaiserreich, und für wen? Die Waage antwortet. Die zwei gestrichelten Kreise neben ihrem Fuß stehen für die, deren Freiheit nicht in der Schale liegt: Frauen ohne Wahlrecht und Juden, die im Alltag ausgegrenzt wurden.",
+                  "en": "How much unity and how much freedom were there in the empire, and for whom? The scales answer. The two dashed circles beside the base stand for those whose freedom is not in the pan: women without the vote and Jews who were excluded in everyday life.",
+                },
+            },
+            {
+              "type": "labelled-figure",
+              "image": "images/waage-4.svg",
+              "alt":
+                {
+                  "de": "Eine Waage: Die linke Schale (E, Einheit) mit drei schweren Steinen hängt tief, die rechte Schale (F, Freiheit) mit einem kleinen Stein steht hoch. Am Fuß liegen zwei gestrichelte Kreise: 1 für die Frauen, 2 für die Juden.",
+                  "en": "A balance: the left pan (E, unity) with three heavy stones hangs low, the right pan (F, freedom) with one small stone stands high. At the base lie two dashed circles: 1 for women, 2 for Jews.",
+                },
+              "caption":
+                {
+                  "de": "Die Waage „Einheit – Freiheit“ für das Kaiserreich mit der Frage „Freiheit für wen?“",
+                  "en": 'The scales "unity – freedom" for the empire with the question "freedom for whom?"',
+                },
+              "legend": true,
+              "source": { "de": "eigene Zeichnung", "en": "own drawing" },
+              "licence": "CC0-1.0",
+              "labels":
+                [
+                  {
+                    "marker": "E",
+                    "x": 22,
+                    "y": 91,
+                    "text": { "de": "Einheit: ein gemeinsames Reich", "en": "Unity: one shared empire" },
+                  },
+                  {
+                    "marker": "F",
+                    "x": 78,
+                    "y": 68,
+                    "text":
+                      {
+                        "de": "Freiheit: begrenzt und nicht für alle gleich",
+                        "en": "Freedom: limited and not equal for all",
+                      },
+                  },
+                  {
+                    "marker": "1",
+                    "x": 40,
+                    "y": 95,
+                    "text": { "de": "Frauen: kein Wahlrecht bis 1918", "en": "Women: no vote until 1918" },
+                  },
+                  {
+                    "marker": "2",
+                    "x": 60,
+                    "y": 95,
+                    "text":
+                      {
+                        "de": "Juden: gleiche Rechte im Gesetz, aber Judenhass",
+                        "en": "Jews: equal rights in law, but hatred of Jews",
+                      },
+                  },
+                ],
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Und heute?** Artikel 3 des Grundgesetzes sagt: Männer und Frauen sind gleichberechtigt, und niemand darf wegen seines Glaubens benachteiligt werden. Im Gesetz heißt die Antwort auf „Freiheit für wen?“ also: für alle. Im Alltag werden Menschen trotzdem benachteiligt. Darum muss man diese Rechte immer wieder einfordern.",
+                  "en": '**And today?** Article 3 of the Basic Law says that men and women have equal rights and that nobody may be disadvantaged because of their faith. So in law the answer to "freedom for whom?" is: for everyone. In everyday life people are still disadvantaged. That is why these rights have to be claimed again and again.',
+                },
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "uebung",
+        "title": { "de": "Übung und Urteil", "en": "Practice and judgement" },
+        "blocks":
+          [
+            {
+              "type": "ordering",
+              "id": "k4-jd-folge",
+              "text":
+                {
+                  "de": "Ordne den Weg der Juden zu gleichen Rechten.",
+                  "en": "Put the Jews' road to equal rights in order.",
+                },
+              "items":
+                [
+                  { "de": "Preußen macht viele Juden zu Staatsbürgern", "en": "Prussia makes many Jews citizens" },
+                  { "de": "In vielen Städten werden Juden angegriffen", "en": "Jews are attacked in many towns" },
+                  {
+                    "de": "Die Paulskirche beschließt gleiche Rechte ohne dauerhaften Erfolg",
+                    "en": "St Paul's Church passes equal rights without lasting success",
+                  },
+                  {
+                    "de": "Der Norddeutsche Bund hebt die Beschränkungen auf",
+                    "en": "The North German Confederation abolishes the restrictions",
+                  },
+                  { "de": "Das Gesetz gilt im ganzen Kaiserreich", "en": "The law applies in the whole empire" },
+                ],
+              "explanation":
+                {
+                  "de": "Die Jahre dazu: 1812, 1819, 1849, 1869 und 1871. Der Weg ging nicht gerade voran.",
+                  "en": "The years: 1812, 1819, 1849, 1869 and 1871. The road did not lead straight ahead.",
+                },
+            },
+            {
+              "type": "single-choice",
+              "id": "k4-jd-unterschied",
+              "text":
+                {
+                  "de": "Was war beim Gesetz von 1869 anders als beim Edikt von 1812?",
+                  "en": "How did the law of 1869 differ from the edict of 1812?",
+                },
+              "options":
+                [
+                  {
+                    "text":
+                      {
+                        "de": "Es galt nur noch für Juden, die schon einen Schutzbrief besaßen.",
+                        "en": "It applied only to Jews who already had a letter of protection.",
+                      },
+                    "correct": false,
+                    "info": { "de": "Das war die Einschränkung von 1812.", "en": "That was the limit of 1812." },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Es öffnete Juden alle Berufe, aber noch keine öffentlichen Ämter.",
+                        "en": "It opened all jobs to Jews, but not yet public offices.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Öffentliche Ämter nennt das Gesetz ausdrücklich.",
+                        "en": "The law expressly names public offices.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Es gab Juden gleiche Rechte, wenn sie ihren Glauben wechselten.",
+                        "en": "It gave Jews equal rights if they changed their faith.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Die Rechte sollten gerade vom Glauben unabhängig sein.",
+                        "en": "The rights were to be independent of faith.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Es hob alle Schranken wegen des Glaubens auf, auch bei Ämtern.",
+                        "en": "It lifted all barriers based on faith, including for offices.",
+                      },
+                    "correct": true,
+                    "info":
+                      {
+                        "de": "1812 blieben Staatsämter noch weitgehend verschlossen.",
+                        "en": "In 1812 state offices still stayed largely closed.",
+                      },
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Das Edikt von 1812 war eingeschränkt. Das Gesetz von 1869 galt ohne Rücksicht auf den Glauben.",
+                  "en": "The edict of 1812 was limited. The law of 1869 applied regardless of faith.",
+                },
+            },
+            {
+              "type": "multiple-choice",
+              "id": "k4-jd-loevinson",
+              "text":
+                {
+                  "de": "Was belegt die Erinnerung von Martin Lövinson? Wähle zwei Antworten.",
+                  "en": "What does Martin Lövinson's memory show? Choose two answers.",
+                },
+              "options":
+                [
+                  {
+                    "text":
+                      {
+                        "de": "Das Gesetz von 1869 weckte in seinen Kreisen vor allem Angst.",
+                        "en": "The law of 1869 caused mainly fear in his circles.",
+                      },
+                    "correct": false,
+                    "info": { "de": "Er schreibt von Freude und Hoffnung.", "en": "He writes of joy and hope." },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Das Gesetz von 1869 weckte in seinen Kreisen große Hoffnung.",
+                        "en": "The law of 1869 raised great hope in his circles.",
+                      },
+                    "correct": true,
+                    "info":
+                      {
+                        "de": "Er nennt Freude und Hoffnung „fast unbeschreibliche“.",
+                        "en": 'He calls joy and hope "almost indescribable".',
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Behörden und Gesellschaft ließen nach 1869 rasch alle Schranken fallen.",
+                        "en": "After 1869 authorities and society quickly dropped all barriers.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Er schreibt, dass sie die Schranken noch lange beachteten.",
+                        "en": "He writes that they observed the barriers for a long time.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Behörden und Gesellschaft hielten noch lange an den Schranken fest.",
+                        "en": "Authorities and society kept up the barriers for a long time.",
+                      },
+                    "correct": true,
+                    "info":
+                      {
+                        "de": "Das habe man 1869 nicht ahnen können, schreibt er.",
+                        "en": "One could not foresee this in 1869, he writes.",
+                      },
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Lövinson zeigt beides: die Hoffnung von 1869 und die Enttäuschung danach.",
+                  "en": "Lövinson shows both: the hope of 1869 and the disappointment afterwards.",
+                },
+            },
+            {
+              "type": "single-choice",
+              "id": "k4-jd-treitschke",
+              "text":
+                {
+                  "de": "Warum war Treitschkes Aufsatz so gefährlich?",
+                  "en": "Why was Treitschke's essay so dangerous?",
+                },
+              "options":
+                [
+                  {
+                    "text":
+                      {
+                        "de": "Weil er als Abgeordneter die gleichen Rechte der Juden abschaffte.",
+                        "en": "Because as a member of parliament he abolished the equal rights of Jews.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Ein Aufsatz kann kein Gesetz aufheben, und Treitschke wollte das auch nicht.",
+                        "en": "An essay cannot repeal a law, and Treitschke did not want that either.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Weil er als angesehener Mann den Judenhass salonfähig machte.",
+                        "en": "Because as a respected man he made hatred of Jews socially acceptable.",
+                      },
+                    "correct": true,
+                    "info":
+                      {
+                        "de": "Was ein Professor schrieb, hielten viele für richtig.",
+                        "en": "Many took what a professor wrote to be right.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Weil er als Historiker bewies, dass Juden die Krise verursacht hatten.",
+                        "en": "Because as a historian he proved that Jews had caused the crisis.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Juden hatten die Krise nicht verursacht, und bewiesen wurde nichts.",
+                        "en": "Jews had not caused the crisis, and nothing was proved.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Weil er als Professor verbieten konnte, ihm öffentlich zu widersprechen.",
+                        "en": "Because as a professor he could ban people from contradicting him.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Viele widersprachen, zum Beispiel Nadyr und Mommsen.",
+                        "en": "Many objected, for example Nadyr and Mommsen.",
+                      },
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Der Aufsatz änderte kein Gesetz. Aber er veränderte, was man offen sagen konnte.",
+                  "en": "The essay changed no law. But it changed what people could say openly.",
+                },
+            },
+            {
+              "type": "matching",
+              "id": "k4-jd-stimmen",
+              "text": { "de": "Welcher Gedanke passt zu wem?", "en": "Which idea fits which person?" },
+              "pairs":
+                [
+                  {
+                    "left": { "de": "Gabriel Riesser", "en": "Gabriel Riesser" },
+                    "right":
+                      {
+                        "de": "Der Glaube entscheidet nicht darüber, wer Bürger ist.",
+                        "en": "Faith does not decide who is a citizen.",
+                      },
+                  },
+                  {
+                    "left": { "de": "Heinrich von Treitschke", "en": "Heinrich von Treitschke" },
+                    "right":
+                      {
+                        "de": "Die Rechte bleiben, aber er hetzt gegen die Juden.",
+                        "en": "The rights stay, but he stirs up hatred against Jews.",
+                      },
+                  },
+                  {
+                    "left": { "de": "Martin Lövinson", "en": "Martin Lövinson" },
+                    "right":
+                      {
+                        "de": "Die Hoffnung war groß, doch Schranken blieben lange.",
+                        "en": "Hope was great, but barriers remained for a long time.",
+                      },
+                  },
+                ],
+              "distractors":
+                [
+                  {
+                    "de": "Die Juden sollen ihre gleichen Rechte wieder verlieren.",
+                    "en": "Jews should lose their equal rights again.",
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Die drei sehen dieselbe Frage sehr verschieden.",
+                  "en": "The three see the same question very differently.",
+                },
+            },
+            {
+              "type": "single-choice",
+              "id": "k4-jd-urteil",
+              "text":
+                {
+                  "de": "Urteil zur Leitfrage „Freiheit für wen?“: Welches Urteil passt zum Kaiserreich um 1880?",
+                  "en": 'Judgement on the key question "freedom for whom?": which judgement fits the empire around 1880?',
+                },
+              "options":
+                [
+                  {
+                    "text":
+                      {
+                        "de": "Juden erlebten keinen Judenhass mehr, und Frauen bekamen das Wahlrecht.",
+                        "en": "Jews no longer met hatred, and women got the vote.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Gerade jetzt entstand neuer Judenhass, und Frauen durften nicht wählen.",
+                        "en": "Just then new hatred of Jews arose, and women could not vote.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Juden hatten gleiche Gesetze, aber Judenhass; Frauen hatten kein Wahlrecht.",
+                        "en": "Jews had equal laws but met hatred; women had no vote.",
+                      },
+                    "correct": true,
+                    "info":
+                      {
+                        "de": "Deshalb ist die Schale der Freiheit leicht.",
+                        "en": "That is why the freedom pan is light.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Juden verloren ihre gleichen Gesetze, aber Frauen bekamen das Wahlrecht.",
+                        "en": "Jews lost their equal laws, but women got the vote.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Juden behielten ihre Rechte im Gesetz, Frauen durften noch nicht wählen.",
+                        "en": "Jews kept their rights in law; women could not yet vote.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Juden hatten gleiche Gesetze und keinen Judenhass; Frauen kein Wahlrecht.",
+                        "en": "Jews had equal laws and met no hatred; women had no vote.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Gleiche Gesetze verhinderten den Judenhass nicht.",
+                        "en": "Equal laws did not prevent hatred of Jews.",
+                      },
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Das Reich brachte Einheit. Freiheit und Gleichheit galten aber nicht für alle in gleichem Maß.",
+                  "en": "The empire brought unity. But freedom and equality did not apply to everyone to the same degree.",
+                },
+              "hint":
+                { "de": "Denke an die Waage und die zwei Kreise.", "en": "Think of the scales and the two circles." },
+            },
+            {
+              "type": "open-task",
+              "id": "k4-jd-lage",
+              "task":
+                {
+                  "de": "Beschreibe in eigenen Worten, wie die Lage von Frauen und Juden im Kaiserreich war und was sie und ihre Gegner dazu brachte, so zu handeln. Überlege dann: Was hätte um die Menschen herum anders sein müssen, zum Beispiel bei den Gesetzen oder in der Wirtschaft, damit sie anders gehandelt hätten?",
+                  "en": "Describe in your own words what the situation of women and Jews in the empire was and what led them and their opponents to act as they did. Then think: what around these people would have had to be different, for example in the laws or in the economy, for them to act differently?",
+                },
+              "points":
+                [
+                  {
+                    "text":
+                      {
+                        "de": "Frauen: kein Wahlrecht, weniger Rechte; sie wollten Bildung, Arbeit und Mitbestimmung. Viele Männer wollten die Politik für sich behalten.",
+                        "en": "Women: no vote, fewer rights; they wanted education, work and a say. Many men wanted to keep politics to themselves.",
+                      },
+                    "source": "/gleiche-rechte/frauenbewegung/#einstieg",
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Juden: gleiche Rechte erst nach langem Kampf; sie wollten Bürger sein, ohne ihren Glauben aufzugeben.",
+                        "en": "Jews: equal rights only after a long struggle; they wanted to be citizens without giving up their faith.",
+                      },
+                    "source": "/gleiche-rechte/juden-im-19-jahrhundert/#erklaerung",
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Judenfeinde: Nach der Krise gaben sie den Juden die Schuld und wollten sie nicht zur Nation zählen.",
+                        "en": "Enemies of the Jews: after the crisis they blamed Jews and did not want to count them as part of the nation.",
+                      },
+                    "source": "/gleiche-rechte/juden-im-19-jahrhundert/#antisemitismus",
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Etwas, das anders hätte sein müssen, mit Begründung, etwa: ein Wahlrecht für Frauen oder keine Wirtschaftskrise.",
+                        "en": "Something that would have had to be different, with a reason, for example votes for women or no economic crisis.",
+                      },
+                    "source": "/gleiche-rechte/juden-im-19-jahrhundert/#antisemitismus",
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Du verbindest Lage und Handeln mit „weil“ oder „deshalb“.",
+                        "en": 'You connect situation and action with "because" or "therefore".',
+                      },
+                    "kind": "form",
+                  },
+                ],
+              "solution":
+                {
+                  "de": "Frauen durften nicht wählen und hatten in der Ehe weniger Rechte als Männer. Deshalb schlossen sie sich zusammen und forderten Bildung, bezahlte Arbeit und Mitbestimmung. Viele Männer meinten, Frauen gehörten ins Haus, und wollten die Politik für sich behalten.\n\nJuden hatten seit 1869 und 1871 im Gesetz gleiche Rechte. Dafür hatten sie lange gekämpft, weil sie Bürger sein wollten, ohne ihren Glauben aufzugeben. In der Krise nach 1873 gaben manche Menschen den Juden die Schuld. Judenfeinde wie Treitschke verlangten, dass Juden sich anpassen.\n\nMit einem Wahlrecht hätten Frauen die Gesetze mitbestimmen können. Ohne Wirtschaftskrise hätten Judenfeinde vielleicht weniger Zuhörer gefunden.",
+                  "en": "Women could not vote and had fewer rights in marriage than men. That is why they joined together and demanded education, paid work and a say. Many men thought women belonged at home and wanted to keep politics to themselves.\n\nSince 1869 and 1871 Jews had had equal rights in law. They had fought for this for a long time because they wanted to be citizens without giving up their faith. In the crisis after 1873 some people blamed the Jews. Enemies of the Jews such as Treitschke demanded that Jews conform.\n\nWith the vote, women could have had a say in the laws. Without the economic crisis, enemies of the Jews might have found fewer listeners.",
+                },
+              "hint":
+                {
+                  "de": "Geh die Gruppen nacheinander durch: Wie war ihre Lage, was wollten sie? Frag dann: Welches Gesetz oder welches Ereignis hätte etwas geändert?",
+                  "en": "Go through the groups one by one: what was their situation, what did they want? Then ask: which law or which event would have changed something?",
+                },
+            },
+          ],
+      },
+    ],
+}

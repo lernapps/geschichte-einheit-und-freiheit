@@ -1,0 +1,370 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+{
+  "title": { "de": "Liberalismus und Nationalismus", "en": "Liberalism and nationalism" },
+  "description":
+    {
+      "de": "Was Liberale und Nationale im 19. Jahrhundert forderten.",
+      "en": "What liberals and nationalists demanded in the 19th century.",
+    },
+  "competencies": ["liberalismus-und-nationalismus"],
+  "scope":
+    {
+      "de": "Liberalismus und Nationalismus im 19. Jahrhundert. Liberalismus fordert Freiheit für jeden: Grundrechte, Pressefreiheit, Verfassung, Parlament. Nationalismus fordert eine Nation im eigenen Staat, für Deutsche einen gemeinsamen Staat. Motive: Zensur und Alleinherrschaft der Fürsten; Bürger und Kaufleute wollten mitbestimmen; viele fühlten sich als Deutsche, lebten aber getrennt; Zölle an den Grenzen störten Kaufleute. Oft wollten dieselben Menschen Einheit und Freiheit (Professoren, Kaufleute, gebildete Bürger). Die meisten Fürsten fürchteten um ihre Macht.",
+      "en": "Liberalism and nationalism in the 19th century. Liberalism demands freedom for everyone: basic rights, press freedom, constitution, parliament. Nationalism demands a nation in its own state, for Germans one shared state. Motives: censorship and rule by princes alone; citizens and merchants wanted a say; many felt German but lived apart; duties at the borders hampered merchants. Often the same people wanted unity and freedom (professors, merchants, educated citizens). Most princes feared for their power.",
+    },
+  "blocks":
+    [
+      {
+        "type": "section",
+        "id": "einstieg",
+        "title": { "de": "Ziel und Einstieg", "en": "Goal and start" },
+        "blocks":
+          [
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Das kannst du danach:** erklären, was Liberale und Nationale im 19. Jahrhundert forderten und warum. Du baust auf der Nationalbewegung auf.",
+                  "en": "**After this page you can:** explain what liberals and nationalists demanded in the 19th century, and why. You build on the national movement.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Dafür brauchst du zwei Wörter: **Liberalismus** und **Nationalismus**. Die beiden gehören oft zusammen, meinen aber Verschiedenes.",
+                  "en": "For this you need two words: **liberalism** and **nationalism**. The two often go together but mean different things.",
+                },
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "erklaerung",
+        "title": { "de": "Zwei Forderungen", "en": "Two demands" },
+        "blocks":
+          [
+            {
+              "type": "definition",
+              "term": { "de": "Liberalismus", "en": "Liberalism" },
+              "explanation":
+                {
+                  "de": "Der Liberalismus (von lateinisch liber, frei) fordert Freiheit für jeden Menschen: Grundrechte, eine Verfassung, die Macht der Herrscher begrenzt, und ein Parlament.",
+                  "en": "Liberalism (from Latin liber, free) demands freedom for every person: basic rights, a constitution that limits rulers' power, and a parliament.",
+                },
+            },
+            {
+              "type": "definition",
+              "term": { "de": "Nationalismus", "en": "Nationalism" },
+              "explanation":
+                {
+                  "de": "Der Nationalismus fordert, dass eine Nation in einem eigenen Staat lebt. Im 19. Jahrhundert hieß das für Deutsche: ein gemeinsamer deutscher Staat.",
+                  "en": "Nationalism demands that a nation lives in a state of its own. In the 19th century, for Germans this meant one shared German state.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Warum Freiheit?** Bei der **Zensur** prüft der Staat Texte und verbietet Kritik. Außerdem entschied in vielen Ländern der Fürst allein. Gebildete Bürger und Kaufleute wollten deshalb mitbestimmen und ihre Meinung offen sagen.",
+                  "en": "**Why freedom?** Under **censorship** the state checks texts and bans criticism. Besides, in many countries the prince decided alone. So educated citizens and merchants wanted a say and wanted to speak their minds openly.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Warum Einheit?** Viele fühlten sich als Deutsche, lebten aber in getrennten Staaten. Kaufleute störten außerdem die Zölle an den vielen Grenzen.",
+                  "en": "**Why unity?** Many felt they were Germans but lived in separate states. Merchants were also hampered by the duties charged at the many borders.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Was forderte wer? Die Tabelle stellt beide Richtungen nebeneinander.",
+                  "en": "Who demanded what? The table puts the two side by side.",
+                },
+            },
+            {
+              "type": "table",
+              "caption": { "de": "Liberale und Nationale im Vergleich", "en": "Liberals and nationalists compared" },
+              "rows":
+                [
+                  [
+                    { "de": "Liberale", "en": "Liberals" },
+                    {
+                      "de": "Freiheit: Grundrechte, Pressefreiheit, Verfassung, Parlament",
+                      "en": "Freedom: basic rights, press freedom, constitution, parliament",
+                    },
+                  ],
+                  [
+                    { "de": "Nationale", "en": "Nationalists" },
+                    { "de": "Einheit: ein gemeinsamer deutscher Staat", "en": "Unity: one shared German state" },
+                  ],
+                ],
+              "header": [{ "de": "Gruppe", "en": "Group" }, { "de": "Wichtigste Forderung", "en": "Main demand" }],
+              "rowHeaders": true,
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Oft wollten dieselben Menschen beides: **Einheit und Freiheit**, zum Beispiel Professoren, Kaufleute und andere gebildete Bürger. Die meisten Fürsten sahen darin eine Gefahr: Eine Verfassung hätte ihre Macht begrenzt, ein gemeinsamer Staat ihre Länder geschwächt.",
+                  "en": "Often the same people wanted both, **unity and freedom**: for example professors, merchants and other educated citizens. Most princes saw a danger in this: a constitution would have limited their power, and one shared state would have weakened their countries.",
+                },
+            },
+            {
+              "type": "note",
+              "title": { "de": "Merke", "en": "Remember" },
+              "blocks":
+                [
+                  {
+                    "type": "text",
+                    "text":
+                      {
+                        "de": "Liberalismus fordert **Freiheit** für den Einzelnen und Grenzen für die Macht. Nationalismus fordert **Einheit**: eine Nation in einem eigenen Staat.",
+                        "en": "Liberalism demands **freedom** for the individual and limits on power. Nationalism demands **unity**: a nation in a state of its own.",
+                      },
+                  },
+                ],
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "uebung",
+        "title": { "de": "Übung", "en": "Practice" },
+        "blocks":
+          [
+            {
+              "type": "matching",
+              "id": "k1-ln-zuordnung",
+              "text":
+                { "de": "Welches Beispiel passt zu welcher Forderung?", "en": "Which example fits which demand?" },
+              "pairs":
+                [
+                  {
+                    "left": { "de": "Pressefreiheit", "en": "Freedom of the press" },
+                    "right":
+                      {
+                        "de": "Eine Zeitung darf schreiben, dass der Fürst einen Fehler gemacht hat.",
+                        "en": "A newspaper may write that the prince has made a mistake.",
+                      },
+                  },
+                  {
+                    "left": { "de": "Ein gemeinsamer deutscher Staat", "en": "One shared German state" },
+                    "right":
+                      {
+                        "de": "Aus Bayern, Sachsen und den anderen Ländern soll ein Land werden.",
+                        "en": "Bavaria, Saxony and the other countries are to become one country.",
+                      },
+                  },
+                  {
+                    "left":
+                      {
+                        "de": "Eine Verfassung, die den Herrscher begrenzt",
+                        "en": "A constitution that limits the ruler",
+                      },
+                    "right":
+                      {
+                        "de": "Auch der König muss Regeln einhalten, die ihm Grenzen setzen.",
+                        "en": "Even the king must keep rules that set limits for him.",
+                      },
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Pressefreiheit und eine Verfassung schützen den Einzelnen und begrenzen die Macht, das will der Liberalismus. Den gemeinsamen Staat will der Nationalismus.",
+                  "en": "Press freedom and a constitution protect the individual and limit power; that is what liberalism wants. Nationalism wants the shared state.",
+                },
+            },
+            {
+              "type": "single-choice",
+              "id": "k1-ln-fuersten",
+              "text":
+                {
+                  "de": "Warum waren die meisten Fürsten gegen beide Bewegungen?",
+                  "en": "Why were most princes against both movements?",
+                },
+              "options":
+                [
+                  {
+                    "text":
+                      {
+                        "de": "Eine Verfassung begrenzt ihre Macht, ein Nationalstaat bedroht ihr Land.",
+                        "en": "A constitution limits their power; a nation state threatens their land.",
+                      },
+                    "correct": true,
+                    "info":
+                      {
+                        "de": "Beide Forderungen bedrohten die Herrschaft der meisten Fürsten.",
+                        "en": "Both demands threatened the rule of most princes.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Beide Ideen galten als fremd, weil sie aus dem Frankreich Napoleons kamen.",
+                        "en": "Both ideas counted as foreign because they came from Napoleon's France.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Entscheidend war nicht die Herkunft der Ideen, sondern dass sie die Macht der Fürsten bedrohten.",
+                        "en": "What mattered was not where the ideas came from but that they threatened the princes' power.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Beide Gruppen forderten, dass die Fürsten sofort abdanken sollten.",
+                        "en": "Both groups demanded that the princes abdicate at once.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Die meisten Liberalen und Nationalen wollten Monarchen behalten, aber deren Macht begrenzen.",
+                        "en": "Most liberals and nationalists wanted to keep monarchs but limit their power.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Beide Gruppen verlangten höhere Steuern für Adel und Kirche.",
+                        "en": "Both groups demanded higher taxes on nobles and the Church.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Um Steuern für Adel und Kirche ging es bei diesen beiden Forderungen nicht.",
+                        "en": "These two demands were not about taxes on nobles and the Church.",
+                      },
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Die meisten Fürsten wollten ihre Macht behalten. Eine Verfassung hätte sie begrenzt, ein Nationalstaat hätte die Selbstständigkeit ihrer Länder beendet.",
+                  "en": "Most princes wanted to keep their power. A constitution would have limited it, and a nation state would have ended the independence of their countries.",
+                },
+            },
+            {
+              "type": "multiple-choice",
+              "id": "k1-ln-liberal",
+              "text": { "de": "Was forderten Liberale?", "en": "What did liberals demand?" },
+              "options":
+                [
+                  {
+                    "text":
+                      { "de": "Einen gemeinsamen Staat aller Deutschen", "en": "one shared state for all Germans" },
+                    "correct": false,
+                    "info":
+                      { "de": "Das ist die Forderung des Nationalismus.", "en": "That is the demand of nationalism." },
+                  },
+                  {
+                    "text": { "de": "Pressefreiheit", "en": "freedom of the press" },
+                    "correct": true,
+                    "info":
+                      {
+                        "de": "Die Liberalen wollten die Zensur abschaffen.",
+                        "en": "Liberals wanted to end censorship.",
+                      },
+                  },
+                  {
+                    "text": { "de": "Einen Fürsten, der allein entscheidet", "en": "a prince who decides alone" },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Das Gegenteil ist richtig: Liberale wollten die Macht des Herrschers begrenzen.",
+                        "en": "The opposite is true: Liberals wanted to limit the ruler's power.",
+                      },
+                  },
+                  {
+                    "text": { "de": "Ein Parlament mit Mitsprache", "en": "a parliament with a say" },
+                    "correct": true,
+                    "info":
+                      {
+                        "de": "Das Parlament sollte die Macht des Fürsten begrenzen.",
+                        "en": "The parliament was to limit the prince's power.",
+                      },
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Liberale wollten Freiheit und Mitbestimmung: freie Zeitungen und ein Parlament, das die Macht des Fürsten begrenzt.",
+                  "en": "Liberals wanted freedom and a say: a free press and a parliament that limits the prince's power.",
+                },
+            },
+            {
+              "type": "single-choice",
+              "id": "k1-ln-einheit",
+              "text":
+                {
+                  "de": "Ein Mann fordert: Alle Deutschen sollen in einem Staat leben, der König soll aber allein regieren. Was fordert er?",
+                  "en": "A man demands: all Germans should live in one state, but the king should rule alone. What is he demanding?",
+                },
+              "options":
+                [
+                  {
+                    "text":
+                      {
+                        "de": "Freiheit ohne Einheit: ein Liberaler, aber kein Nationaler",
+                        "en": "freedom without unity: a liberal but not a nationalist",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Ein Liberaler würde die Macht des Königs begrenzen wollen.",
+                        "en": "A liberal would want to limit the king's power.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Einheit und Freiheit: ein Nationaler und ein Liberaler",
+                        "en": "unity and freedom: a nationalist and a liberal",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "In seiner Forderung fehlt die Freiheit, weil der König allein regieren soll.",
+                        "en": "Freedom is missing from his demand, because the king is to rule alone.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Einheit ohne Freiheit: ein Nationaler, aber kein Liberaler",
+                        "en": "unity without freedom: a nationalist but not a liberal",
+                      },
+                    "correct": true,
+                    "info":
+                      {
+                        "de": "Er will den gemeinsamen Staat. Die Macht des Königs will er aber nicht begrenzen.",
+                        "en": "He wants the shared state. But he does not want to limit the king's power.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Weder Einheit noch Freiheit: alles soll bleiben, wie es ist",
+                        "en": "neither unity nor freedom: everything is to stay as it is",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Er will einen gemeinsamen Staat aller Deutschen. Das ist Einheit.",
+                        "en": "He wants one shared state for all Germans. That is unity.",
+                      },
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Der gemeinsame Staat ist eine nationale Forderung. Weil der König allein regieren soll, fehlt die Freiheit.",
+                  "en": "The shared state is a national demand. Because the king is to rule alone, freedom is missing.",
+                },
+            },
+          ],
+      },
+    ],
+}
