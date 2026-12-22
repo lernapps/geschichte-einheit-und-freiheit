@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Einheit und Fr
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -39,32 +41,44 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Obrigkeitsstaat und Militarismus“
 
-Wie Gehorsam, Militär und Nationalismus das Leben im Kaiserreich prägten.
+Wie Gehorsam und Militär das Leben im Kaiserreich prägten.
 
 ### Ziel und Einstieg
 
-**Das kannst du danach:** an Beispielen zeigen, wie Gehorsam, Militär und Nationalismus das Leben im Kaiserreich prägten. Du kennst die Verfassung.
+**Das kannst du danach:** an Beispielen zeigen, wie Gehorsam und Militär das Leben im Kaiserreich prägten. Die Verfassung kennst du schon.
 
-Eine Verfassung sagt nicht alles. Wie die Menschen lebten, zeigt ein Fall aus dem Jahr 1906.
+Die Verfassung sagt, wer wählen darf und wer regiert. Wie aber gingen die Menschen im Alltag miteinander um? Das zeigt ein Fall aus dem Jahr 1906.
 
 ### Ein Hauptmann, der keiner war
 
-Im **Obrigkeitsstaat** gilt: Wer oben steht (Beamte, Offiziere, der Kaiser), hat recht, und die Untertanen gehorchen. **Militarismus** heißt: Das Militär und seine Werte (Befehl, Gehorsam, Uniform) zählen mehr als anderes.
+In einem **Obrigkeitsstaat** bestimmen die oben: Kaiser, Beamte und Offiziere. Von den Untertanen wird vor allem Gehorsam erwartet.
 
-Im Oktober 1906 zog der arbeitslose Schuhmacher **Wilhelm Voigt** eine Hauptmannsuniform an, nahm Soldaten auf der Straße unter sein Kommando und besetzte das Rathaus von Köpenick bei Berlin. Er ließ den Bürgermeister verhaften und nahm die Stadtkasse mit. Niemand fragte nach einem Befehl, die Uniform genügte. Voigt wurde gefasst und verurteilt, später aber vom Kaiser begnadigt (vorzeitig aus der Haft entlassen). Viele lachten, zugleich zeigte der Fall, wie blind viele der Uniform gehorchten.
+**Militarismus** heißt: Das Militär und seine Werte (Befehl, Gehorsam, Uniform) gelten mehr als anderes.
 
-Bild: Schwarz-weiß-Foto eines Mannes in langem Militärmantel mit Mütze und Säbel, der stramm steht. Bildunterschrift: Wilhelm Voigt in Hauptmannsuniform. Mit diesem Kostüm besetzte er 1906 das Rathaus von Köpenick, und alle gehorchten.
+**Warum so viel Respekt?** Das Heer hatte in drei Kriegen gesiegt und so die Einheit ermöglicht. Deshalb waren viele Menschen stolz auf die Soldaten und bewunderten die Offiziere.
+
+**Voigts Lage.** Der Schuhmacher **Wilhelm Voigt** hatte viele Jahre im Gefängnis gesessen. Wegen seiner Vorstrafen wurde er immer wieder ausgewiesen, auch aus Berlin, und fand nur schwer Arbeit. Im Oktober 1906 war er arbeitslos und in Not.
+
+**Die Tat.** Er zog eine Hauptmannsuniform an, nahm Soldaten auf der Straße unter sein Kommando und besetzte das Rathaus von Köpenick bei Berlin. Dort ließ er den Bürgermeister verhaften und nahm die Stadtkasse mit.
+
+**Warum gehorchten alle?** Die Soldaten hatten gelernt, einem Offizier ohne Rückfrage zu folgen. Der Bürgermeister fragte zwar nach einer Vollmacht, also nach einem schriftlichen Auftrag. Voigt verwies aber auf seine Soldaten, und am Ende fügten sich alle.
+
+**Das Ende.** Voigt wurde gefasst und verurteilt. Später begnadigte ihn der Kaiser, er kam also früher aus der Haft. Viele lachten über den Fall, obwohl er zeigte, wie blind viele einer Uniform gehorchten.
+
+Bild: Schwarz-weiß-Foto eines Mannes in langem Militärmantel mit Mütze und Säbel, der stramm steht. Bildunterschrift: Wilhelm Voigt, später für ein Foto gestellt, in ähnlicher Kleidung wie bei der Tat. Achte auf Mantel, Mütze und Säbel.
+
+Wo zeigte sich der Militarismus noch? Die Tabelle nennt Beispiele aus vier Bereichen.
 
 Beispiele aus dem Alltag:
 - Bereich | Wie es sich zeigte
-- Schule und Familie | Gehorsam und Strafe galten als Erziehung.
-- Gesellschaft | Wer Reserveoffizier war (ein ausgebildeter Offizier außerhalb des Dienstes), hatte hohes Ansehen.
+- Schule und Familie | Kinder sollten gehorchen, und Strafen galten als gute Erziehung.
+- Gesellschaft | Wer Reserveoffizier war (ein ausgebildeter Offizier, der sonst einen anderen Beruf hatte), hatte hohes Ansehen.
 - Feiern | Sedantag: Feier des Siegs über Frankreich bei Sedan 1870
 - Flotte | Die Flotte sollte die Macht des Reiches zeigen.
 
 **Merke: Merke**
 
-Im Kaiserreich gab es einen Reichstag, aber im Alltag zählten **Befehl und Gehorsam**. Wer Uniform trug, bekam Respekt.
+Im Kaiserreich gab es einen gewählten Reichstag. Trotzdem zählten im Alltag oft **Befehl und Gehorsam**, und wer Uniform trug, bekam Respekt.
 
 ### Übung
 
@@ -81,33 +95,34 @@ Im Kaiserreich gab es einen Reichstag, aber im Alltag zählten **Befehl und Geho
 - Aufgabe: Was zeigt der Fall des Hauptmanns von Köpenick?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Viele gehorchten einer Uniform, ohne den Befehl zu prüfen. – Das war der Kern des Obrigkeitsstaats.
-  - ✗ Die Armee hatte kaum Soldaten und konnte sich nicht wehren. – Es ging um Gehorsam, nicht um Stärke.
-  - ✗ Der Bürgermeister war bestechlich und half Voigt dabei. – Er wurde verhaftet.
-  - ✗ Die Bürger lehnten das Militär ab und folgten ihm deshalb. – Gerade der Respekt vor dem Militär machte es möglich.
-- Lösung: Viele gehorchten einer Uniform, ohne den Befehl zu prüfen.
-- Erklärung: Das war der Kern des Obrigkeitsstaats.
+  - ✗ Die Beamten prüften streng, doch Voigts gefälschter Auftrag täuschte sie. – Voigt legte keinen schriftlichen Auftrag vor. Er verwies auf seine Soldaten.
+  - ✗ Die Beamten fügten sich nur, weil die Soldaten auf sie geschossen hatten. – Niemand schoss. Uniform und Soldaten genügten.
+  - ✓ Eine Uniform genügte, damit am Ende Soldaten und Beamte gehorchten. – So viel Gewicht hatte das Militär im Obrigkeitsstaat.
+  - ✗ Viele misstrauten dem Staat und halfen Voigt deshalb mit voller Absicht. – Soldaten und Beamte hielten ihn für einen Hauptmann.
+- Lösung: Eine Uniform genügte, damit am Ende Soldaten und Beamte gehorchten.
+- Erklärung: Der Bürgermeister fragte nach einer Vollmacht. Voigt verwies auf seine Soldaten, und am Ende fügten sich alle.
 - Link: [../?via=tutor#k3-om-koepenick](../?via=tutor#k3-om-koepenick)
 
 ### Aufgabe k3-om-begriff
 
 - Aufgabe: Ordne den Begriff seiner Bedeutung zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Obrigkeitsstaat – Wer oben steht, hat recht, alle anderen gehorchen.; Militarismus – Militärische Werte und Uniform zählen am meisten.
+- Lösung: Obrigkeitsstaat – Kaiser und Beamte bestimmen, die Untertanen sollen folgen.; Militarismus – Befehl und Uniform gelten auch im Alltag als Vorbild.
 - Erklärung: Beide prägten den Alltag.
 - Link: [../?via=tutor#k3-om-begriff](../?via=tutor#k3-om-begriff)
 
 ### Aufgabe k3-om-beispiele
 
-- Aufgabe: Welche Dinge zeigen Militarismus im Kaiserreich?
+- Aufgabe: In welchen Beispielen zeigt sich der Militarismus?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ansehen für Reserveoffiziere – Der Offiziersrang war ein Statussymbol.
-  - ✓ Sedantag-Feiern – Der Sieg über Frankreich wurde gefeiert.
-  - ✓ Flottenbau – Macht sollte sichtbar werden.
-  - ✗ Ein Heer, das dem Reichstag unterstellt war – Der Kaiser führte das Heer.
-- Lösung: Ansehen für Reserveoffiziere; Sedantag-Feiern; Flottenbau
-- Erklärung: Der Offiziersrang war ein Statussymbol. Der Sieg über Frankreich wurde gefeiert. Macht sollte sichtbar werden.
+  - ✗ Männer wählen Abgeordnete, die über neue Gesetze beraten. – Das ist Mitbestimmung durch Wahlen.
+  - ✓ Ein Beamter ist stolz, nebenbei Reserveoffizier zu sein. – Ein Rang im Heer brachte Ansehen auch im übrigen Leben.
+  - ✓ Der Staat baut für viel Geld Kriegsschiffe, um Macht zu zeigen. – Die Flotte sollte die Stärke des Reiches sichtbar machen.
+  - ✗ Der Staat führt eine Versicherung für kranke Arbeiter ein. – Das ist Sozialpolitik.
+  - ✓ Schulen feiern jedes Jahr den Sieg in einer Schlacht. – So wurde am Sedantag der Krieg gefeiert.
+- Lösung: Ein Beamter ist stolz, nebenbei Reserveoffizier zu sein.; Der Staat baut für viel Geld Kriegsschiffe, um Macht zu zeigen.; Schulen feiern jedes Jahr den Sieg in einer Schlacht.
+- Erklärung: Militarismus zeigt sich dort, wo Heer, Krieg und Offiziersrang auch außerhalb der Kaserne viel gelten.
 - Link: [../?via=tutor#k3-om-beispiele](../?via=tutor#k3-om-beispiele)
 
 ### Aufgabe k3-om-voigt

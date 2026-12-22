@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Einheit und Fr
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -43,31 +45,49 @@ Wie das Kaiserreich nach drei Kriegen unter Bismarck entstand.
 
 ### Ziel und Einstieg
 
-**Das kannst du danach:** erklären, wie das Deutsche Kaiserreich 1871 nach drei Kriegen unter Bismarck gegründet wurde. Du weißt, warum 1849 die Einheit scheiterte.
+**Das kannst du danach:** erklären, wie Bismarck nach drei Kriegen 1871 das Deutsche Kaiserreich gründete. Du weißt auch, warum die Einheit 1849 gescheitert war.
 
-Die Paulskirche scheiterte an fehlender Macht. Otto von Bismarck, ab 1862 Ministerpräsident von Preußen, hatte Macht. Er wollte Preußen stärken.
+**Rückblick.** Die Abgeordneten in der Paulskirche wollten ein einiges Deutschland. Sie scheiterten, weil ihnen die Macht fehlte, es durchzusetzen.
+
+**Streit in Preußen.** 1862 wollte der König von Preußen ein stärkeres Heer. Die Mehrheit im Parlament, vor allem Liberale, bewilligte das Geld dafür nicht. Deshalb machte der König Otto von Bismarck zum Ministerpräsidenten.
+
+**Bismarcks Ziel.** Bismarck hielt treu zum König. Er wollte, dass Preußen in Deutschland führt, und hielt dafür ein starkes Heer für nötig.
 
 ### Einheit von oben
 
 Bild: Schwarz-weißes Porträt eines älteren Mannes mit Schnurrbart in Uniform mit Eisernem Kreuz. Bildunterschrift: Otto von Bismarck, Reichskanzler des Kaiserreichs, auf einer Fotografie von 1885.
 
+Wie wollte Bismarck entscheiden, was aus Preußen und Deutschland wird? Das sagte er 1862 Abgeordneten, die über das Geld für das Heer berieten.
+
 > Nicht durch Reden und Majoritätsbeschlüsse werden die großen Fragen der Zeit entschieden [...], sondern durch Eisen und Blut.
 >
 > – Otto von Bismarck, Rede in der Budgetkommission des preußischen Abgeordnetenhauses, 30. September 1862 (Wortlaut nach Horst Kohl, Die politischen Reden), 1862
 
+Mit „Eisen und Blut“ meinte er Waffen und Krieg: Reden und Abstimmungen im Parlament reichten ihm nicht.
+
+Welcher Krieg brachte was? Die Tabelle zeigt die drei Schritte zur Einheit.
+
 Drei Kriege:
 - Krieg | Ergebnis
 - 1864: gegen Dänemark | Preußen und Österreich erobern Schleswig und Holstein.
-- 1866: gegen Österreich | Preußen siegt bei Königgrätz, Österreich scheidet aus Deutschland aus.
-- 1870/71: gegen Frankreich | Die Südstaaten kämpfen an Preußens Seite; Frankreich verliert.
+- 1866: gegen Österreich | Beide wollten in Deutschland führen. Preußen siegt bei Königgrätz, Österreich scheidet aus Deutschland aus.
+- 1870/71: gegen Frankreich | Frankreich wollte kein stärkeres Preußen und erklärte nach einem Streit den Krieg. Die Südstaaten helfen Preußen. Frankreich verliert und muss Elsass-Lothringen abtreten.
 
-Nach 1866 entstand der **Norddeutsche Bund** unter Preußens Führung. Der Krieg gegen Frankreich weckte nationale Begeisterung auch im Süden. Am 18. Januar 1871 riefen die Fürsten im Spiegelsaal des Schlosses von Versailles bei Paris den preußischen König Wilhelm I. zum **Deutschen Kaiser** aus. Das Reich war gegründet, und zwar **von oben**: durch Fürsten und Krieg, nicht durch das Volk.
+**Österreich bleibt draußen.** Nach dem Sieg von 1866 wurde der Deutsche Bund aufgelöst. An seine Stelle trat im Norden der **Norddeutsche Bund**. Österreich gehörte nicht dazu, weil Preußen ihn allein führen wollte.
+
+**Die Liberalen lenken ein.** Viele Liberale hatten Bismarck bekämpft. Nach 1866 unterstützten ihn dennoch viele, weil er die ersehnte Einheit näher brachte. Dafür nahmen sie weniger Freiheit in Kauf.
+
+**Der Süden kommt dazu.** Südlich davon lagen Bayern, Württemberg, Baden und Hessen-Darmstadt. Vor allem die Könige von Bayern und Württemberg wollten möglichst selbstständig bleiben. Der Großherzog von Baden wollte dagegen die Einheit. Im Krieg gegen Frankreich kämpften die Südstaaten an Preußens Seite, und viele Menschen begeisterten sich für eine gemeinsame Nation. Deshalb traten die Südstaaten dem Reich bei. Ihre Fürsten behielten ihre Throne.
+
+**Die Gründung.** Am 18. Januar 1871 riefen die Fürsten im Spiegelsaal des Schlosses von Versailles bei Paris den preußischen König Wilhelm I. zum **Deutschen Kaiser** aus. Das Reich entstand also **von oben**: Es schufen vor allem Fürsten, Regierung und Krieg. Die Parlamente durften nur noch zustimmen.
+
+Welche Länder gehörten 1867 dazu, und welche kamen 1871 hinzu? Das zeigt die Karte.
 
 Interaktiv: Zwei Karten: der Norddeutsche Bund 1867 und das Kaiserreich 1871 mit Süddeutschland und Elsass-Lothringen.
 
 **Merke: Merke**
 
-1848 scheiterte die Einheit von **unten**. 1871 kam sie von **oben**, durch Preußens Heer. Österreich blieb draußen („kleindeutsch“).
+1848/49 scheiterte die Einheit **von unten**, weil Bürger und Parlament zu wenig Macht hatten. 1871 kam sie **von oben**: Das Reich schufen vor allem Fürsten, Regierung und Krieg. Die Parlamente durften nur noch zustimmen. Österreich blieb draußen („kleindeutsch“).
 
 ### Übung
 
@@ -83,17 +103,21 @@ Interaktiv: Zwei Karten: der Norddeutsche Bund 1867 und das Kaiserreich 1871 mit
 
 ### Quelle: Die Kaiserproklamation
 
-Bild: Gemälde einer Menge uniformierter Männer im Spiegelsaal, die auf einem Podest den neuen Kaiser mit erhobenen Hüten und Waffen hochleben lassen. Bildunterschrift: Anton von Werner: Die Kaiserproklamation in Versailles, 2. Fassung von 1882.
+Wie sollte man sich an diesen Tag erinnern? Der Berliner Maler **Anton von Werner** malte die Szene in **vier Fassungen** (1877, 1882, 1885 und 1913). Erhalten ist nur die von 1885. Unten siehst du die zweite und die dritte.
+
+Bild: Gemälde einer Menge uniformierter Männer im Spiegelsaal, die auf einem Podest den neuen Kaiser mit erhobenen Helmen und Waffen hochleben lassen. Bildunterschrift: Anton von Werner: Die Kaiserproklamation in Versailles, 2. Fassung von 1882. Das Gemälde selbst ist nicht erhalten.
 
 Bild: Gemälde der Kaiserproklamation im Spiegelsaal; im Zentrum steht Bismarck in weißer Uniform vor dem Podest mit dem Kaiser. Bildunterschrift: Dieselbe Szene in der 3. Fassung von 1885: Bismarck steht nun in weißer Uniform im Mittelpunkt.
 
-Der Berliner Maler **Anton von Werner** malte die Szene in **drei Fassungen** (1877, 1882 und 1885; die erste gilt als verschollen). Auf den Bildern siehst du die zweite und die dritte: In der dritten steht Bismarck in weißer Uniform deutlich im Mittelpunkt. Auf den bekannten Fassungen sieht man vor allem Fürsten und Offiziere, nicht das Volk. Das Bild zeigt also, wie die Reichsgründung gesehen werden sollte.
+**Wer steht im Mittelpunkt?** In der dritten Fassung fällt Bismarck in weißer Uniform besonders auf. Zu sehen sind vor allem Fürsten und Offiziere, nicht das Volk. Die Bilder zeigen also, wie man die Reichsgründung sehen sollte.
+
+Wer hat das Bild wann und wozu gemalt? Das Quellenkärtchen beantwortet diese Fragen.
 
 Quellenkärtchen:
 - Frage | Antwort
-- Was? | Gemälde „Die Proklamierung des Deutschen Kaiserreiches“, drei Fassungen
+- Was? | Gemälde „Die Proklamierung des Deutschen Kaiserreiches“, vier Fassungen; erhalten ist nur die von 1885
 - Wer? | Anton von Werner, Maler in Berlin
-- Wann? | 1877, 1882, 1885; das Ereignis war 1871
+- Wann? | 1877, 1882, 1885, 1913; das Ereignis war 1871
 - Für wen? | Für Kaiser und Bismarck und das Publikum im Reich
 - Warum? | Es sollte Preußens Sieg und die Rolle der Fürsten feiern
 - Gleichzeitig zum Ereignis? | Nein, Jahre später gemalt und bewusst inszeniert
@@ -113,19 +137,19 @@ Quellenkärtchen:
 - Aufgabe: Was bedeutet „Einheit von oben“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Fürsten und Kriege schufen das Reich, kein Parlament. – Anders als 1848 entschied kein gewähltes Parlament.
-  - ✗ Ein gewähltes Parlament rief den Kaiser in Frankfurt aus. – Die Fürsten riefen ihn aus.
-  - ✗ Die Bürger erkämpften das Reich in einer zweiten Revolution. – Das war 1848, und es scheiterte.
-  - ✗ Österreich und Preußen gründeten es als gleichberechtigte Partner. – Österreich wurde 1866 besiegt und blieb draußen.
-- Lösung: Fürsten und Kriege schufen das Reich, kein Parlament.
-- Erklärung: Anders als 1848 entschied kein gewähltes Parlament.
+  - ✗ Ein gewähltes Parlament in Frankfurt beschloss das Reich und rief den Kaiser selbst aus. – Die Fürsten riefen den Kaiser aus, und zwar in Versailles.
+  - ✓ Vor allem Fürsten, Regierung und Krieg schufen das Reich; Parlamente stimmten nur zu. – Reichstag und süddeutsche Landtage stimmten zu, entschieden hatten aber andere.
+  - ✗ Die Bürger erkämpften das Reich in einer zweiten Revolution und setzten den Kaiser ein. – Eine Revolution gab es 1848, und die Einheit scheiterte damals.
+  - ✗ Österreich und Preußen gründeten das Reich gemeinsam und teilten sich danach die Macht. – Preußen besiegte Österreich 1866, und Österreich blieb draußen.
+- Lösung: Vor allem Fürsten, Regierung und Krieg schufen das Reich; Parlamente stimmten nur zu.
+- Erklärung: Das Reich schufen vor allem Fürsten, Regierung und Krieg. Die Parlamente durften nur noch zustimmen.
 - Link: [../?via=tutor#k3-rg-von-oben](../?via=tutor#k3-rg-von-oben)
 
 ### Aufgabe k3-rg-krieg
 
 - Aufgabe: Ordne jedem Krieg sein Ergebnis zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Gegen Dänemark – Schleswig und Holstein erobert; Gegen Österreich – Österreich scheidet aus Deutschland aus; Gegen Frankreich – Kaiserproklamation und Elsass-Lothringen
+- Lösung: Gegen Dänemark – Schleswig und Holstein werden erobert; Gegen Österreich – Der Deutsche Bund endet, Preußen führt den Norden; Gegen Frankreich – Das Kaiserreich entsteht und erhält Elsass-Lothringen
 - Erklärung: Jeder Krieg brachte Preußen weiter.
 - Link: [../?via=tutor#k3-rg-krieg](../?via=tutor#k3-rg-krieg)
 
@@ -150,11 +174,11 @@ Quellenkärtchen:
 - Aufgabe: Was verrät das Gemälde von Anton von Werner über die Reichsgründung?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Es zeigt die Sicht der Fürsten und Offiziere, das Volk fehlt. – Es ist inszeniert und zeigt nur Fürsten und Offiziere.
-  - ✗ Es zeigt den Tag genau so, wie ein Foto ihn festgehalten hätte. – Es wurde Jahre später gemalt und angepasst.
-  - ✗ Es zeigt, dass der Reichstag den Kaiser gewählt hat. – Es gab keine Wahl, und keine Abgeordneten sind zu sehen.
-  - ✗ Es zeigt, wie das Volk in Versailles den Kaiser feierte. – Das Volk ist nicht dabei.
+  - ✗ Es zeigt den Tag genau so, wie ein Foto ihn festgehalten hätte. – Werner malte es Jahre später und veränderte Einzelheiten.
+  - ✗ Es zeigt, dass der Reichstag damals den Kaiser gewählt hat. – Den Kaiser riefen Fürsten aus. Eine Wahl gab es nicht.
+  - ✗ Es zeigt, wie das Volk in Versailles den Kaiser feierte. – Zu sehen sind Fürsten und Offiziere, nicht das Volk.
+  - ✓ Es zeigt die Sicht der Fürsten und Offiziere, das Volk fehlt. – Das Bild ist gestaltet: Es stellt Fürsten und Offiziere in den Mittelpunkt.
 - Lösung: Es zeigt die Sicht der Fürsten und Offiziere, das Volk fehlt.
-- Erklärung: Es ist inszeniert und zeigt nur Fürsten und Offiziere.
+- Erklärung: Ein Gemälde zeigt eine Sicht: Hier feiern Fürsten und Offiziere, das Volk fehlt.
 - Tipp der App: Frage: Wer ist auf dem Bild, wer fehlt?
 - Link: [../?via=tutor#k3-rg-bild](../?via=tutor#k3-rg-bild)

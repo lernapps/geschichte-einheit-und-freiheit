@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Einheit und Fr
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -39,25 +41,31 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Die Restauration unter Metternich“
 
-Wie Fürsten wie Metternich die liberale und nationale Bewegung unterdrückten.
+Wie die Fürsten und Metternich die liberale und nationale Bewegung unterdrückten.
 
 ### Ziel und Einstieg
 
-**Das kannst du danach:** erklären, wie Fürsten wie Metternich nach 1815 die liberale und nationale Bewegung mit Zensur und Verboten unterdrückten. Davor kennst du den Wiener Kongress und die beiden Bewegungen.
+**Das kannst du danach:** erklären, wie die Fürsten und Metternich nach 1815 die liberale und nationale Bewegung mit Zensur und Verboten unterdrückten. Den Wiener Kongress und die beiden Bewegungen kennst du schon.
 
-Was tut ein Fürst, der Angst vor Kritik hat? Er verbietet sie. So machte es der Deutsche Bund.
+Was tut ein Herrscher, der Kritik fürchtet? Er verbietet sie. So handelte auch der Deutsche Bund.
 
 ### Verbote und Kontrolle
 
-**Restauration** heißt „Wiederherstellung“: Die alte Ordnung sollte bleiben. Metternich, der Außenminister Österreichs, wurde ihr wichtigster Politiker. 1819 ermordete ein Student den Schriftsteller Kotzebue. Metternich nutzte das als Anlass für die **Karlsbader Beschlüsse**.
+**Restauration** heißt „Wiederherstellung“: Die alte Ordnung der Fürsten sollte zurückkehren und bleiben. Ihr wichtigster Politiker war Metternich, der Außenminister Österreichs.
+
+**Metternichs Sorge.** Er fürchtete eine neue Revolution. Außerdem lebten in Österreich viele Völker unter einem Kaiser. Hätte jede Nation einen eigenen Staat verlangt, wäre Österreich zerfallen.
+
+**Ein Mord als Anlass.** 1819 ermordete ein Student aus einer Burschenschaft den Schriftsteller Kotzebue. Der Student hielt ihn für einen Feind der Bewegung, denn Kotzebue hatte über sie gespottet und berichtete für den russischen Zaren. Metternich nahm die Tat zum Anlass für die **Karlsbader Beschlüsse**.
+
+Wie sollten diese Beschlüsse die Kritiker zum Schweigen bringen? Die Tabelle zeigt drei Maßnahmen.
 
 Die Karlsbader Beschlüsse 1819:
 - Maßnahme | Wirkung
 - Zensur | Zeitungen und Bücher werden vor dem Druck geprüft.
-- Verbot der Burschenschaften | Studentenvereine sind illegal.
+- Verbot der Burschenschaften | Die Vereine der Studenten sind verboten.
 - Überwachung der Universitäten | Staatliche Beamte beobachten Professoren und Studenten.
 
-Wer protestierte, wurde verfolgt, verhaftet oder musste fliehen. Die Bewegung ging in den Untergrund, aber sie verschwand nicht.
+Wer trotzdem protestierte, wurde verfolgt, verhaftet oder musste fliehen. Deshalb arbeitete die Bewegung heimlich weiter. Sie verschwand nicht.
 
 **Merke: Merke**
 
@@ -78,20 +86,20 @@ Wer protestierte, wurde verfolgt, verhaftet oder musste fliehen. Die Bewegung gi
 - Aufgabe: Was heißt „Restauration“ in der Politik nach 1815?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die alte Ordnung der Fürsten bewahren und Neues verhindern – Das war Metternichs Ziel.
-  - ✗ Eine neue Verfassung mit Rechten für Bürger und Parlament einführen – Das wollten die Liberalen.
-  - ✗ Die Länder Deutschlands zu einem Staat zusammenführen und stärken – Das wollten die Nationalen.
-  - ✗ Die Macht des Königs durch Wahlen begrenzen und teilen – Das wäre eine konstitutionelle Monarchie.
+  - ✗ Eine neue Verfassung mit Rechten für Bürger und Parlament einführen – Eine Verfassung mit Rechten für die Bürger wollten die Liberalen.
+  - ✗ Die Länder Deutschlands zu einem Staat zusammenführen und stärken – Einen gemeinsamen Staat wollten die Nationalen.
+  - ✗ Die Ordnung aus der Zeit Napoleons bewahren und weiter ausbauen – Metternich wollte die Macht der alten Fürsten sichern, nicht Napoleons Ordnung.
+  - ✓ Die alte Ordnung der Fürsten bewahren und Neues verhindern – Das war das Ziel Metternichs: Die Macht der Fürsten sollte bleiben.
 - Lösung: Die alte Ordnung der Fürsten bewahren und Neues verhindern
-- Erklärung: Das war Metternichs Ziel.
+- Erklärung: Restauration heißt Wiederherstellung. Metternich wollte die alte Ordnung der Fürsten bewahren und Neues verhindern.
 - Link: [../?via=tutor#k1-re-wort](../?via=tutor#k1-re-wort)
 
 ### Aufgabe k1-re-massnahme
 
-- Aufgabe: Ordne jede Maßnahme ihrem Ziel zu.
+- Aufgabe: Welches Beispiel passt zu welcher Maßnahme?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Zensur – Kritik in Zeitungen verhindern; Verbot der Burschenschaften – Politische Studentenvereine auflösen; Überwachung der Universitäten – Professoren und Studenten kontrollieren
-- Erklärung: Alle Maßnahmen schützten die Macht der Fürsten.
+- Lösung: Zensur – Ein Artikel gegen den Fürsten darf nicht gedruckt werden.; Verbot der Burschenschaften – Ein junger Mann darf sich mit seiner Verbindung nicht mehr treffen.; Überwachung der Universitäten – Im Hörsaal sitzt ein Beamter und notiert, was der Professor sagt.
+- Erklärung: Alle drei Maßnahmen sollten Kritik verhindern und so die Macht der Fürsten schützen.
 - Link: [../?via=tutor#k1-re-massnahme](../?via=tutor#k1-re-massnahme)
 
 ### Aufgabe k1-re-ende
@@ -99,7 +107,7 @@ Wer protestierte, wurde verfolgt, verhaftet oder musste fliehen. Die Bewegung gi
 - Aufgabe: Die Karlsbader Beschlüsse galten nur in Österreich.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
-- Erklärung: Der Deutsche Bund setzte sie in allen Mitgliedsstaaten durch.
+- Erklärung: Die Karlsbader Beschlüsse waren Beschlüsse des Deutschen Bundes. Deshalb galten sie in allen Mitgliedsstaaten.
 - Link: [../?via=tutor#k1-re-ende](../?via=tutor#k1-re-ende)
 
 ### Aufgabe k1-re-folge
@@ -107,5 +115,5 @@ Wer protestierte, wurde verfolgt, verhaftet oder musste fliehen. Die Bewegung gi
 - Aufgabe: Ordne, wie es zu den Karlsbader Beschlüssen kam.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Studenten und Bürger fordern Einheit und Freiheit, 2. Ein Student ermordet den Schriftsteller Kotzebue, 3. Metternich nutzt den Mord als Anlass, 4. Zensur und Verbote gelten im ganzen Bund
-- Erklärung: Die Tat diente als Vorwand für das Verbot der Bewegung.
+- Erklärung: Die Bewegung gab es schon vor dem Mord. Metternich nahm die Tat als Vorwand, um die Burschenschaften im ganzen Bund zu verbieten.
 - Link: [../?via=tutor#k1-re-folge](../?via=tutor#k1-re-folge)

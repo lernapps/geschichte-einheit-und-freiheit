@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “Unity and freedom: Fr
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -43,19 +45,29 @@ How thousands demonstrated for unity and freedom at the Hambach Festival.
 
 ### Goal and start
 
-**After this page you can:** explain how students and citizens demonstrated for unity and freedom, for example at the Hambach Festival in 1832. Before, you saw the bans of the Restoration.
+**After this page you can:** explain how and why people demonstrated for unity and freedom at the Hambach Festival in 1832. You already know the bans of the Restoration.
 
-Despite the bans, about 20 000 to 30 000 people came to Hambach Castle in the Palatinate (an area in the west, then part of Bavaria), in May 1832. They carried black-red-gold flags.
+Despite the bans, about 20 000 to 30 000 people went to Hambach Castle in May 1832. It stands in the Palatinate, an area in the west that then belonged to Bavaria. The people carried black-red-gold flags.
 
 ### A festival as a protest
 
+**Why here?** Many people in the Palatinate were discontented. They suffered hardship and heavy charges. The Palatinate had belonged to France for a time before. Now the Bavarian government cut back rights that people had known from these French times.
+
+Where was the castle? The map shows it.
+
 Interactive: Map with Hambach Castle in the west of the German Confederation.
+
+**The invitation.** The journalists Johann Georg August Wirth and Philipp Jakob Siebenpfeiffer invited people to a festival, because political meetings were hardly allowed.
+
+What did the procession to the castle look like? A drawing from that time shows it.
 
 Picture: Coloured picture of a huge crowd in festive dress climbing a hill towards a castle ruin with black-red-gold flags. Caption: The procession to Hambach Castle in May 1832, contemporary drawing by Erhard Joseph Brenzinger.
 
-The journalists Johann Georg August Wirth and Philipp Jakob Siebenpfeiffer invited people to the festival. Speakers demanded **freedom of the press**, **popular sovereignty** (power comes from the people) and a free, united Germany. Some also demanded a Europe of free peoples.
+**The demands.** Liberal speakers called for **freedom of the press** and a free, united Germany. Democrats went further: they demanded **popular sovereignty**, which means that power comes from the people. Some also wished for a Europe of free peoples.
 
-**Example (invented, not a real speech):** A speaker tells the crowd that the people are masters of the country and no prince may order them around any more; the crowd cheers for a free, united Germany.
+**Example (invented, not a real speech):** A speaker tells the crowd that the people are masters of the country and no prince may order them around any more. The crowd answers with cheers for a free, united Germany.
+
+A well-known song puts similar aims into words. Is it a good source for the festival? The source card helps you check.
 
 Source card:
 - Question | Answer
@@ -79,15 +91,17 @@ Source card:
 
 ### Consequences and today
 
-The confederation responded harshly: it banned clubs and meetings even more strictly. Wirth and Siebenpfeiffer were charged and persecuted. The demands, however, remained.
+**The princes' answer.** The princes feared that the festival might turn into a revolution. So the German Confederation banned clubs and meetings even more strictly. Wirth and Siebenpfeiffer were charged and persecuted. The demands remained all the same.
 
-**And today?** black-red-gold is the flag of the Federal Republic of Germany, set in the Basic Law. The "Song of the Germans" gives the anthem: the third verse is sung.
+**And today?** The flag of the Federal Republic of Germany is black, red and gold, as the Basic Law says. The third verse of the "Song of the Germans" (see above) is now the national anthem.
+
+How much unity and freedom had been achieved by 1832? The scales show it.
 
 Picture: A pair of scales with two empty pans at the same height: E for unity on the left, F for freedom on the right. Nothing has been achieved yet. Caption: The scales "unity – freedom" around 1832: there are wishes but nothing achieved yet. Labels: E Unity: only the wish for a state, F Freedom: only the wish for basic rights
 
 **Remember: Remember**
 
-The Hambach Festival was a **protest**: many people showed how much they wanted unity and freedom. Nothing was achieved yet.
+The Hambach Festival was a **protest**: many people showed how much they wanted unity and freedom. Nothing was achieved by it yet.
 
 ### Practice and judgement
 
@@ -101,17 +115,19 @@ The Hambach Festival was a **protest**: many people showed how much they wanted 
 
 - Exercise `k1-hf-urteil` (below)
 
+- Exercise `k1-hf-motive` (below)
+
 ### Exercise k1-hf-quelle
 
 - Task: The "Song of the Germans" dates from 1841. How do you use it for the Hambach Festival of 1832?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ As a later source: it shows the aims but does not prove the festival. – Note the year of origin.
-  - ✗ As an eyewitness account because it comes from a participant of the festival. – It was written nine years later.
-  - ✗ As a legal text that set new rights after the festival. – A song is not a law.
-  - ✗ As a speech that Wirth himself gave in Hambach. – It is by Hoffmann von Fallersleben.
+  - ✗ As an eyewitness account because it comes from a participant of the festival. – An eyewitness account tells what someone saw. This song was written only in 1841 and does not tell of the festival.
+  - ✗ As proof that the people at Hambach sang this song. – The song was only written in 1841. Nobody could sing it in 1832.
+  - ✓ As a later source: it shows the aims but does not prove the festival. – The song was written nine years after the festival. It shows aims of the movement but does not report on the festival.
+  - ✗ As a speech that Wirth himself gave in Hambach. – The song is by Hoffmann von Fallersleben and was written in 1841.
 - Solution: As a later source: it shows the aims but does not prove the festival.
-- Explanation: Note the year of origin.
+- Explanation: Look at the year it was written: the song came nine years after the festival. It shows aims but does not prove what happened in Hambach.
 - Link: [../?via=tutor#k1-hf-quelle](../?via=tutor#k1-hf-quelle)
 
 ### Exercise k1-hf-forderung
@@ -119,12 +135,13 @@ The Hambach Festival was a **protest**: many people showed how much they wanted 
 - Task: What did speakers demand in Hambach?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ freedom of the press – Newspapers were censored.
-  - ✓ a united Germany – The national demand.
+  - ✗ a German crown for the Prussian king – The speakers wanted the people to decide, not a crown for the King of Prussia.
+  - ✓ a united Germany – That is the national demand.
+  - ✓ freedom of the press – Censorship banned criticism in newspapers.
+  - ✗ the return of the old empire under an emperor from Austria – The speakers did not want to return to the old empire. The people were to decide.
   - ✓ popular sovereignty – Power was to come from the people.
-  - ✗ a German crown for the Prussian king – That was not their aim; they wanted the people involved.
-- Solution: freedom of the press; a united Germany; popular sovereignty
-- Explanation: Newspapers were censored. The national demand. Power was to come from the people.
+- Solution: a united Germany; freedom of the press; popular sovereignty
+- Explanation: The speakers wanted a free press, a united Germany and power that comes from the people.
 - Link: [../?via=tutor#k1-hf-forderung](../?via=tutor#k1-hf-forderung)
 
 ### Exercise k1-hf-folge
@@ -132,7 +149,7 @@ The Hambach Festival was a **protest**: many people showed how much they wanted 
 - Task: After the Hambach Festival the German Confederation relaxed censorship to calm the situation.
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
-- Explanation: It tightened bans on clubs and meetings.
+- Explanation: The confederation relaxed nothing. Because the princes feared a revolution, it banned clubs and meetings even more strictly.
 - Link: [../?via=tutor#k1-hf-folge](../?via=tutor#k1-hf-folge)
 
 ### Exercise k1-hf-menge
@@ -140,7 +157,7 @@ The Hambach Festival was a **protest**: many people showed how much they wanted 
 - Task: About how many people came to the Hambach Festival in 1832 (estimate)?
 - Answer format: type a number (people)
 - Solution: 25,000 people (allowed difference: 5,000 people)
-- Explanation: About 20 000 to 30 000; figures vary.
+- Explanation: About 20 000 to 30 000 people came. Estimates vary.
 - Link: [../?via=tutor#k1-hf-menge](../?via=tutor#k1-hf-menge)
 
 ### Exercise k1-hf-urteil
@@ -148,11 +165,25 @@ The Hambach Festival was a **protest**: many people showed how much they wanted 
 - Task: Judgement on the key question: who won out up to 1832?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The princes: they kept power while the wishes stayed open. – The scales show wishes, no successes.
-  - ✗ Freedom: the confederation now allowed free newspapers and meetings. – It banned them more strictly.
-  - ✗ Unity: the confederation became one shared state. – There remained 39 states.
-  - ✗ The people: the princes gave way after the demonstration. – They answered with persecution.
+  - ✗ Freedom: the confederation now allowed free newspapers and meetings. – After the festival the confederation banned clubs and meetings even more strictly.
+  - ✓ The princes: they kept power while the wishes stayed open. – The princes went on ruling. The wishes for unity and freedom had not yet been fulfilled.
+  - ✗ Unity: the confederation became one shared state. – The German Confederation remained a loose union of many states.
+  - ✗ The people: the princes gave way after the demonstration. – The princes did not give way; they persecuted Wirth and Siebenpfeiffer.
 - Solution: The princes: they kept power while the wishes stayed open.
-- Explanation: The scales show wishes, no successes.
+- Explanation: Many people had voiced their wishes loudly. Even so, the princes kept their power.
 - The app's hint: Think of the scales.
 - Link: [../?via=tutor#k1-hf-urteil](../?via=tutor#k1-hf-urteil)
+
+### Exercise k1-hf-motive
+
+- Task: Describe in your own words what the situation in Germany was like after 1815 and what made people go to the Hambach Festival despite the bans.
+- Answer format: type it in their own words, or write it on paper and take a photo of the sheet
+- A good answer has (P1, P2 … as the app names them):
+  - P1 (content) Situation: the princes held power; Germany consisted of many states. Source: [/ordnung-oder-freiheit/wiener-kongress/#erklaerung](../../../ordnung-oder-freiheit/wiener-kongress/#erklaerung)
+  - P2 (content) Situation: censorship and bans suppressed criticism. Source: [/ordnung-oder-freiheit/restauration/#erklaerung](../../../ordnung-oder-freiheit/restauration/#erklaerung)
+  - P3 (content) Reasons: the wish for freedom (a free press, for example) and for unity. Source: [/ordnung-oder-freiheit/liberalismus-und-nationalismus/#erklaerung](../../../ordnung-oder-freiheit/liberalismus-und-nationalismus/#erklaerung)
+  - P4 (content) Reasons in the Palatinate: hardship, heavy charges and cut-back rights. Source: [/ordnung-oder-freiheit/hambacher-fest/#erklaerung](../../../ordnung-oder-freiheit/hambacher-fest/#erklaerung)
+  - P5 (form) Full sentences that connect situation and reasons with "because" or "so".
+- Model answer: After 1815 Germany consisted of many states, and the princes held power. They had newspapers censored and banned criticism. Yet many people wanted a say, wanted to write and speak freely and to live in one shared state. In the Palatinate many also suffered hardship and heavy charges, and the Bavarian government cut back their rights. So thousands went to Hambach Castle despite the bans. A protest was easier to hold as a festival than as a political meeting.
+- How to help: the app shows the points only after the answer; the child ticks which ones the answer has, and “missing P2, P4” names the others. If you lack the answer, ask the child to paste it or to attach the photo of the sheet. Check point by point, the ticked ones too, and say first what went well. For a missing point, ask a question that leads to it and name its source. Do not give away the model answer before the child has tried again. For a point of form, show with one of the child's sentences how it gets better.
+- Link: [../?via=tutor#k1-hf-motive](../?via=tutor#k1-hf-motive)

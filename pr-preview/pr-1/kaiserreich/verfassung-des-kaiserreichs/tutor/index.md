@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Einheit und Fr
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -43,21 +45,33 @@ Wie viel Macht Kaiser, Kanzler und Reichstag hatten.
 
 ### Ziel und Einstieg
 
-**Das kannst du danach:** die Verfassung des Kaiserreichs beschreiben und zeigen, wie viel Macht Kaiser, Kanzler und Reichstag hatten. Du kennst die Reichsgründung und die konstitutionelle Monarchie von 1791.
+**Das kannst du danach:** erklären, wie viel Macht Kaiser, Reichskanzler und Reichstag hatten. Dabei hilft dir, was du über die Reichsgründung und die konstitutionelle Monarchie von 1791 weißt.
 
 ### Wer bestimmt?
 
-Das Reich war ein **Bundesstaat** aus 25 Einzelstaaten, mit Preußen als größtem. Das Schaubild zeigt, wer wen einsetzt, wählt oder berät. Lies auch die Sätze darunter.
+Das Reich war ein **Bundesstaat**: Es bestand aus 25 Einzelstaaten, die weiter eigene Regierungen hatten. Preußen war der größte. Neu gegenüber 1849 war: Diese Verfassung für das Reich galt wirklich, und es gab nun einen Reichstag.
 
-Interaktiv: Schaubild der Reichsverfassung 1871: Der Kaiser ernennt und entlässt den Reichskanzler. Die Wähler wählen den Reichstag. Der Bundesrat beschließt Gesetze mit dem Reichstag.
+**Wer wollte was?** Bismarck wollte, dass Preußen und der Kaiser stark bleiben. Die Fürsten wollten im Reich mitreden. Die Liberalen wollten ein Parlament mit Rechten. Deshalb teilte die Verfassung die Macht auf, aber nicht gleichmäßig.
 
-**Kaiser:** König von Preußen, oberster Befehlshaber des Heeres, ernennt und entlässt den Kanzler. **Reichskanzler:** leitet die Regierung, aber nur dem Kaiser verantwortlich, nicht dem Reichstag. **Bundesrat:** Vertreter der Einzelstaaten, also der Fürsten; er beschließt Gesetze mit dem Reichstag. **Reichstag:** wird von allen Männern ab 25 Jahren gewählt und beschließt Gesetze und den Haushalt mit; er kann den Kanzler aber nicht absetzen.
+Wer bestimmte über wen? Das Schaubild zeigt, wer wen ernennt oder wählt und wer Gesetze macht. Darunter stehen die Erklärungen.
+
+Interaktiv: Schaubild der Reichsverfassung 1871: Der Kaiser ernennt und entlässt den Reichskanzler. Die Wähler wählen den Reichstag. Der Bundesrat und der Reichstag beschließen gemeinsam die Gesetze.
+
+**Der Kaiser** war zugleich König von Preußen. Er befehligte das Heer und ernannte und entließ den Reichskanzler.
+
+**Der Reichskanzler** leitete die Regierung. Verantwortlich war er nur dem Kaiser. Deshalb konnte er im Amt bleiben, auch wenn die Mehrheit im Reichstag gegen ihn war.
+
+**Im Bundesrat** saßen die Vertreter der Einzelstaaten, also vor allem der Fürsten. Ohne den Bundesrat kam kein Gesetz zustande.
+
+**Den Reichstag** wählten fast alle Männer ab 25 Jahren. Bismarck hoffte, so das Volk für das neue Reich zu gewinnen. Der Reichstag beschloss Gesetze und den Haushalt (den Plan für Einnahmen und Ausgaben) mit. Den Kanzler absetzen konnte er aber nicht.
+
+Gab es mehr Mitbestimmung als in Frankreich 1791? Die Tabelle vergleicht.
 
 Vergleich mit Frankreich 1791:
 - Frage | Frankreich 1791 | Kaiserreich 1871
-- Wer wählt? | Nur Männer mit genug Steuern | Alle Männer ab 25 Jahren
+- Wer wählt? | Nur Männer mit genug Steuern | Fast alle Männer ab 25 Jahren
 - Wer ernennt die Regierung? | Der König | Der Kaiser
-- Wer führt das Heer? | Der König | Der Kaiser, außerhalb der Kontrolle des Reichstags
+- Wer führt das Heer? | Der König | Der Kaiser. Beim Befehl redete der Reichstag nicht mit, das Geld bewilligte er nur alle paar Jahre.
 
 **Merke: Merke**
 
@@ -80,25 +94,25 @@ Das Kaiserreich war eine **konstitutionelle Monarchie** mit starkem Kaiser. Der 
 - Aufgabe: Wem war der Reichskanzler verantwortlich?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Nur dem Kaiser, der ihn ernannte und entließ – Der Reichstag konnte ihn nicht absetzen.
-  - ✗ Dem Reichstag, der ihn mit Mehrheit wählte – Der Kanzler wurde nicht gewählt.
-  - ✗ Dem Bundesrat, in dem die Fürsten saßen – Der Bundesrat war nicht sein Dienstherr.
-  - ✗ Den Wählern in einer Direktwahl – Es gab keine Kanzlerwahl.
+  - ✗ Dem Reichstag, der ihn mit Mehrheit wählte – Der Reichstag wählte den Kanzler nicht und konnte ihn nicht absetzen.
+  - ✓ Nur dem Kaiser, der ihn ernannte und entließ – Wer ihn entlassen durfte, dem musste er Rechenschaft geben.
+  - ✗ Dem Bundesrat, in dem die Fürsten saßen – Der Bundesrat beschloss Gesetze, konnte den Kanzler aber nicht entlassen.
+  - ✗ Den Wählern, die ihn alle paar Jahre direkt wählten – Die Wähler wählten den Reichstag, nicht den Kanzler.
 - Lösung: Nur dem Kaiser, der ihn ernannte und entließ
-- Erklärung: Der Reichstag konnte ihn nicht absetzen.
+- Erklärung: Nur der Kaiser ernannte und entließ den Kanzler. Der Reichstag konnte ihn nicht absetzen.
 - Link: [../?via=tutor#k3-vf-kanzler](../?via=tutor#k3-vf-kanzler)
 
 ### Aufgabe k3-vf-organ
 
-- Aufgabe: Ordne jede Aufgabe dem Organ zu.
+- Aufgabe: Wer hatte welche Aufgabe? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Ernennt den Kanzler – Kaiser; Beschließt Gesetze mit dem Bundesrat – Reichstag; Leitet die Regierung – Reichskanzler
+- Lösung: Sucht den Chef der Regierung aus und kann ihn entlassen – Kaiser; Führt Tag für Tag die Geschäfte der Regierung – Reichskanzler; Vertritt die Wähler bei Gesetzen und Haushalt – Reichstag; Vertritt die Einzelstaaten bei Gesetzen – Bundesrat
 - Erklärung: Wer was durfte, zeigt die Macht im Reich.
 - Link: [../?via=tutor#k3-vf-organ](../?via=tutor#k3-vf-organ)
 
 ### Aufgabe k3-vf-wahl
 
-- Aufgabe: Der Reichstag konnte den Reichskanzler durch ein Misstrauensvotum absetzen.
+- Aufgabe: Der Reichstag konnte den Reichskanzler absetzen, wenn die Mehrheit ihm nicht mehr vertraute.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
 - Erklärung: Das konnte nur der Kaiser.
@@ -109,12 +123,12 @@ Das Kaiserreich war eine **konstitutionelle Monarchie** mit starkem Kaiser. Der 
 - Aufgabe: Was war 1871 anders als 1791 in Frankreich?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Mehr Männer durften wählen. – Alle Männer ab 25 statt nur Steuerzahler.
-  - ✓ Das Heer stand unter dem Oberbefehl des Kaisers, nicht unter Kontrolle des Reichstags. – Das Militär blieb außerhalb der Kontrolle des Parlaments.
   - ✗ Der Reichstag wählte den Kaiser. – Der Kaiser war König von Preußen und erbte das Amt.
-  - ✗ Die Regierung hing von der Mehrheit im Parlament ab. – Sie hing vom Kaiser ab.
-- Lösung: Mehr Männer durften wählen.; Das Heer stand unter dem Oberbefehl des Kaisers, nicht unter Kontrolle des Reichstags.
-- Erklärung: Alle Männer ab 25 statt nur Steuerzahler. Das Militär blieb außerhalb der Kontrolle des Parlaments.
+  - ✓ Mehr Männer durften wählen. – Fast alle Männer ab 25 durften wählen, nicht nur Männer mit genug Steuern.
+  - ✗ Die Regierung hing von der Mehrheit im Parlament ab. – Die Regierung hing vom Kaiser ab.
+  - ✓ Vertreter der Fürsten bestimmten über Gesetze mit. – Im Bundesrat saßen die Vertreter der Einzelstaaten.
+- Lösung: Mehr Männer durften wählen.; Vertreter der Fürsten bestimmten über Gesetze mit.
+- Erklärung: 1871 durften fast alle Männer ab 25 wählen. Neben dem Reichstag entschied aber auch der Bundesrat über Gesetze.
 - Link: [../?via=tutor#k3-vf-vergleich](../?via=tutor#k3-vf-vergleich)
 
 ### Aufgabe k3-vf-alter

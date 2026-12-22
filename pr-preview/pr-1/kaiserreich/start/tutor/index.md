@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Einheit und Fr
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -45,7 +47,11 @@ Wiederholung zur konstitutionellen Monarchie und zur Sozialen Frage, dazu Zeitst
 
 ### Leitfrage und Zeitstrahl
 
+In diesem Kapitel geht es darum, wie aus vielen deutschen Staaten 1871 ein Kaiserreich wurde. 1848 hatten viele Menschen Einheit und Freiheit zugleich gefordert, doch die Revolution war gescheitert. Nun nahm Otto von Bismarck, der Chef der preußischen Regierung, die Einheit in die Hand.
+
 **Leitfrage: Wie wurde das Kaiserreich gegründet, und wie viel Freiheit gab es darin?**
+
+Wann spielt dieses Kapitel? Das zeigt der Zeitstrahl.
 
 Interaktiv: Zeitstrahl der Neuzeit mit dem Abschnitt 1862 bis 1890: Königgrätz 1866, Reichsgründung 1871, Sozialistengesetz 1878. Früher: Napoleon 1804, Revolution 1848.
 
@@ -64,10 +70,10 @@ Interaktiv: Zeitstrahl der Neuzeit mit dem Abschnitt 1862 bis 1890: Königgrätz
 - Aufgabe: Was kennzeichnet eine konstitutionelle Monarchie?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Der König regiert allein, das Parlament darf nur beraten. – Dann begrenzt nichts die Macht des Königs. Das beschreibt den Absolutismus.
+  - ✗ Ein gewählter Präsident führt den Staat mit dem Parlament. – Ohne König ist der Staat keine Monarchie, sondern eine Republik.
   - ✓ Ein König regiert, aber eine Verfassung begrenzt seine Macht. – So war es 1791 in Frankreich.
-  - ✗ Der König regiert allein, das Parlament darf nur beraten. – Das beschreibt den Absolutismus.
-  - ✗ Ein gewählter Präsident führt den Staat mit dem Parlament. – Das ist eine Republik.
-  - ✗ Der Adel wählt den König und kontrolliert ihn. – Das wäre eine Wahlmonarchie.
+  - ✗ Der Adel wählt den König und kontrolliert ihn. – Das wäre eine Wahlmonarchie. Entscheidend ist hier die Verfassung.
 - Lösung: Ein König regiert, aber eine Verfassung begrenzt seine Macht.
-- Erklärung: So war es 1791 in Frankreich.
+- Erklärung: In einer konstitutionellen Monarchie gilt eine Verfassung auch für den König. So war es 1791 in Frankreich.
 - Link: [../?via=tutor#k3-start-monarchie](../?via=tutor#k3-start-monarchie)

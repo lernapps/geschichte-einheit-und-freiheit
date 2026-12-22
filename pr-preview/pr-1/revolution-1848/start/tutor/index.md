@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Einheit und Fr
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -41,17 +43,21 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon können sollte, und hat höchstens zwei Aufgaben zur Kontrolle. Erklär mit dem Inhalt der Seite und frag nach, ob das Kind ihn verstanden hat. Üben kann es das in anderen Apps; welche das sind, steht hier: https://lernapps.net/apps/map/geschichte/c/was-ist-eine-revolution/
 
-Wiederholung zu Revolutionen, dazu Zeitstrahl und Leitfrage.
+Das weißt du schon über Revolutionen. Dazu ein Zeitstrahl und die Leitfrage.
 
 ### Leitfrage und Zeitstrahl
 
+In diesem Kapitel geht es um das Jahr 1848. Damals erhoben sich viele Menschen in Deutschland, weil sie Einheit (einen gemeinsamen Staat) und Freiheit (Grundrechte und Mitbestimmung) wollten.
+
 **Leitfrage: Warum scheiterte die Revolution von 1848/49, und was blieb von ihr?**
+
+Wann war diese Revolution, und was geschah davor? Das zeigt der Zeitstrahl.
 
 Interaktiv: Zeitstrahl der Neuzeit mit dem Abschnitt 1848 bis 1849: Märzrevolution, Paulskirche, Reichsverfassung. Früher: Napoleon 1804, Hambacher Fest 1832.
 
 ### Das solltest du schon können
 
-**Was ist eine Revolution?** Ich kann erklären, was eine Revolution ist, und Ursachen, Anlass und Folgen einer Revolution unterscheiden. Eine Revolution stürzt oder verändert die Ordnung grundlegend, oft mit Gewalt.
+**Was ist eine Revolution?** Eine Revolution stürzt eine Ordnung oder verändert sie grundlegend, oft mit Gewalt. Du kannst bei einer Revolution schon Ursachen, Anlass und Folgen unterscheiden.
 
 - Aufgabe `k2-start-anlass` (unten)
 
@@ -60,10 +66,10 @@ Interaktiv: Zeitstrahl der Neuzeit mit dem Abschnitt 1848 bis 1849: Märzrevolut
 - Aufgabe: Was ist der **Anlass** einer Revolution?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Das Ereignis, das den Aufstand unmittelbar auslöst – Der Anlass ist der Funke.
   - ✗ Die tieferen Gründe, die lange vorher entstanden sind – Das sind die Ursachen.
   - ✗ Die Veränderungen, die nach dem Aufstand bleiben – Das sind die Folgen.
-  - ✗ Die Menschen, die den Aufstand anführen und planen – Anführer sind keine Kategorie von Ursache, Anlass, Folge.
+  - ✓ Das Ereignis, das den Aufstand unmittelbar auslöst – Der Anlass ist wie ein Funke: Er setzt den Aufstand in Gang.
+  - ✗ Die Menschen, die den Aufstand anführen und planen – Anführer sind weder Ursache noch Anlass noch Folge.
 - Lösung: Das Ereignis, das den Aufstand unmittelbar auslöst
-- Erklärung: Der Anlass ist der Funke.
+- Erklärung: Der Anlass ist wie ein Funke. Die Ursachen sind dagegen schon lange vorher da.
 - Link: [../?via=tutor#k2-start-anlass](../?via=tutor#k2-start-anlass)

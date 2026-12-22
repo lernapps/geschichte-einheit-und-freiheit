@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “Unity and freedom: Fr
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -43,15 +45,23 @@ How Bismarck fought the Social Democrats and at the same time introduced social 
 
 ### Goal and start
 
-**After this page you can:** explain how Bismarck fought the Social Democrats with the Anti-Socialist Law and at the same time introduced social insurance. You know the social question and socialism.
+**After this page you can:** explain why Bismarck persecuted the Social Democrats and at the same time introduced social insurance. What you know about the social question and socialism will help you.
 
-The workers' party (the Social Democrats, SPD for short) grew. Bismarck saw a danger in it and used two means at once: ban and help.
+**The workers** often worked long hours for little pay. If they fell ill, were injured or grew old, they soon had no money to live on.
+
+**The Social Democrats** (today their party is called the SPD) wanted to change this. They demanded better conditions and more say. That is why they gained more and more supporters.
+
+**Bismarck** feared they wanted to overthrow the monarchy and the state. He wanted to take their supporters away and used two means: ban and help.
 
 ### Ban and help at once
 
-After two attempts on the emperor's life in 1878 Bismarck pushed through the **Anti-Socialist Law**. It banned social-democratic clubs, meetings and newspapers. The delegates could stay in the Reichstag, however, and the party kept growing.
+**The ban.** In 1878 there were two attempts on the emperor's life. Bismarck blamed the Social Democrats, although their party was not behind them. Many delegates feared an overthrow, and the Reichstag passed the **Anti-Socialist Law**. It banned social-democratic clubs, meetings and newspapers.
 
-At the same time he introduced the world's first **social insurance**. This was to make workers see the state as a helper.
+**The party holds together.** Social Democrats could still be elected to the Reichstag. Many workers stayed loyal to them because they still wanted a voice in the state. The law ended in 1890, and by then the party had grown strongly.
+
+**The help.** At the same time Bismarck introduced the world's first **social insurance**. The workers were to see the state as a helper and therefore turn away from the Social Democrats.
+
+What were workers now insured against, and since when? The table shows it.
 
 The social insurance schemes:
 - Year | Insurance
@@ -59,13 +69,15 @@ The social insurance schemes:
 - 1884 | accident insurance
 - 1889 | disability and old-age insurance
 
-Picture: A balance: the left pan with three heavy stones hangs low, the right pan with one small stone stands high. Caption: The scales "unity – freedom" in 1871: unity weighs heavy, freedom only little. Labels: E Unity: one empire with a shared constitution, F Freedom: Reichstag vote for men, but bans and the Anti-Socialist Law
+How much unity and how much freedom were there in the empire? The scales give an answer.
 
-**And today?** People who work pay contributions for health, care, pension and unemployment insurance today; they appear on the pay slip. The idea comes from this time. Today everyone from 18 may vote, women as well as men, in a secret ballot.
+Picture: A balance: the left pan with three heavy stones hangs low, the right pan with one small stone stands high. Caption: The scales "unity – freedom" for the empire: unity weighs heavy, freedom only little. Labels: E Unity: one empire with a shared constitution, F Freedom: Reichstag vote for men, but bans and the Anti-Socialist Law
+
+**And today?** Health, accident and pension insurance go back to Bismarck's time. Insurance for unemployment and for care came only later. Many contributions appear on the pay slip. Today women and men from 18 elect the Bundestag, in a secret ballot.
 
 **Remember: Remember**
 
-Bismarck wanted to **fight and bind** the workers at once: with a ban and with insurance.
+Bismarck wanted to **fight** the Social Democrats and **bind** the workers to the state: with a ban and with insurance.
 
 ### Practice and judgement
 
@@ -79,9 +91,11 @@ Bismarck wanted to **fight and bind** the workers at once: with a ban and with i
 
 - Exercise `k3-sp-urteil` (below)
 
+- Exercise `k3-sp-lage` (below)
+
 ### Exercise k3-sp-folge
 
-- Task: Put the measures in order.
+- Task: What came first? Put the laws in order of time.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. Anti-Socialist Law against the Social Democrats, 2. health insurance for workers, 3. accident insurance, 4. disability and old-age insurance
 - Explanation: The law in 1878, then the insurance schemes in 1883, 1884, 1889.
@@ -92,12 +106,12 @@ Bismarck wanted to **fight and bind** the workers at once: with a ban and with i
 - Task: Why did Bismarck introduce social insurance?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ He wanted to bind workers to the state and take voters from the SPD. – He combined help with a ban.
-  - ✗ The Reichstag forced him because the SPD had a majority. – The SPD was far from a majority.
-  - ✗ The factory owners had demanded the insurance themselves. – The initiative came from Bismarck.
-  - ✗ He wanted to make the Anti-Socialist Law unnecessary. – Both ran side by side.
-- Solution: He wanted to bind workers to the state and take voters from the SPD.
-- Explanation: He combined help with a ban.
+  - ✓ The workers were to side with the state instead of the Social Democrats. – Help from the state was to bind the workers to it.
+  - ✗ He shared the aims of the Social Democrats and wanted to help them. – He fought the party with the Anti-Socialist Law.
+  - ✗ The factory owners as a whole had demanded such insurance from him. – Some factory owners made proposals, but factory owners as a whole had not demanded it.
+  - ✗ The Reichstag had pushed him into these laws against his will. – The push for the insurance came from Bismarck.
+- Solution: The workers were to side with the state instead of the Social Democrats.
+- Explanation: Bismarck combined help with a ban to take supporters away from the Social Democrats.
 - Link: [../?via=tutor#k3-sp-ziel](../?via=tutor#k3-sp-ziel)
 
 ### Exercise k3-sp-zuordnung
@@ -110,10 +124,10 @@ Bismarck wanted to **fight and bind** the workers at once: with a ban and with i
 
 ### Exercise k3-sp-ende
 
-- Task: After the Anti-Socialist Law of 1878 the number of SPD voters fell clearly until 1890.
+- Task: After the Anti-Socialist Law of 1878 the Social Democrats got far fewer votes by 1890.
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
-- Explanation: The number of voters rose despite the ban.
+- Explanation: The party won more votes despite the ban.
 - Link: [../?via=tutor#k3-sp-ende](../?via=tutor#k3-sp-ende)
 
 ### Exercise k3-sp-urteil
@@ -121,10 +135,24 @@ Bismarck wanted to **fight and bind** the workers at once: with a ban and with i
 - Task: Judgement on the key question: how much freedom was there in the empire?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ unity and a Reichstag yes, but little freedom through bans – The scales tip towards unity.
-  - ✗ full freedom because the Reichstag controlled the army and the chancellor – The emperor commanded the army.
-  - ✗ more freedom than in 1849 because the basic rights of St Paul's applied – They were not enforced and repealed again in 1851.
-  - ✗ no unity because the member states stayed almost fully independent – The empire was one state with a constitution and an emperor.
-- Solution: unity and a Reichstag yes, but little freedom through bans
-- Explanation: The scales tip towards unity.
+  - ✗ The emperor was powerful, but the elected Reichstag could bring down the chancellor. – Only the emperor could dismiss the chancellor.
+  - ✗ There were bans, but the basic rights of 1849 protected all parties from them. – The basic rights came into force but were repealed in 1851.
+  - ✗ There were elections, but Social Democrats could no longer enter the Reichstag. – They could still be elected. What was banned were clubs, meetings and newspapers.
+  - ✓ There were elections, but the emperor's power and bans limited freedom. – That is why the scales tip towards unity.
+- Solution: There were elections, but the emperor's power and bans limited freedom.
+- Explanation: There was one state and there were elections. But the emperor had much power, and bans hit the Social Democrats.
 - Link: [../?via=tutor#k3-sp-urteil](../?via=tutor#k3-sp-urteil)
+
+### Exercise k3-sp-lage
+
+- Task: Describe in your own words what the situation in the empire was from 1878 on and what led Bismarck, the Social Democrats and the workers to act as they did.
+- Answer format: type it in their own words, or write it on paper and take a photo of the sheet
+- A good answer has (P1, P2 … as the app names them):
+  - P1 (content) Workers: little pay and little protection in case of illness, accident and old age Source: [/kaiserreich/bismarcks-sozialpolitik/#einstieg](../../../kaiserreich/bismarcks-sozialpolitik/#einstieg)
+  - P2 (content) Social Democrats: wanted better conditions and more say Source: [/kaiserreich/bismarcks-sozialpolitik/#einstieg](../../../kaiserreich/bismarcks-sozialpolitik/#einstieg)
+  - P3 (content) Bismarck: feared an overthrow, hence the ban and the insurance Source: [/kaiserreich/bismarcks-sozialpolitik/#erklaerung](../../../kaiserreich/bismarcks-sozialpolitik/#erklaerung)
+  - P4 (form) You connect situation and action with “because” or “therefore”.
+- Model answer: Many workers earned little and had hardly any protection in case of illness, accident or old age. That is why more and more of them supported the Social Democrats, who demanded better conditions and more say. Bismarck feared that the Social Democrats might overthrow the monarchy and the state. So the Anti-Socialist Law banned their clubs, meetings and newspapers. Because he also wanted to win the workers over to the state, he introduced social insurance. The Social Democrats still did not give up. Many workers stayed loyal to them because they still wanted a say.
+- The app's hint: Go through the three groups one by one: what was their situation, what did they want?
+- How to help: the app shows the points only after the answer; the child ticks which ones the answer has, and “missing P2, P4” names the others. If you lack the answer, ask the child to paste it or to attach the photo of the sheet. Check point by point, the ticked ones too, and say first what went well. For a missing point, ask a question that leads to it and name its source. Do not give away the model answer before the child has tried again. For a point of form, show with one of the child's sentences how it gets better.
+- Link: [../?via=tutor#k3-sp-lage](../?via=tutor#k3-sp-lage)

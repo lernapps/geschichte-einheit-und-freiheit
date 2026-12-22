@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Einheit und Fr
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -43,9 +45,9 @@ Was Liberale und Nationale im 19. Jahrhundert forderten.
 
 ### Ziel und Einstieg
 
-**Das kannst du danach:** erklären, was Liberale und Nationale im 19. Jahrhundert forderten. Du baust auf der Nationalbewegung auf.
+**Das kannst du danach:** erklären, was Liberale und Nationale im 19. Jahrhundert forderten und warum. Du baust auf der Nationalbewegung auf.
 
-Zwei Wörter, die du jetzt brauchst: **Liberalismus** und **Nationalismus**. Beide gehören zusammen, meinen aber Verschiedenes.
+Dafür brauchst du zwei Wörter: **Liberalismus** und **Nationalismus**. Die beiden gehören oft zusammen, meinen aber Verschiedenes.
 
 ### Zwei Forderungen
 
@@ -53,16 +55,22 @@ Zwei Wörter, die du jetzt brauchst: **Liberalismus** und **Nationalismus**. Bei
 
 - **Nationalismus**: Der Nationalismus fordert, dass eine Nation in einem eigenen Staat lebt. Im 19. Jahrhundert hieß das für Deutsche: ein gemeinsamer deutscher Staat.
 
+**Warum Freiheit?** Bei der **Zensur** prüft der Staat Texte und verbietet Kritik. Außerdem entschied in vielen Ländern der Fürst allein. Gebildete Bürger und Kaufleute wollten deshalb mitbestimmen und ihre Meinung offen sagen.
+
+**Warum Einheit?** Viele fühlten sich als Deutsche, lebten aber in getrennten Staaten. Kaufleute störten außerdem die Zölle an den vielen Grenzen.
+
+Was forderte wer? Die Tabelle stellt beide Richtungen nebeneinander.
+
 Liberale und Nationale im Vergleich:
 - Gruppe | Wichtigste Forderung
 - Liberale | Freiheit: Grundrechte, Pressefreiheit, Verfassung, Parlament
 - Nationale | Einheit: ein gemeinsamer deutscher Staat
 
-Oft waren es dieselben Menschen: gebildete Bürger, Kaufleute, Professoren. Sie wollten **Einheit und Freiheit** zugleich. Die Fürsten sahen darin eine Gefahr für ihre Macht.
+Oft wollten dieselben Menschen beides: **Einheit und Freiheit**, zum Beispiel Professoren, Kaufleute und andere gebildete Bürger. Die meisten Fürsten sahen darin eine Gefahr: Eine Verfassung hätte ihre Macht begrenzt, ein gemeinsamer Staat ihre Länder geschwächt.
 
 **Merke: Merke**
 
-Liberalismus = **Freiheit** des Einzelnen und Grenzen für die Macht. Nationalismus = **Einheit** der Nation im eigenen Staat.
+Liberalismus fordert **Freiheit** für den Einzelnen und Grenzen für die Macht. Nationalismus fordert **Einheit**: eine Nation in einem eigenen Staat.
 
 ### Übung
 
@@ -76,10 +84,10 @@ Liberalismus = **Freiheit** des Einzelnen und Grenzen für die Macht. Nationalis
 
 ### Aufgabe k1-ln-zuordnung
 
-- Aufgabe: Ordne die Forderung der Richtung zu.
+- Aufgabe: Welches Beispiel passt zu welcher Forderung?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Pressefreiheit – Liberalismus: Freiheit des Einzelnen; Ein gemeinsamer deutscher Staat – Nationalismus: Einheit der Nation; Eine Verfassung, die den Herrscher begrenzt – Liberalismus: Macht begrenzen
-- Erklärung: Freiheit des Einzelnen und Grenzen der Macht gehören zum Liberalismus, der gemeinsame Staat zum Nationalismus.
+- Lösung: Pressefreiheit – Eine Zeitung darf schreiben, dass der Fürst einen Fehler gemacht hat.; Ein gemeinsamer deutscher Staat – Aus Bayern, Sachsen und den anderen Ländern soll ein Land werden.; Eine Verfassung, die den Herrscher begrenzt – Auch der König muss Regeln einhalten, die ihm Grenzen setzen.
+- Erklärung: Pressefreiheit und eine Verfassung schützen den Einzelnen und begrenzen die Macht, das will der Liberalismus. Den gemeinsamen Staat will der Nationalismus.
 - Link: [../?via=tutor#k1-ln-zuordnung](../?via=tutor#k1-ln-zuordnung)
 
 ### Aufgabe k1-ln-fuersten
@@ -87,12 +95,12 @@ Liberalismus = **Freiheit** des Einzelnen und Grenzen für die Macht. Nationalis
 - Aufgabe: Warum waren die meisten Fürsten gegen beide Bewegungen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Eine Verfassung begrenzt sie, ein Nationalstaat löste ihre Länder auf. – Beide Forderungen bedrohten ihre Herrschaft.
-  - ✗ Beide Ideen galten als fremd, weil sie aus dem Frankreich Napoleons kamen. – Das war ein Vorwand, der Kern war die Macht.
-  - ✗ Beide Gruppen forderten, dass die Fürsten sofort abdanken sollten. – Die meisten wollten Monarchen behalten, aber mit Grenzen.
-  - ✗ Beide Gruppen verlangten höhere Steuern für Adel und Kirche. – Darum ging es in diesen Forderungen nicht.
-- Lösung: Eine Verfassung begrenzt sie, ein Nationalstaat löste ihre Länder auf.
-- Erklärung: Beide Forderungen bedrohten ihre Herrschaft.
+  - ✓ Eine Verfassung begrenzt ihre Macht, ein Nationalstaat bedroht ihr Land. – Beide Forderungen bedrohten die Herrschaft der meisten Fürsten.
+  - ✗ Beide Ideen galten als fremd, weil sie aus dem Frankreich Napoleons kamen. – Entscheidend war nicht die Herkunft der Ideen, sondern dass sie die Macht der Fürsten bedrohten.
+  - ✗ Beide Gruppen forderten, dass die Fürsten sofort abdanken sollten. – Die meisten Liberalen und Nationalen wollten Monarchen behalten, aber deren Macht begrenzen.
+  - ✗ Beide Gruppen verlangten höhere Steuern für Adel und Kirche. – Um Steuern für Adel und Kirche ging es bei diesen beiden Forderungen nicht.
+- Lösung: Eine Verfassung begrenzt ihre Macht, ein Nationalstaat bedroht ihr Land.
+- Erklärung: Die meisten Fürsten wollten ihre Macht behalten. Eine Verfassung hätte sie begrenzt, ein Nationalstaat hätte die Selbstständigkeit ihrer Länder beendet.
 - Link: [../?via=tutor#k1-ln-fuersten](../?via=tutor#k1-ln-fuersten)
 
 ### Aufgabe k1-ln-liberal
@@ -100,12 +108,12 @@ Liberalismus = **Freiheit** des Einzelnen und Grenzen für die Macht. Nationalis
 - Aufgabe: Was forderten Liberale?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Pressefreiheit – Eine Kernforderung gegen die Zensur.
-  - ✓ Ein Parlament mit Mitsprache – Es sollte die Macht des Fürsten begrenzen.
-  - ✗ Einen gemeinsamen Staat aller Deutschen – Das ist die nationale Forderung.
-  - ✗ Höhere Löhne durch Gewerkschaften – Das gehört zur Sozialen Frage, nicht zum Liberalismus der Zeit.
+  - ✗ Einen gemeinsamen Staat aller Deutschen – Das ist die Forderung des Nationalismus.
+  - ✓ Pressefreiheit – Die Liberalen wollten die Zensur abschaffen.
+  - ✗ Höhere Löhne durch Gewerkschaften – Gewerkschaften und Löhne gehören zur Sozialen Frage, nicht zum Liberalismus dieser Zeit.
+  - ✓ Ein Parlament mit Mitsprache – Das Parlament sollte die Macht des Fürsten begrenzen.
 - Lösung: Pressefreiheit; Ein Parlament mit Mitsprache
-- Erklärung: Eine Kernforderung gegen die Zensur. Es sollte die Macht des Fürsten begrenzen.
+- Erklärung: Liberale wollten Freiheit und Mitbestimmung: freie Zeitungen und ein Parlament, das die Macht des Fürsten begrenzt.
 - Link: [../?via=tutor#k1-ln-liberal](../?via=tutor#k1-ln-liberal)
 
 ### Aufgabe k1-ln-einheit
@@ -113,10 +121,10 @@ Liberalismus = **Freiheit** des Einzelnen und Grenzen für die Macht. Nationalis
 - Aufgabe: Ein Mann fordert: Alle Deutschen sollen in einem Staat leben, der König soll aber allein regieren. Was fordert er?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Einheit ohne Freiheit: ein Nationaler, aber kein Liberaler – Er will den gemeinsamen Staat, aber keine Grenzen für den König.
-  - ✗ Freiheit ohne Einheit: ein Liberaler, aber kein Nationaler – Er will gerade keine Begrenzung der Macht.
-  - ✗ Einheit und Freiheit: ein Nationaler und ein Liberaler – Freiheit fehlt in seiner Forderung.
-  - ✗ Weder Einheit noch Freiheit: er stützt die Restauration – Er will ja einen gemeinsamen Staat.
+  - ✗ Freiheit ohne Einheit: ein Liberaler, aber kein Nationaler – Ein Liberaler würde die Macht des Königs begrenzen wollen.
+  - ✗ Einheit und Freiheit: ein Nationaler und ein Liberaler – In seiner Forderung fehlt die Freiheit, weil der König allein regieren soll.
+  - ✓ Einheit ohne Freiheit: ein Nationaler, aber kein Liberaler – Er will den gemeinsamen Staat. Die Macht des Königs will er aber nicht begrenzen.
+  - ✗ Weder Einheit noch Freiheit: er stützt die Restauration – Er will einen gemeinsamen Staat aller Deutschen. Das ist Einheit.
 - Lösung: Einheit ohne Freiheit: ein Nationaler, aber kein Liberaler
-- Erklärung: Er will den gemeinsamen Staat, aber keine Grenzen für den König.
+- Erklärung: Der gemeinsame Staat ist eine nationale Forderung. Weil der König allein regieren soll, fehlt die Freiheit.
 - Link: [../?via=tutor#k1-ln-einheit](../?via=tutor#k1-ln-einheit)

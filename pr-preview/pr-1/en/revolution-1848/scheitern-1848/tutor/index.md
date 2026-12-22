@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “Unity and freedom: Fr
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -43,28 +45,38 @@ Why the revolution of 1848/49 failed and what remained.
 
 ### Goal and start
 
-**After this page you can:** explain why the revolution of 1848/49 failed and what remained of it. You know the constitution of St Paul's Church.
+**After this page you can:** explain why the revolution of 1848/49 failed and what remained of it. You already know what was in the constitution of St Paul's Church.
 
-The constitution was on paper. All that was missing was someone to accept and enforce it.
+In March 1849 the constitution was on paper. Now it needed an emperor to accept it and the power to enforce it.
 
 ### Why it failed
 
-In April 1849 the National Assembly offered the Prussian king Frederick William IV the imperial crown. He refused: he did not want a crown from delegates, only with the princes' consent. The princes sent their troops. Uprisings for the constitution, for example in Baden and Saxony, were put down by Prussian soldiers. The National Assembly was dissolved.
+**The crown:** in April 1849 the National Assembly offered the Prussian king Frederick William IV the imperial crown. He refused. He believed that God had given him his rule. So he did not want a crown from delegates, only one with the princes' consent.
+
+**The princes strike back:** the most powerful princes, above all in Prussia, did not want to share their power. The army and the officials still obeyed them. So they felt strong again and sent in their troops.
+
+**The fight for the constitution:** above all Democrats and many ordinary people did not want to give up the new rights. They rose up, for example in Baden and Saxony. Prussian soldiers put down the uprisings. The National Assembly was dissolved.
+
+**Disunity:** the Liberals wanted reforms without an overthrow and feared violence. Many Democrats, however, wanted a republic, and workers above all an end to their hardship. So they did not stand firmly together.
+
+Why could the National Assembly not get its way? The table sums up four reasons.
 
 Reasons for the failure:
 - Reason | Explanation
-- No power of its own | The parliament had no army and no officials.
-- Dispute over Austria | Greater or small German cost much time.
-- The princes stayed strong | They kept army and administration.
-- Disunity of the revolutionaries | Citizens and workers wanted different things.
+- No power of its own | The parliament had no army and no officials who obeyed it.
+- Dispute over Austria | The question "greater or Lesser German" cost a lot of time.
+- The princes stayed strong | They kept their army and their officials.
+- Disunity of the revolutionaries | Liberals, Democrats and workers wanted different things.
 
-What remained? The **basic rights** as a model for later constitutions, the experience of a parliament and the colours **black-red-gold**. Many democrats left the country for fear of persecution, for example for America.
+**What remained?** The basic rights applied on paper, but in many places they were ignored, and in 1851 they were abolished. Still, the **basic rights** became a model for later constitutions. Germans had seen how a parliament works, and **black-red-gold** remained as a symbol. Many democrats fled for fear of persecution, for example to America.
 
-Picture: A balance with two pans at the same height. Both hold only dashed outlines: unity on the left, freedom on the right. Caption: The scales "unity – freedom" in 1849: both existed on paper and were not enforced. Labels: E Unity: an imperial constitution but no empire, F Freedom: basic rights decided but not enforced
+What had the revolution achieved for unity and freedom by 1849? The scales show it.
+
+Picture: A balance with two pans at the same height. Both hold only dashed outlines: unity on the left, freedom on the right. Caption: The scales "unity – freedom": the empire never came into being, and the basic rights were abolished in 1851. Labels: E Unity: an imperial constitution but no empire, F Freedom: basic rights on paper, abolished in 1851
 
 **Remember: Remember**
 
-The parliament had good ideas but **no power** to enforce them. Power lay with the princes and their armies.
+The parliament had plans for unity and freedom but **no power** to enforce them. Power lay with the princes and their armies.
 
 ### Practice and judgement
 
@@ -78,17 +90,20 @@ The parliament had good ideas but **no power** to enforce them. Power lay with t
 
 - Exercise `k2-sc-urteil` (below)
 
+- Exercise `k2-sc-lage` (below)
+
 ### Exercise k2-sc-gruende
 
-- Task: Which reasons belong to the failure?
+- Task: Which reasons led to the failure?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ The parliament had no army of its own. – Without soldiers it could enforce nothing.
-  - ✓ The princes kept army and administration. – With that they could strike back.
-  - ✓ The dispute over Austria cost much time. – The revolution lost momentum.
   - ✗ France defeated the revolution militarily. – Prussian and other German troops put it down.
-- Solution: The parliament had no army of its own.; The princes kept army and administration.; The dispute over Austria cost much time.
-- Explanation: Without soldiers it could enforce nothing. With that they could strike back. The revolution lost momentum.
+  - ✓ The princes kept their army and their officials. – With that they could strike back.
+  - ✗ The National Assembly could not agree on any constitution. – It adopted the imperial constitution in March 1849.
+  - ✓ The dispute over Austria cost much time. – The revolution lost momentum.
+- Solution: The parliament had no army of its own.; The princes kept their army and their officials.; The dispute over Austria cost much time.
+- Explanation: Without an army the parliament could force nothing. The princes, by contrast, could strike back, and the long dispute over Austria cost the revolution its momentum.
 - Link: [../?via=tutor#k2-sc-gruende](../?via=tutor#k2-sc-gruende)
 
 ### Exercise k2-sc-krone
@@ -96,20 +111,20 @@ The parliament had good ideas but **no power** to enforce them. Power lay with t
 - Task: Why did the Prussian king refuse the imperial crown?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ He did not want a crown from a parliament, only with the princes' consent. – He saw his rule as given by God (divine right) and did not want the princes against him.
-  - ✗ He feared a war with France if he accepted the imperial crown. – He feared opponents rather inside Germany: Austria and the other princes.
+  - ✗ He feared a war with France if he accepted the imperial crown. – He was more worried about opponents in Germany: Austria and other princes.
   - ✗ He was already emperor of Austria and did not want to share his realm. – He was king of Prussia.
+  - ✓ He did not want to accept a crown from elected delegates. – He saw his rule as given by God (divine right) and did not want the princes against him.
   - ✗ The parliament demanded that he give up the throne in Prussia. – Nothing of this was in the offer.
-- Solution: He did not want a crown from a parliament, only with the princes' consent.
-- Explanation: He saw his rule as given by God (divine right) and did not want the princes against him.
+- Solution: He did not want to accept a crown from elected delegates.
+- Explanation: He believed in divine right: God, not the people, had given him his rule. He also did not want the princes against him.
 - Link: [../?via=tutor#k2-sc-krone](../?via=tutor#k2-sc-krone)
 
 ### Exercise k2-sc-blieb
 
-- Task: What remained? Match.
+- Task: What remained of the revolution? Match.
 - Answer format: match each item on the left with one on the right
-- Solution: Basic rights – model for later constitutions; Black-red-gold – sign of unity and freedom; Parliament in St Paul's – experience of democratic debate
-- Explanation: Much had a later effect.
+- Solution: Basic rights – abolished in 1851, yet a model later; Black-red-gold – sign of the wish for unity and freedom; Many democrats – flight from persecution, for instance to America
+- Explanation: Although the revolution failed, much of it had a later effect.
 - Link: [../?via=tutor#k2-sc-blieb](../?via=tutor#k2-sc-blieb)
 
 ### Exercise k2-sc-ende
@@ -117,18 +132,32 @@ The parliament had good ideas but **no power** to enforce them. Power lay with t
 - Task: The constitution of St Paul's Church came into force in 1849.
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
-- Explanation: The princes rejected it.
+- Explanation: The Prussian king and several princes rejected it. Only the basic rights came into force on paper, and they were abolished in 1851.
 - Link: [../?via=tutor#k2-sc-ende](../?via=tutor#k2-sc-ende)
 
 ### Exercise k2-sc-urteil
 
-- Task: Judgement on the key question: what fits the scales of 1849?
+- Task: Your judgement on the key question: what had become of unity and freedom in 1849?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Both stayed on paper, nothing was enforced. – The revolution failed for lack of power.
-  - ✗ Unity succeeded, only freedom was missing and lacking. – No shared state arose.
-  - ✗ Freedom succeeded, only unity was missing and lacking. – The basic rights were not enforced.
-  - ✗ Both succeeded, but only in Prussia. – In Prussia too the revolution did not prevail.
-- Solution: Both stayed on paper, nothing was enforced.
-- Explanation: The revolution failed for lack of power.
+  - ✗ Unity failed, but the basic rights applied permanently from then on. – The basic rights were ignored in many places and abolished in 1851.
+  - ✓ No empire arose, and the basic rights lasted only briefly on paper. – The parliament lacked the power to enforce either.
+  - ✗ Freedom failed, but a Lesser German empire arose as early as 1849. – The king refused the crown, so no empire arose.
+  - ✗ Both failed because the National Assembly never finished a constitution. – The constitution was finished in March 1849. What was missing was power.
+- Solution: No empire arose, and the basic rights lasted only briefly on paper.
+- Explanation: The revolution failed because the parliament lacked power. The princes had it.
 - Link: [../?via=tutor#k2-sc-urteil](../?via=tutor#k2-sc-urteil)
+
+### Exercise k2-sc-lage
+
+- Task: Describe in your own words what the situation in Germany was like in early 1848 and what drove people to rise up against the rule of the princes.
+- Answer format: type it in their own words, or write it on paper and take a photo of the sheet
+- A good answer has (P1, P2 … as the app names them):
+  - P1 (content) Situation: the princes ruled, there was censorship and no shared state. Source: [/revolution-1848/revolution-1848/#erklaerung](../../../revolution-1848/revolution-1848/#erklaerung)
+  - P2 (content) Hardship: after bad harvests food was expensive and many were poor. Source: [/revolution-1848/revolution-1848/#erklaerung](../../../revolution-1848/revolution-1848/#erklaerung)
+  - P3 (content) Aims: Liberals wanted a constitution and a parliament, Democrats more say, poorer people an end to hardship. Source: [/revolution-1848/revolution-1848/#erklaerung](../../../revolution-1848/revolution-1848/#erklaerung)
+  - P4 (content) Trigger: the fall of the king in Paris gave people courage. Source: [/revolution-1848/revolution-1848/#erklaerung](../../../revolution-1848/revolution-1848/#erklaerung)
+  - P5 (form) Full sentences with reasons (because, so).
+- Model answer: In early 1848 the princes ruled Germany without asking the people. There was censorship and no shared state. Because the harvests had been bad, food was expensive and many people suffered hardship. So many were discontented. The Liberals wanted a constitution and a parliament, the Democrats even more say, and poorer people hoped for an end to hardship. When people in Paris overthrew their king in February 1848, many Germans took courage and rose up too.
+- How to help: the app shows the points only after the answer; the child ticks which ones the answer has, and “missing P2, P4” names the others. If you lack the answer, ask the child to paste it or to attach the photo of the sheet. Check point by point, the ticked ones too, and say first what went well. For a missing point, ask a question that leads to it and name its source. Do not give away the model answer before the child has tried again. For a point of form, show with one of the child's sentences how it gets better.
+- Link: [../?via=tutor#k2-sc-lage](../?via=tutor#k2-sc-lage)

@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “Unity and freedom: Fr
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -39,32 +41,44 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “Authoritarian state and militarism”
 
-How obedience, military and nationalism shaped life in the empire.
+How obedience and the military shaped life in the empire.
 
 ### Goal and start
 
-**After this page you can:** show with examples how obedience, military and nationalism shaped life in the empire. You know the constitution.
+**After this page you can:** show with examples how obedience and the military shaped life in the empire. You already know the constitution.
 
-A constitution does not say everything. A case from 1906 shows how people lived.
+The constitution says who may vote and who governs. But how did people treat each other in everyday life? A case from 1906 shows it.
 
 ### A captain who was not one
 
-In an **authoritarian state** whoever stands above (officials, officers, the emperor) is right and the subjects obey. **Militarism** means: the military and its values (command, obedience, uniform) count more than anything else.
+In an **authoritarian state** those at the top are in charge: emperor, officials and officers. The subjects are expected above all to obey.
 
-In October 1906 the unemployed shoemaker **Wilhelm Voigt** put on a captain's uniform, took soldiers in the street under his command and occupied the town hall of Köpenick near Berlin. He had the mayor arrested and took the town treasury. Nobody asked for an order; the uniform was enough. Voigt was caught and convicted but later pardoned by the emperor (released early from prison). Many laughed, yet the case showed how blindly many obeyed a uniform.
+**Militarism** means: the military and its values (command, obedience, uniform) count for more than other things.
 
-Picture: Black-and-white photo of a man in a long military coat with cap and sabre, standing at attention. Caption: Wilhelm Voigt in a captain's uniform. In this costume he took over Köpenick town hall in 1906, and everyone obeyed.
+**Why so much respect?** The army had won three wars and so made unity possible. That is why many people were proud of the soldiers and admired the officers.
+
+**Voigt's situation.** The shoemaker **Wilhelm Voigt** had spent many years in prison. Because of his criminal record he was expelled again and again, also from Berlin, and found it hard to get work. In October 1906 he was unemployed and in need.
+
+**The deed.** He put on a captain's uniform, took soldiers in the street under his command and occupied the town hall of Köpenick near Berlin. There he had the mayor arrested and took the town treasury.
+
+**Why did everyone obey?** The soldiers had learned to follow an officer without asking questions. The mayor did ask for an authorisation, that is, a written order. But Voigt pointed to his soldiers, and in the end everyone gave in.
+
+**The end.** Voigt was caught and convicted. Later the emperor pardoned him, so he was released early. Many laughed about the case, although it showed how blindly many obeyed a uniform.
+
+Picture: Black-and-white photo of a man in a long military coat with cap and sabre, standing at attention. Caption: Wilhelm Voigt, posing later for a photo in clothes similar to those he wore for the deed. Look at the coat, cap and sabre.
+
+Where else did militarism show? The table gives examples from four areas.
 
 Examples from everyday life:
 - Area | How it showed
-- School and family | Obedience and punishment counted as upbringing.
-- Society | A reserve officer (a trained officer outside active service) had high standing.
+- School and family | Children were to obey, and punishment counted as good upbringing.
+- Society | A reserve officer (a trained officer who otherwise had a different job) had high standing.
 - Celebrations | Sedan Day: celebration of the victory over France at Sedan in 1870
 - Navy | The fleet was to show the empire's power.
 
 **Remember: Remember**
 
-In the empire there was a Reichstag, but in everyday life **command and obedience** counted. Whoever wore a uniform got respect.
+The empire had an elected Reichstag. Even so, **command and obedience** often counted in everyday life, and whoever wore a uniform got respect.
 
 ### Practice
 
@@ -81,33 +95,34 @@ In the empire there was a Reichstag, but in everyday life **command and obedienc
 - Task: What does the case of the Captain of Köpenick show?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Many obeyed a uniform without checking the order. – That was the core of the authoritarian state.
-  - ✗ The army had hardly any soldiers and could not defend itself. – It was about obedience, not strength.
-  - ✗ The mayor was corrupt and helped Voigt. – He was arrested.
-  - ✗ The citizens rejected the military and so followed him. – It was precisely respect for the military that made it possible.
-- Solution: Many obeyed a uniform without checking the order.
-- Explanation: That was the core of the authoritarian state.
+  - ✗ The officials checked strictly, but Voigt's forged order deceived them. – Voigt showed no written order. He pointed to his soldiers.
+  - ✗ The officials only gave in because the soldiers had shot at them. – Nobody fired. The uniform and the soldiers were enough.
+  - ✓ A uniform was enough to make soldiers and officials obey in the end. – That is how much weight the military had in an authoritarian state.
+  - ✗ Many distrusted the state and therefore helped Voigt on purpose. – Soldiers and officials took him for a captain.
+- Solution: A uniform was enough to make soldiers and officials obey in the end.
+- Explanation: The mayor asked for an authorisation. Voigt pointed to his soldiers, and in the end everyone gave in.
 - Link: [../?via=tutor#k3-om-koepenick](../?via=tutor#k3-om-koepenick)
 
 ### Exercise k3-om-begriff
 
 - Task: Match the term with its meaning.
 - Answer format: match each item on the left with one on the right
-- Solution: Authoritarian state – Those above are right, all others obey.; Militarism – Military values and uniform count most.
+- Solution: Authoritarian state – Emperor and officials decide, the subjects are to follow.; Militarism – Command and uniform count as a model in everyday life too.
 - Explanation: Both shaped everyday life.
 - Link: [../?via=tutor#k3-om-begriff](../?via=tutor#k3-om-begriff)
 
 ### Exercise k3-om-beispiele
 
-- Task: Which things show militarism in the empire?
+- Task: In which examples can you see militarism?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ high standing for reserve officers – Officer rank was a status symbol.
-  - ✓ Sedan Day celebrations – The victory over France was celebrated.
-  - ✓ building a navy – Power was to be made visible.
-  - ✗ an army placed under the Reichstag – The emperor commanded the army.
-- Solution: high standing for reserve officers; Sedan Day celebrations; building a navy
-- Explanation: Officer rank was a status symbol. The victory over France was celebrated. Power was to be made visible.
+  - ✗ Men elect delegates who discuss new laws. – That is having a say through elections.
+  - ✓ An official is proud to be a reserve officer on the side. – A rank in the army brought respect in the rest of life too.
+  - ✓ The state spends much money on warships to show power. – The navy was to make the empire's strength visible.
+  - ✗ The state introduces insurance for sick workers. – That is social policy.
+  - ✓ Schools celebrate a victory in battle every year. – That is how war was celebrated on Sedan Day.
+- Solution: An official is proud to be a reserve officer on the side.; The state spends much money on warships to show power.; Schools celebrate a victory in battle every year.
+- Explanation: Militarism shows where army, war and officer rank count for much outside the barracks too.
 - Link: [../?via=tutor#k3-om-beispiele](../?via=tutor#k3-om-beispiele)
 
 ### Exercise k3-om-voigt

@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “Unity and freedom: Fr
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -39,27 +41,29 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “The Congress of Vienna”
 
-How princes reorganised Europe after Napoleon and created the German Confederation.
+How the princes reorganised Europe after Napoleon and created the German Confederation.
 
 ### Goal and start
 
-**After this page you can:** explain how the Congress of Vienna in 1815 reorganised Europe and created the German Confederation. You come from Napoleon and the end of the Old Empire.
+**After this page you can:** explain how the Congress of Vienna reorganised Europe in 1815 and created the German Confederation. For this you need what you know about Napoleon and the end of the Old Empire.
 
-Napoleon is beaten. Princes and ministers from all over Europe meet in Vienna in 1814/15. They ask: what should Europe look like now? The Austrian minister Metternich leads the talks.
+Napoleon was beaten. He had moved borders and removed rulers. So princes and ministers from all over Europe met in Vienna in 1814/15. They had to settle one question: what should Europe look like now? Austria's foreign minister Metternich led the talks.
 
 ### What the congress decided
 
-The princes wanted calm after the wars. Three ideas applied: **legitimacy** (the old rulers get their thrones back), **balance** (no power may become too strong) and **solidarity of the princes** (they help each other against uprisings).
+**The princes' situation.** Since the French Revolution many rulers had feared for their thrones, and Europe had been through long wars. Now the princes wanted calm and wanted to secure their power.
 
-For Germany the **German Confederation** was formed: a loose union of up to 39 states. It had no emperor, no shared government and no shared parliament. Only envoys (representatives of the princes) met in Frankfurt.
+**Three ideas.** **Legitimacy**: the old rulers get their thrones back because they count as rightful. **Balance**: no power may become too strong, so that none attacks the others. **Solidarity of the princes**: they help each other against uprisings.
+
+**The German Confederation.** The princes of the German countries wanted to stay independent. So only a loose union of up to 39 states was formed: the **German Confederation**. It had no emperor, no shared government and no shared parliament. Only envoys, that is, representatives of the princes, met in Frankfurt. Their meeting was called the Federal Assembly.
+
+Which areas belonged to the confederation, and how large were they? The map shows this in simplified form. Austria and Prussia were the largest states. Prussia lay in two separate parts: in the west (Rhineland) and in the east. The key under the map explains names and colours.
 
 Interactive: Simplified map of the German Confederation of 1815 with Austria, Prussia and Bavaria.
 
-The map shows the area of the confederation, simplified. Austria and Prussia are the largest states. Prussia lies in two separate parts: in the west (Rhineland) and in the east. Names and colours are in the key under the map.
-
 **Remember: Remember**
 
-The German Confederation was **not a nation state** (a state in which a nation lives together). It secured the power of the princes. People who wished for a shared state were disappointed.
+The German Confederation was **not a nation state**, that is, not one shared state for the people of a nation. It secured the power of the princes.
 
 ### Practice
 
@@ -76,12 +80,12 @@ The German Confederation was **not a nation state** (a state in which a nation l
 - Task: What did the princes mainly want at the Congress of Vienna?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ secure the princes' old order and prevent new wars – After the wars Europe was to become stable.
-  - ✗ spread the ideas of the French Revolution across Europe – The princes wanted to push these ideas back.
-  - ✗ divide Europe into states by language and peoples – Nations played no role for them.
-  - ✗ found an alliance of peoples with elected representatives – Princes and ministers met, not elected delegates.
+  - ✗ divide France among the victors so that it can never attack again – France remained a state and got a king again. The princes wanted a balance.
+  - ✓ secure the princes' old order and prevent new wars – After revolution and war the princes wanted calm and wanted to keep their thrones.
+  - ✗ divide Europe into states by language and peoples – Languages and peoples were not the yardstick for the princes.
+  - ✗ give citizens more say as thanks for their efforts in the war – The princes aimed to secure their power, not to share it.
 - Solution: secure the princes' old order and prevent new wars
-- Explanation: After the wars Europe was to become stable.
+- Explanation: The princes had been through revolution and wars. That is why they wanted to secure the old order and prevent new wars.
 - The app's hint: The three ideas of the princes help.
 - Link: [../?via=tutor#k1-wk-ziel](../?via=tutor#k1-wk-ziel)
 
@@ -90,7 +94,7 @@ The German Confederation was **not a nation state** (a state in which a nation l
 - Task: The German Confederation was a state with a government of its own that spoke for all Germans.
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
-- Explanation: It was a loose union; there were only the envoys of the princes in Frankfurt.
+- Explanation: The German Confederation was only a loose union. It had no government of its own; the princes' envoys met in Frankfurt.
 - Link: [../?via=tutor#k1-wk-bund](../?via=tutor#k1-wk-bund)
 
 ### Exercise k1-wk-staaten
@@ -103,8 +107,8 @@ The German Confederation was **not a nation state** (a state in which a nation l
 
 ### Exercise k1-wk-ideen
 
-- Task: Match each idea with its meaning.
+- Task: Which example fits which idea?
 - Answer format: match each item on the left with one on the right
-- Solution: Legitimacy – The old rulers get their thrones back.; Balance – No power may grow too strong.; Solidarity of the princes – Princes help each other against uprisings.
-- Explanation: All three serve calm and the old order.
+- Solution: Legitimacy – A royal family that Napoleon had driven out rules again.; Balance – The powers stop any one state from being able to defeat all its neighbours.; Solidarity of the princes – Citizens rise up, and a foreign ruler sends soldiers to help.
+- Explanation: All three ideas were meant to keep the peace and protect the old order.
 - Link: [../?via=tutor#k1-wk-ideen](../?via=tutor#k1-wk-ideen)

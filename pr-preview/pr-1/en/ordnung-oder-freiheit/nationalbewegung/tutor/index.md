@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “Unity and freedom: Fr
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -43,21 +45,25 @@ How the idea of a German nation arose in the fight against Napoleon.
 
 ### Goal and start
 
-**After this page you can:** explain how the idea of a German nation arose in the fight against Napoleon. Before, you saw that the confederation brought no shared state.
+**After this page you can:** explain how the idea of a German nation arose in the fight against Napoleon. You already know that the German Confederation was not one shared state.
 
-A **nation** is a large group of people who feel they belong together, often because of a shared language, history and culture. Many Germans felt that way but lived in many countries.
+A **nation** is a large group of people who feel they belong together, often because of a shared language, history and culture. Many Germans felt that way. Yet they lived in many different countries.
 
 ### From resistance to an idea
 
-Napoleon's rule hit many Germans hard. In the war against him (the "wars of liberation", 1813 to 1815) people from many countries fought together, for example in the Battle of the Nations (the biggest battle of these wars) near Leipzig in 1813. Poets and teachers said: we are one people.
+**Together against Napoleon.** Napoleon's rule hit many Germans hard, so they wanted to get rid of him. In the "wars of liberation" (1813 to 1815) people from many countries fought against him together, for example near Leipzig in 1813 in the Battle of the Nations, the biggest battle of these wars. This shared experience bound them together. Poets and teachers said: we are one people.
 
-After the war many did not want to go back to many small countries. Students founded **student associations** (called Burschenschaften, clubs that stood for unity and freedom). Gymnasts around Friedrich Ludwig Jahn trained together and dreamed of a united country. The colours **black, red and gold** came from the uniform of a volunteer unit and became the sign of the movement.
+**Disappointment after the war.** Many had hoped for one shared state with more freedom. The princes did not fulfil this hope. So young people joined together.
+
+**Students and gymnasts.** Students, some of whom had fought in the war themselves, founded **student associations** (in German: Burschenschaften). These were clubs that stood for unity and freedom. Gymnasts around Friedrich Ludwig Jahn trained together and dreamed of a united country. In 1817 students met at the Wartburg castle near Eisenach. At this Wartburg Festival they demanded unity and freedom.
+
+How could you recognise the movement? By the colours **black, red and gold**. They came from the uniform of a volunteer unit and became the sign of the movement.
 
 Picture: A flag with three horizontal stripes in black, red and gold. Caption: The colours of the national movement: black, red, gold.
 
 **Remember: Remember**
 
-The idea of the nation arose **from below**, among citizens, students and poets. The princes did not want it.
+The idea of the nation arose **from below**: among citizens, students and poets. Most princes did not want it.
 
 ### Practice
 
@@ -74,12 +80,12 @@ The idea of the nation arose **from below**, among citizens, students and poets.
 - Task: What did the nationalists mean by "nation"?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ people with a shared language, history and culture – The feeling of belonging together counted, not the ruler.
-  - ✗ people living in the area of the same prince and serving him – That describes a principality, not a nation.
-  - ✗ people who share a religion and pray together – In Germany there were Catholics and Protestants in one nation.
-  - ✗ people living behind fixed borders and customs posts – Borders alone did not make a nation.
-- Solution: people with a shared language, history and culture
-- Explanation: The feeling of belonging together counted, not the ruler.
+  - ✗ people who live in the same state and obey the same laws – Germans lived in many states and still felt they belonged together.
+  - ✗ people who obey the same prince and serve him loyally – That describes the subjects of a prince, not a nation.
+  - ✗ people who go to war together against the same enemy – The fight against Napoleon united many. But a nation also exists in peacetime.
+  - ✓ people who share a language, a history and a culture – For nationalists what counted was the feeling of belonging together, not which prince ruled.
+- Solution: people who share a language, a history and a culture
+- Explanation: A nation connects people through language, history and culture, even if they live in different countries.
 - Link: [../?via=tutor#k1-nb-nation](../?via=tutor#k1-nb-nation)
 
 ### Exercise k1-nb-reihe
@@ -87,7 +93,7 @@ The idea of the nation arose **from below**, among citizens, students and poets.
 - Task: Put the steps in the right order.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. Napoleon rules large parts of Germany, 2. People from many countries fight him together, 3. Students found student associations for unity, 4. Students hold the Wartburg Festival and demand freedom
-- Explanation: Napoleon's rule, the shared fight (1813), the founding of the student associations (1815) and the Wartburg Festival (1817).
+- Explanation: First Napoleon ruled, so many fought against him together (1813). After that, students founded student associations (1815) and held the Wartburg Festival (1817).
 - Link: [../?via=tutor#k1-nb-reihe](../?via=tutor#k1-nb-reihe)
 
 ### Exercise k1-nb-zeichen
@@ -95,18 +101,18 @@ The idea of the nation arose **from below**, among citizens, students and poets.
 - Task: What was part of the early national movement?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ fraternities at the universities – Students founded them in Jena in 1815.
-  - ✓ the colours black, red and gold – They became the sign of the movement.
   - ✗ an elected all-German parliament – Such a parliament only existed in 1848.
-  - ✗ support by the German Confederation – The confederation banned the fraternities.
-- Solution: fraternities at the universities; the colours black, red and gold
-- Explanation: Students founded them in Jena in 1815. They became the sign of the movement.
+  - ✓ student associations at the universities – Students founded them in Jena in 1815.
+  - ✗ support by the German Confederation – The German Confederation did not support the movement. It banned the student associations.
+  - ✓ the colours black, red and gold – They became the sign of the movement.
+- Solution: student associations at the universities; the colours black, red and gold
+- Explanation: Students founded a student association in Jena in 1815. Black, red and gold became the sign of the movement.
 - Link: [../?via=tutor#k1-nb-zeichen](../?via=tutor#k1-nb-zeichen)
 
 ### Exercise k1-nb-unten
 
-- Task: After 1815 the German Confederation supported the national movement because it strengthened the princes' power.
+- Task: After 1815 the German Confederation supported the national movement.
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
-- Explanation: The princes saw a danger to their countries in it.
+- Explanation: Most princes saw the movement as a danger: one shared state would have threatened their power in their own countries.
 - Link: [../?via=tutor#k1-nb-unten](../?via=tutor#k1-nb-unten)

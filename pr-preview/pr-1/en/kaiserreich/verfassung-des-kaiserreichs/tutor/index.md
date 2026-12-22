@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “Unity and freedom: Fr
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -43,21 +45,33 @@ How much power the emperor, chancellor and Reichstag had.
 
 ### Goal and start
 
-**After this page you can:** describe the constitution of the empire and show how much power the emperor, chancellor and Reichstag had. You know the founding of the empire and the constitutional monarchy of 1791.
+**After this page you can:** explain how much power the emperor, the chancellor and the Reichstag had. What you know about the founding of the empire and the constitutional monarchy of 1791 will help you.
 
 ### Who decides?
 
-The empire was a **federal state** of 25 member states, with Prussia the largest. The diagram shows who appoints, elects or advises whom. Also read the sentences below it.
+The empire was a **federal state**: it consisted of 25 member states, which still had their own governments. Prussia was the largest. What was new compared with 1849: this constitution for the empire really applied, and there now was a Reichstag.
 
-Interactive: Diagram of the imperial constitution of 1871: the emperor appoints and dismisses the chancellor. The voters elect the Reichstag. The Federal Council decides laws together with the Reichstag.
+**Who wanted what?** Bismarck wanted Prussia and the emperor to stay strong. The princes wanted a say in the empire. The Liberals wanted a parliament with rights. So the constitution divided power, but not equally.
 
-**Emperor:** king of Prussia, supreme commander of the army, appoints and dismisses the chancellor. **Chancellor:** leads the government but is answerable only to the emperor, not the Reichstag. **Federal Council (Bundesrat):** representatives of the member states, that is of the princes; it decides laws together with the Reichstag. **Reichstag:** elected by all men from 25, decides laws and the budget together with the Federal Council but cannot remove the chancellor.
+Who had power over whom? The diagram shows who appoints or elects whom and who makes laws. The explanations follow below.
+
+Interactive: Diagram of the imperial constitution of 1871: the emperor appoints and dismisses the chancellor. The voters elect the Reichstag. The Federal Council and the Reichstag pass laws together.
+
+**The emperor** was also king of Prussia. He commanded the army and appointed and dismissed the chancellor.
+
+**The chancellor** led the government. He was answerable only to the emperor. So he could stay in office even if the majority in the Reichstag was against him.
+
+**The Federal Council (Bundesrat)** was made up of representatives of the member states, mainly of the princes. No law could be passed without it.
+
+**The Reichstag** was elected by almost all men from 25. Bismarck hoped this would win the people over to the new empire. The Reichstag helped to decide laws and the budget (the plan for income and spending). But it could not remove the chancellor.
+
+Did people have more say than in France in 1791? The table compares.
 
 Comparison with France 1791:
 - Question | France 1791 | Empire 1871
-- Who votes? | only men paying enough tax | all men from 25
+- Who votes? | only men paying enough tax | almost all men from 25
 - Who appoints the government? | the king | the emperor
-- Who commands the army? | the king | the emperor, outside the Reichstag's control
+- Who commands the army? | the king | The emperor. The Reichstag had no say in command and granted the money only every few years.
 
 **Remember: Remember**
 
@@ -80,25 +94,25 @@ The empire was a **constitutional monarchy** with a strong emperor. The Reichsta
 - Task: To whom was the chancellor answerable?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ only the emperor, who appointed and dismissed him – The Reichstag could not remove him.
-  - ✗ the Reichstag, which elected him by majority – The chancellor was not elected.
-  - ✗ the Federal Council, where the princes sat – The Federal Council was not his superior.
-  - ✗ the voters in a direct election – There was no election of the chancellor.
+  - ✗ the Reichstag, which elected him by majority – The Reichstag did not elect the chancellor and could not remove him.
+  - ✓ only the emperor, who appointed and dismissed him – He had to answer to the one who could dismiss him.
+  - ✗ the Federal Council, where the princes sat – The Federal Council passed laws but could not dismiss the chancellor.
+  - ✗ the voters, who elected him directly every few years – The voters elected the Reichstag, not the chancellor.
 - Solution: only the emperor, who appointed and dismissed him
-- Explanation: The Reichstag could not remove him.
+- Explanation: Only the emperor appointed and dismissed the chancellor. The Reichstag could not remove him.
 - Link: [../?via=tutor#k3-vf-kanzler](../?via=tutor#k3-vf-kanzler)
 
 ### Exercise k3-vf-organ
 
-- Task: Match each task with the body.
+- Task: Who had which task? Match them.
 - Answer format: match each item on the left with one on the right
-- Solution: Appoints the chancellor – Emperor; Decides laws with the Federal Council – Reichstag; Leads the government – Chancellor
+- Solution: Chooses the head of government and can dismiss him – Emperor; Runs the government day by day – Chancellor; Represents the voters on laws and the budget – Reichstag; Represents the member states on laws – Federal Council
 - Explanation: Who could do what shows the power in the empire.
 - Link: [../?via=tutor#k3-vf-organ](../?via=tutor#k3-vf-organ)
 
 ### Exercise k3-vf-wahl
 
-- Task: The Reichstag could remove the chancellor by a vote of no confidence.
+- Task: The Reichstag could remove the chancellor if the majority no longer trusted him.
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
 - Explanation: Only the emperor could do that.
@@ -109,12 +123,12 @@ The empire was a **constitutional monarchy** with a strong emperor. The Reichsta
 - Task: What was different in 1871 compared with France in 1791?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ More men could vote. – All men from 25 instead of only taxpayers.
-  - ✓ The army was under the emperor's command, not the Reichstag's control. – The military stayed outside parliament's control.
   - ✗ The Reichstag elected the emperor. – The emperor was king of Prussia and inherited the office.
-  - ✗ The government depended on a majority in parliament. – It depended on the emperor.
-- Solution: More men could vote.; The army was under the emperor's command, not the Reichstag's control.
-- Explanation: All men from 25 instead of only taxpayers. The military stayed outside parliament's control.
+  - ✓ More men could vote. – Almost all men from 25 could vote, not only men paying enough tax.
+  - ✗ The government depended on a majority in parliament. – The government depended on the emperor.
+  - ✓ Representatives of the princes had a say in laws. – The representatives of the member states sat in the Federal Council.
+- Solution: More men could vote.; Representatives of the princes had a say in laws.
+- Explanation: In 1871 almost all men from 25 could vote. But besides the Reichstag the Federal Council also decided on laws.
 - Link: [../?via=tutor#k3-vf-vergleich](../?via=tutor#k3-vf-vergleich)
 
 ### Exercise k3-vf-alter
